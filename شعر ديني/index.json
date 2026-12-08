@@ -1,0 +1,3956 @@
+{
+ "folder": "شعر ديني",
+ "count": 395,
+ "items": [
+  {
+   "file": "أبو إسحاق الألبيري - السواط أبلغ من قال ومن قيل.txt",
+   "title": "السواط أبلغ من قال ومن قيل",
+   "poet": "أبو إسحاق الألبيري",
+   "verses": 14,
+   "chars": 752,
+   "source": "https://ar.wikisource.org/wiki/السواط_أبلغ_من_قال_ومن_قيل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "76a11ce73278c8eb7f75a2298fcc997f4006492c"
+  },
+  {
+   "file": "أبو الأسود الدؤلي - جَزى اللَهُ رَبُّ الناسِ خَيرَ جَزائِهِ.txt",
+   "title": "جَزى اللَهُ رَبُّ الناسِ خَيرَ جَزائِهِ",
+   "poet": "أبو الأسود الدؤلي",
+   "verses": 6,
+   "chars": 444,
+   "source": "https://ar.wikisource.org/wiki/جزى_الله_رب_الناس_خير_جزائه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "50b3da7d41bf6c0a7493699af92c298d55892cd9"
+  },
+  {
+   "file": "أبو الحسن الششتري - طابَ شربُ المدامِ في الخَلوَاتْ.txt",
+   "title": "طابَ شربُ المدامِ في الخَلوَاتْ",
+   "poet": "أبو الحسن الششتري",
+   "verses": 10,
+   "chars": 622,
+   "source": "https://ar.wikisource.org/wiki/طاب_شرب_المدام_في_الخلوات",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8368b20c103d082432f600fb54f6f77074ace349"
+  },
+  {
+   "file": "أبو الحسن الششتري - في مقصدي ومُرادي.txt",
+   "title": "في مقصدي ومُرادي",
+   "poet": "أبو الحسن الششتري",
+   "verses": 37,
+   "chars": 1432,
+   "source": "https://ar.wikisource.org/wiki/في_مقصدي_ومرادي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "506e45e822e1cf8f1abac681b0342f7a2f37834c"
+  },
+  {
+   "file": "أبو الشمقمق - قد مَرَرْنا بمالكٍ فَوَجَدْنا.txt",
+   "title": "قد مَرَرْنا بمالكٍ فَوَجَدْنا",
+   "poet": "أبو الشمقمق",
+   "verses": 6,
+   "chars": 368,
+   "source": "https://ar.wikisource.org/wiki/قد_مررنا_بمالك_فوجدنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9f6ce71001cf5c628909d40dcc08a1bfd1ceb43c"
+  },
+  {
+   "file": "أبو الشيص محمد - الحمدُ للَّه ربَّ العالمين على.txt",
+   "title": "الحمدُ للَّه ربَّ العالمين على",
+   "poet": "أبو الشيص محمد",
+   "verses": 4,
+   "chars": 263,
+   "source": "https://ar.wikisource.org/wiki/الحمدُ_للَّه_ربَّ_العالمين_على",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "719efc17f8d3da56e2e528ac331a287d70b5e0c3"
+  },
+  {
+   "file": "أبو العتاهية - الله أكرَمُ يُناجَى.txt",
+   "title": "الله أكرَمُ يُناجَى",
+   "poet": "أبو العتاهية",
+   "verses": 17,
+   "chars": 916,
+   "source": "https://ar.wikisource.org/wiki/الله_أكرم_يناجى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "12318ce3e4187ddd54883a9f3ca580c7e622e49b"
+  },
+  {
+   "file": "أبو العتاهية - تخفَّف منَ الدُّنيا لعلكَ أنْ تنجُو.txt",
+   "title": "تخفَّف منَ الدُّنيا لعلكَ أنْ تنجُو",
+   "poet": "أبو العتاهية",
+   "verses": 8,
+   "chars": 660,
+   "source": "https://ar.wikisource.org/wiki/تخفف_من_الدنيا_لعلك_أن_تنجو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "82260d7eecf7884f797e084bd900089434b8b4c2"
+  },
+  {
+   "file": "أبو العتاهية - خلِيليَّ إنَّ الهمَّ قَدْ يتفرَّجُ.txt",
+   "title": "خلِيليَّ إنَّ الهمَّ قَدْ يتفرَّجُ",
+   "poet": "أبو العتاهية",
+   "verses": 11,
+   "chars": 829,
+   "source": "https://ar.wikisource.org/wiki/خليلي_إن_الهم_قد_يتفرج",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2f16fc39746af0ce82d7d98fb26c57e1a2d9c995"
+  },
+  {
+   "file": "أبو العتاهية - ذَهبَ الحرصُ بأصحابِ الدَّلجْ.txt",
+   "title": "ذَهبَ الحرصُ بأصحابِ الدَّلجْ",
+   "poet": "أبو العتاهية",
+   "verses": 4,
+   "chars": 258,
+   "source": "https://ar.wikisource.org/wiki/ذهب_الحرص_بأصحاب_الدلج",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8c566dd4c21b67cb324d2ad5b218a1f16857b733"
+  },
+  {
+   "file": "أبو الهدى الصيادي - أشكو إليك أغث يا سيد الرسل.txt",
+   "title": "أشكو إليك أغث يا سيد الرسل",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 31,
+   "chars": 1725,
+   "source": "https://ar.wikisource.org/wiki/أشكو_إليك_أغث_يا_سيد_الرسل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "51a301b2f87f76de2ffa5b97e5a341b2eaa0ecfb"
+  },
+  {
+   "file": "أبو الهدى الصيادي - ألله حسبي وكفى.txt",
+   "title": "ألله حسبي وكفى",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 20,
+   "chars": 623,
+   "source": "https://ar.wikisource.org/wiki/ألله_حسبي_وكفى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4ea943405e982e0c35103743453678db0bf792cf"
+  },
+  {
+   "file": "أبو الهدى الصيادي - أنت النبي لا كذب.txt",
+   "title": "أنت النبي لا كذب",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 18,
+   "chars": 639,
+   "source": "https://ar.wikisource.org/wiki/أنت_النبي_لا_كذب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c2abaab17c9434ea2a0f138e090c58aabf0d01fd"
+  },
+  {
+   "file": "أبو الهدى الصيادي - انظر بمرآة الشهود فتجتلي.txt",
+   "title": "انظر بمرآة الشهود فتجتلي",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 26,
+   "chars": 1318,
+   "source": "https://ar.wikisource.org/wiki/انظر_بمرآة_الشهود_فتجتلي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "223f50819ff54c4be03764572755066784726e7d"
+  },
+  {
+   "file": "أبو الهدى الصيادي - تجاوز في المقام حدود شرع.txt",
+   "title": "تجاوز في المقام حدود شرع",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 3,
+   "chars": 141,
+   "source": "https://ar.wikisource.org/wiki/تجاوز_في_المقام_حدود_شرع",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "51763ab80bb7919739f73cb2e33d537102e7b5f6"
+  },
+  {
+   "file": "أبو الهدى الصيادي - تحركي يا همة الرسول.txt",
+   "title": "تحركي يا همة الرسول",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 10,
+   "chars": 467,
+   "source": "https://ar.wikisource.org/wiki/تحركي_يا_همة_الرسول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "19f9d6aa8ee85ebc45395d481143bd3b7e46f0e3"
+  },
+  {
+   "file": "أبو الهدى الصيادي - عرض حال الضعاف للأقوياء.txt",
+   "title": "عرض حال الضعاف للأقوياء",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 35,
+   "chars": 1695,
+   "source": "https://ar.wikisource.org/wiki/عرض_حال_الضعاف_للأقوياء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "83d66c159bde5c5db80d58b0dfe3a6e38ae4e7a4"
+  },
+  {
+   "file": "أبو الهدى الصيادي - عليك صلى الله.txt",
+   "title": "عليك صلى الله",
+   "poet": "أبو الهدى الصيادي",
+   "verses": 14,
+   "chars": 440,
+   "source": "https://ar.wikisource.org/wiki/عليك_صلى_الله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8be7270d6cba2c2194b1e515129682223022e504"
+  },
+  {
+   "file": "أبو تمام - أبو عليَّ وسميَّ منتجعهْ.txt",
+   "title": "أبو عليَّ وسميَّ منتجعهْ",
+   "poet": "أبو تمام",
+   "verses": 32,
+   "chars": 2041,
+   "source": "https://ar.wikisource.org/wiki/أبو_علي_وسمي_منتجعه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "42ab69b44a1882697fc49151d1a32ed4b2f92189"
+  },
+  {
+   "file": "أبو تمام - أَمُقرانُ يا ابنَ بَناتِ العُلُوجِ.txt",
+   "title": "أَمُقرانُ يا ابنَ بَناتِ العُلُوجِ",
+   "poet": "أبو تمام",
+   "verses": 7,
+   "chars": 422,
+   "source": "https://ar.wikisource.org/wiki/أمقران_يا_ابن_بنات_العلوج",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "515e99768899762399315ac07d7e07b7136a9cbb"
+  },
+  {
+   "file": "أبو طالب - أبكى العيونَ وأذرى دمعها دِرراً.txt",
+   "title": "أبكى العيونَ وأذرى دمعها دِرراً",
+   "poet": "أبو طالب",
+   "verses": 10,
+   "chars": 718,
+   "source": "https://ar.wikisource.org/wiki/أبكى_العيون_وأذرى_دمعها_دررا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "efd89334b0f24ba512d5adc06faf02ef30e559c1"
+  },
+  {
+   "file": "أبو طالب - ألا أَبْلغا عنِّي لؤيًّا رسالة ً.txt",
+   "title": "ألا أَبْلغا عنِّي لؤيًّا رسالة ً",
+   "poet": "أبو طالب",
+   "verses": 18,
+   "chars": 1289,
+   "source": "https://ar.wikisource.org/wiki/ألا_أبلغا_عني_لؤيا_رسالة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "91d5918914a50ba9149c96517ba9ba22040aa2f5"
+  },
+  {
+   "file": "أبو طالب - أَلا مَن لهمٍّ آخِرَ الليلِ مُنْصِبِ.txt",
+   "title": "أَلا مَن لهمٍّ آخِرَ الليلِ مُنْصِبِ",
+   "poet": "أبو طالب",
+   "verses": 11,
+   "chars": 621,
+   "source": "https://ar.wikisource.org/wiki/ألا_من_لهم_آخر_الليل_منصب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4f121be3e9a681c7c1f0e918dcd0bfe0d7f8f482"
+  },
+  {
+   "file": "أبو فراس الحمداني - تواعـــدنا بآذارِ.txt",
+   "title": "تواعـــدنا  بآذارِ",
+   "poet": "أبو فراس الحمداني",
+   "verses": 8,
+   "chars": 391,
+   "source": "https://ar.wikisource.org/wiki/تواعـــدنا_بآذار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5e6b8fc7f84b6e0e3a46070fb3c67ee2d64a6711"
+  },
+  {
+   "file": "أبو فراس الحمداني - صاحبٌ لمَّـا أساءَ.txt",
+   "title": "صاحبٌ  لمَّـا  أساءَ",
+   "poet": "أبو فراس الحمداني",
+   "verses": 3,
+   "chars": 138,
+   "source": "https://ar.wikisource.org/wiki/صاحب_لمـا_أساء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8f5750e5c72f9032ae423ffb5ea32daaeda2e6b1"
+  },
+  {
+   "file": "أبو منصور الثعالبي - ألا رُبَّ يومٍ لي بجرجانَ أرعنٍ.txt",
+   "title": "ألا رُبَّ يومٍ لي بجرجانَ أرعنٍ",
+   "poet": "أبو منصور الثعالبي",
+   "verses": 4,
+   "chars": 256,
+   "source": "https://ar.wikisource.org/wiki/ألا_رب_يوم_لي_بجرجان_أرعن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "09321e0f99e90153c8b8acd5ece5210771b67a11"
+  },
+  {
+   "file": "أبو منصور الثعالبي - تَّم الكتابُ بدولة ِ الشيخِ الذي.txt",
+   "title": "تَّم الكتابُ بدولة ِ الشيخِ الذي",
+   "poet": "أبو منصور الثعالبي",
+   "verses": 3,
+   "chars": 194,
+   "source": "https://ar.wikisource.org/wiki/تم_الكتاب_بدولة_الشيخ_الذي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "90a32d48b684a457c49b3744cc18bf18894a881e"
+  },
+  {
+   "file": "أبو نواس - ألا تَرَى ما أُعْطيَ الأمينُ.txt",
+   "title": "ألا تَرَى ما أُعْطيَ الأمينُ",
+   "poet": "أبو نواس",
+   "verses": 5,
+   "chars": 330,
+   "source": "https://ar.wikisource.org/wiki/ألا_ترى_ما_أعطي_الأمين",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8d4a0f9fbac0211ebe586be6e0809aef7da49e12"
+  },
+  {
+   "file": "أبو نواس - ألا قـولا لِـحَمْـدانِ.txt",
+   "title": "ألا قـولا لِـحَمْـدانِ :",
+   "poet": "أبو نواس",
+   "verses": 11,
+   "chars": 549,
+   "source": "https://ar.wikisource.org/wiki/ألا_قـولا_لـحمـدان_:",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9fb585ab9515ed2533d53ef4179863f9f802d6aa"
+  },
+  {
+   "file": "أبو نواس - أمالكُ باكرِ الصّهبَـاءَ مـالِ.txt",
+   "title": "أمالكُ باكرِ الصّهبَـاءَ مـالِ",
+   "poet": "أبو نواس",
+   "verses": 10,
+   "chars": 665,
+   "source": "https://ar.wikisource.org/wiki/أمالك_باكر_الصهبـاء_مـال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "276e0ea81300ec3b77010526213ffe152525d4f6"
+  },
+  {
+   "file": "أبو نواس - أيا رُبّ وَجهٍ في التّرابِ عَتيقِ.txt",
+   "title": "أيا رُبّ وَجهٍ في التّرابِ عَتيقِ",
+   "poet": "أبو نواس",
+   "verses": 5,
+   "chars": 368,
+   "source": "https://ar.wikisource.org/wiki/أيا_رب_وجه_في_التراب_عتيق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "897f4faea5f2d307c21bb06389556045ed7aa330"
+  },
+  {
+   "file": "أبو نواس - أيـها المُـنـتـابُ عـنْ عُـفُــرِهْ.txt",
+   "title": "أيـها المُـنـتـابُ عـنْ عُـفُــرِهْ",
+   "poet": "أبو نواس",
+   "verses": 36,
+   "chars": 2186,
+   "source": "https://ar.wikisource.org/wiki/أيـها_المـنـتـاب_عـن_عـفــره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2a0cbe722b3487f444897d90563ca73906e1b051"
+  },
+  {
+   "file": "أبو نواس - تلقى المراتبَ للحُسينِ ذَليلَة ً.txt",
+   "title": "تلقى المراتبَ للحُسينِ ذَليلَة ً",
+   "poet": "أبو نواس",
+   "verses": 7,
+   "chars": 426,
+   "source": "https://ar.wikisource.org/wiki/تلقى_المراتب_للحسين_ذليلة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4f8f52396f97ce5fdbe634c4bed6ea3a5e3e06bb"
+  },
+  {
+   "file": "أبو نواس - رُبَّ ليلٍ قطَعْتُهُ بانْتِحاب.txt",
+   "title": "رُبَّ ليلٍ قطَعْتُهُ بانْتِحاب",
+   "poet": "أبو نواس",
+   "verses": 9,
+   "chars": 583,
+   "source": "https://ar.wikisource.org/wiki/رب_ليل_قطعته_بانتحاب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e03a771e423b1eec8f499c1d8c22086d7add1aff"
+  },
+  {
+   "file": "أبو نواس - عَجِبتُ لهارونَ الإمامِ وما الذي.txt",
+   "title": "عَجِبتُ لهارونَ الإمامِ وما الذي",
+   "poet": "أبو نواس",
+   "verses": 4,
+   "chars": 322,
+   "source": "https://ar.wikisource.org/wiki/عجبت_لهارون_الإمام_وما_الذي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b6759b461fa55d7d10f166e850219b240e181379"
+  },
+  {
+   "file": "أبو نواس - فديتُكِ فيم عتْبكِ من كلامٍ.txt",
+   "title": "فديتُكِ  فيم عتْبكِ من كلامٍ",
+   "poet": "أبو نواس",
+   "verses": 4,
+   "chars": 241,
+   "source": "https://ar.wikisource.org/wiki/فديتك_فيم_عتبك_من_كلام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "98c380a22a714a1685ccc441795434617f2a357c"
+  },
+  {
+   "file": "أبو نواس - قـامَ الأميـنُ بـأمْـرِ الـلهِ في البَشَرِ.txt",
+   "title": "قـامَ الأميـنُ بـأمْـرِ الـلهِ في البَشَرِ",
+   "poet": "أبو نواس",
+   "verses": 5,
+   "chars": 390,
+   "source": "https://ar.wikisource.org/wiki/قـام_الأميـن_بـأمـر_الـله_في_البشر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2035fe17836fd39bfbe1a22c4a4fa7ee46a6f68a"
+  },
+  {
+   "file": "أبوالعلاء المعري - ألا تتّقُونَ اللَّهَ رَهطَ مسلِّمٍ!.txt",
+   "title": "ألا تتّقُونَ اللَّهَ رَهطَ مسلِّمٍ!",
+   "poet": "أبوالعلاء المعري",
+   "verses": 15,
+   "chars": 978,
+   "source": "https://ar.wikisource.org/wiki/ألا_تتقون_الله_رهط_مسلم!",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "de006921d3fdb103913f34563a946c1e279c0438"
+  },
+  {
+   "file": "أبوالعلاء المعري - تَرَقّبْنَ الهَواءَ بلطفِ رَبٍّ.txt",
+   "title": "تَرَقّبْنَ الهَواءَ بلطفِ رَبٍّ",
+   "poet": "أبوالعلاء المعري",
+   "verses": 10,
+   "chars": 599,
+   "source": "https://ar.wikisource.org/wiki/ترقبن_الهواء_بلطف_رب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2d83a161902811e49d0257ec06901a96b124932d"
+  },
+  {
+   "file": "أحمد شوقي - الله يحكمُ في المداينِ والقُرى.txt",
+   "title": "الله يحكمُ في المداينِ والقُرى",
+   "poet": "أحمد شوقي",
+   "verses": 44,
+   "chars": 2884,
+   "source": "https://ar.wikisource.org/wiki/الله_يحكم_في_المداين_والقرى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "87948f9fc727f37483842ce768c12ff29544aad2"
+  },
+  {
+   "file": "أحمد شوقي - بأَرضِ الجيزة ِ اجتازَ الغَمامُ.txt",
+   "title": "بأَرضِ الجيزة ِ اجتازَ الغَمامُ",
+   "poet": "أحمد شوقي",
+   "verses": 34,
+   "chars": 1905,
+   "source": "https://ar.wikisource.org/wiki/بأرض_الجيزة_اجتاز_الغمام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "056d6649ed7e3f20657360adad69cbc436ef155e"
+  },
+  {
+   "file": "أحمد محرم - أرى الأرض ترجف بالعالمين.txt",
+   "title": "أرى الأرض ترجف بالعالمين",
+   "poet": "أحمد محرم",
+   "verses": 27,
+   "chars": 1250,
+   "source": "https://ar.wikisource.org/wiki/أرى_الأرض_ترجف_بالعالمين",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a1328dc1ad71a8bdb15e2f0ed877138ae54fbeb9"
+  },
+  {
+   "file": "أحمد محرم - أطلقوا فيدها وحلوا العقالا.txt",
+   "title": "أطلقوا فيدها وحلوا العقالا",
+   "poet": "أحمد محرم",
+   "verses": 39,
+   "chars": 2019,
+   "source": "https://ar.wikisource.org/wiki/أطلقوا_فيدها_وحلوا_العقالا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c7e28176a43b6a9864d3c49c54b11b7cb407a3b5"
+  },
+  {
+   "file": "أحمد محرم - أعيدوا الحديث وقولوا أجل.txt",
+   "title": "أعيدوا الحديث وقولوا أجل",
+   "poet": "أحمد محرم",
+   "verses": 21,
+   "chars": 991,
+   "source": "https://ar.wikisource.org/wiki/أعيدوا_الحديث_وقولوا_أجل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "72d542376f850b7d6ad7044477b0e24e1fc08903"
+  },
+  {
+   "file": "أحمد محرم - أمنارة الساري وأمن الوادي.txt",
+   "title": "أمنارة الساري وأمن الوادي",
+   "poet": "أحمد محرم",
+   "verses": 39,
+   "chars": 2031,
+   "source": "https://ar.wikisource.org/wiki/أمنارة_الساري_وأمن_الوادي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3ec6e340ed28c3574cc7033ac99fcb9b8bb7278c"
+  },
+  {
+   "file": "أحمد محرم - أيها القائد العظيم تقدم.txt",
+   "title": "أيها القائد العظيم تقدم",
+   "poet": "أحمد محرم",
+   "verses": 12,
+   "chars": 599,
+   "source": "https://ar.wikisource.org/wiki/أيها_القائد_العظيم_تقدم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "11a6f7de7a7a2976f1fbe05d25eb665f50ba415b"
+  },
+  {
+   "file": "أحمد محرم - إلى الغاية القصوى وإن شئت فازدد.txt",
+   "title": "إلى الغاية القصوى وإن شئت فازدد",
+   "poet": "أحمد محرم",
+   "verses": 27,
+   "chars": 1513,
+   "source": "https://ar.wikisource.org/wiki/إلى_الغاية_القصوى_وإن_شئت_فازدد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "18822c81f37b870aa04a51b596451d7ef2d6875b"
+  },
+  {
+   "file": "أحمد محرم - جرى سعدا ومر بنا يمينا.txt",
+   "title": "جرى سعدا ومر بنا يمينا",
+   "poet": "أحمد محرم",
+   "verses": 20,
+   "chars": 965,
+   "source": "https://ar.wikisource.org/wiki/جرى_سعدا_ومر_بنا_يمينا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6440d52a829c94132cd0cc0c0b52d29bbf39a036"
+  },
+  {
+   "file": "أحمد محرم - دار العروبة ترفع الأعلاما.txt",
+   "title": "دار العروبة ترفع الأعلاما",
+   "poet": "أحمد محرم",
+   "verses": 9,
+   "chars": 485,
+   "source": "https://ar.wikisource.org/wiki/دار_العروبة_ترفع_الأعلاما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "63572ef112290d73bc704687c62eacd8c408d626"
+  },
+  {
+   "file": "أحمد محرم - رب أحببني وأحبب أسرتي.txt",
+   "title": "رب أحببني وأحبب أسرتي",
+   "poet": "أحمد محرم",
+   "verses": 28,
+   "chars": 1317,
+   "source": "https://ar.wikisource.org/wiki/رب_أحببني_وأحبب_أسرتي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "88d84b9a6a044135ce4dea0d3fcd55dab8bf936f"
+  },
+  {
+   "file": "أحمد محرم - رددوا الذكرى لقوم غافلين.txt",
+   "title": "رددوا الذكرى لقوم غافلين",
+   "poet": "أحمد محرم",
+   "verses": 41,
+   "chars": 2008,
+   "source": "https://ar.wikisource.org/wiki/رددوا_الذكرى_لقوم_غافلين",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fd0e2d6dac67117251e8922b2bd38ded2f6562fe"
+  },
+  {
+   "file": "أحمد محرم - صونوا الذمام فإن الحر من صانا.txt",
+   "title": "صونوا الذمام فإن الحر من صانا",
+   "poet": "أحمد محرم",
+   "verses": 21,
+   "chars": 1219,
+   "source": "https://ar.wikisource.org/wiki/صونوا_الذمام_فإن_الحر_من_صانا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ce5efbe5bb1c4358721c18c431ae26b494c8f1df"
+  },
+  {
+   "file": "أحمد محرم - قل للحسين ولات حين ملام.txt",
+   "title": "قل للحسين ولات حين ملام",
+   "poet": "أحمد محرم",
+   "verses": 39,
+   "chars": 2022,
+   "source": "https://ar.wikisource.org/wiki/قل_للحسين_ولات_حين_ملام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "679ee406bb7afcd19ea38041f9349b62e1eca747"
+  },
+  {
+   "file": "أَبو الحسن المُنَجّم - بَدا لابساً بُردَ النبّيِ محمّد.txt",
+   "title": "بَدا لابساً بُردَ النبّيِ محمّد",
+   "poet": "أَبو الحسن المُنَجّم",
+   "verses": 4,
+   "chars": 271,
+   "source": "https://ar.wikisource.org/wiki/بدا_لابسا_برد_النبي_محمد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "44bc207aee975b8295cf44ab8a36c5be9f49d83c"
+  },
+  {
+   "file": "إبراهيم العاملي - أقيموا صدور اليعملات النجائب.txt",
+   "title": "أقيموا صدور اليعملات النجائب",
+   "poet": "إبراهيم العاملي",
+   "verses": 40,
+   "chars": 2227,
+   "source": "https://ar.wikisource.org/wiki/أقيموا_صدور_اليعملات_النجائب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "306de1a78b27827060f7363b7ba49d9b9226be01"
+  },
+  {
+   "file": "إبراهيم اليازجي - برحمة الله ديمتري قضى فبكى.txt",
+   "title": "برحمة الله ديمتري قضى فبكى",
+   "poet": "إبراهيم اليازجي",
+   "verses": 4,
+   "chars": 225,
+   "source": "https://ar.wikisource.org/wiki/برحمة_الله_ديمتري_قضى_فبكى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2a8992cdc76c66997b834621a99d15203f8bc43c"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - أطاعتِ الرَّحْمَانَ في بشيرِهِ.txt",
+   "title": "أطاعتِ الرَّحْمَانَ في بشيرِهِ",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 25,
+   "chars": 1513,
+   "source": "https://ar.wikisource.org/wiki/أطاعت_الرحمان_في_بشيره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "42e40deb3cdece23d3fa02499bc2162e9f897e60"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - الحمد للّه وهو حسبي.txt",
+   "title": "الحمد للّه وهو حسبي",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 16,
+   "chars": 761,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_وهو_حسبي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e3d4c08d23df85f5b64df43955cde9ef53305e0a"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - العزّ باللّه للسّلطان محمودِ.txt",
+   "title": "العزّ باللّه للسّلطان محمودِ",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 21,
+   "chars": 1340,
+   "source": "https://ar.wikisource.org/wiki/العز_بالله_للسلطان_محمود",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5cb7093f406add79d7023268b8d30ae8311f2128"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - حمداً لمن جعل الإجازةَ سُلَّمَا.txt",
+   "title": "حمداً لمن جعل الإجازةَ سُلَّمَا",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 12,
+   "chars": 788,
+   "source": "https://ar.wikisource.org/wiki/حمدا_لمن_جعل_الإجازة_سلما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3d49067a62a8a5d636a51d7de1befdf2fa92c3cf"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - حَمدْتُ إلاهي وهو مستوجب الحمد.txt",
+   "title": "حَمدْتُ إلاهي وهو مستوجب الحمد",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 10,
+   "chars": 674,
+   "source": "https://ar.wikisource.org/wiki/حمدت_إلاهي_وهو_مستوجب_الحمد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aaa9550fc3ebeaa25e037d947e8c525b32ccc793"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - حَمْداً لمن بجزيل فضلٍ أَنْعَمَا.txt",
+   "title": "حَمْداً لمن بجزيل فضلٍ أَنْعَمَا",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 10,
+   "chars": 637,
+   "source": "https://ar.wikisource.org/wiki/حمدا_لمن_بجزيل_فضل_أنعما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b4d20047a5eefe01fefc52c9eea0d19b4787ce02"
+  },
+  {
+   "file": "إبراهيم بن عبد القادر الرِّيَاحي - ركبتُ متونَ اللّجِّ وهي لها رَجْفُ.txt",
+   "title": "ركبتُ متونَ اللّجِّ وهي لها رَجْفُ",
+   "poet": "إبراهيم بن عبد القادر الرِّيَاحي",
+   "verses": 33,
+   "chars": 2295,
+   "source": "https://ar.wikisource.org/wiki/ركبت_متون_اللج_وهي_لها_رجف",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "23b60819989b378d15a3b08766bb26f4ed39f03a"
+  },
+  {
+   "file": "إبراهيم بن قيس - أليثوا بتعميم الرؤوس العمائما.txt",
+   "title": "أليثوا بتعميم الرؤوس العمائما",
+   "poet": "إبراهيم بن قيس",
+   "verses": 32,
+   "chars": 1955,
+   "source": "https://ar.wikisource.org/wiki/أليثوا_بتعميم_الرؤوس_العمائما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aa41f7bf514862943c43db46de53f56ec38f821e"
+  },
+  {
+   "file": "إبراهيم بن قيس - رأتني مجدّاً فاستهلت جفونها.txt",
+   "title": "رأتني مجدّاً فاستهلت جفونها",
+   "poet": "إبراهيم بن قيس",
+   "verses": 37,
+   "chars": 2041,
+   "source": "https://ar.wikisource.org/wiki/رأتني_مجدا_فاستهلت_جفونها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8e2f99fb16353e71bb61aa387c73e05f08b53d82"
+  },
+  {
+   "file": "إبراهيم بن قيس - عجبت لأنذال قلال أذلة.txt",
+   "title": "عجبت لأنذال قلال أذلة",
+   "poet": "إبراهيم بن قيس",
+   "verses": 19,
+   "chars": 1058,
+   "source": "https://ar.wikisource.org/wiki/عجبت_لأنذال_قلال_أذلة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8880254225a27051f77f038ed41716755f89adee"
+  },
+  {
+   "file": "إبراهيم بن قيس - عجبت لقوم أرذلين ركائك.txt",
+   "title": "عجبت لقوم أرذلين ركائك",
+   "poet": "إبراهيم بن قيس",
+   "verses": 34,
+   "chars": 1942,
+   "source": "https://ar.wikisource.org/wiki/عجبت_لقوم_أرذلين_ركائك",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e4c55154cf2a416aa188c44fb2a04a6e098b948d"
+  },
+  {
+   "file": "إبراهيم عبد القادر المازني - تقبس النار وإن طال القدم.txt",
+   "title": "تقبس النار وإن طال القدم",
+   "poet": "إبراهيم عبد القادر المازني",
+   "verses": 6,
+   "chars": 288,
+   "source": "https://ar.wikisource.org/wiki/تقبس_النار_وإن_طال_القدم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1a75c9b8a5b66c3437d7d11860373a0fb856d90e"
+  },
+  {
+   "file": "إبراهيم ناجي - غيوم.txt",
+   "title": "غيوم",
+   "poet": "إبراهيم ناجي",
+   "verses": 22,
+   "chars": 1191,
+   "source": "https://ar.wikisource.org/wiki/غيوم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "82659a375e4433fe13fde8f401a83d70d2e4e642"
+  },
+  {
+   "file": "إلياس أبو شبكة - شاعِرُ القَلبِ ضاقَ عَنهُ البَيانُ.txt",
+   "title": "شاعِرُ القَلبِ ضاقَ عَنهُ البَيانُ",
+   "poet": "إلياس أبو شبكة",
+   "verses": 14,
+   "chars": 879,
+   "source": "https://ar.wikisource.org/wiki/شاعر_القلب_ضاق_عنه_البيان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "faed2affd8db09d5309115b0f3ff05f2d5c12b0e"
+  },
+  {
+   "file": "إيليا أبو ماضي - الطيران.txt",
+   "title": "الطيران",
+   "poet": "إيليا أبو ماضي",
+   "verses": 33,
+   "chars": 1706,
+   "source": "https://ar.wikisource.org/wiki/الطيران",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f2a00cd905b07a47440d7d4ac1f8a78b3b4cbc21"
+  },
+  {
+   "file": "ابراهيم الأسود - ايه عيد الجلوس يا خير عيد.txt",
+   "title": "ايه عيد الجلوس يا خير عيد",
+   "poet": "ابراهيم الأسود",
+   "verses": 9,
+   "chars": 448,
+   "source": "https://ar.wikisource.org/wiki/ايه_عيد_الجلوس_يا_خير_عيد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "61b57bf0088289c4c09b8f927c684cdd84e34dfd"
+  },
+  {
+   "file": "ابن الرومي - أخالدُ يابنَ الخالداتِ مخازياً.txt",
+   "title": "أخالدُ يابنَ الخالداتِ مخازياً",
+   "poet": "ابن الرومي",
+   "verses": 10,
+   "chars": 632,
+   "source": "https://ar.wikisource.org/wiki/أخالدُ_يابنَ_الخالداتِ_مخازياً",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3234dfdcaa090efab00a8cd1d781cfaccbdcf939"
+  },
+  {
+   "file": "ابن الرومي - أقول إذا قابلني وجههُ.txt",
+   "title": "أقول إذا قابلني وجههُ",
+   "poet": "ابن الرومي",
+   "verses": 37,
+   "chars": 2288,
+   "source": "https://ar.wikisource.org/wiki/أقول_إذا_قابلني_وجهه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ca8c53a967e8369850f35082bb66525ed4d9a5e4"
+  },
+  {
+   "file": "ابن الرومي - أَغْصانُ بانٍ تحتهنَّ وِعَاثُ.txt",
+   "title": "أَغْصانُ بانٍ تحتهنَّ وِعَاثُ",
+   "poet": "ابن الرومي",
+   "verses": 35,
+   "chars": 2262,
+   "source": "https://ar.wikisource.org/wiki/أغصان_بان_تحتهن_وعاث",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8cb2aa54f8fa645c7c6050b26a25286c504ce092"
+  },
+  {
+   "file": "ابن الرومي - أُهنِّىء الفطر بوجهِ الإمام.txt",
+   "title": "أُهنِّىء الفطر بوجهِ الإمام",
+   "poet": "ابن الرومي",
+   "verses": 4,
+   "chars": 215,
+   "source": "https://ar.wikisource.org/wiki/أهنىء_الفطر_بوجه_الإمام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "84f14ee29452df6d02c84a915059c419da1a6292"
+  },
+  {
+   "file": "ابن الرومي - إن تَطُل لحية ٌ عليك وتعرض.txt",
+   "title": "إن تَطُل لحية ٌ عليك وتعرض",
+   "poet": "ابن الرومي",
+   "verses": 15,
+   "chars": 825,
+   "source": "https://ar.wikisource.org/wiki/إن_تطل_لحية_عليك_وتعرض",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "927f4590e3073baeee2f052a55c37ef5bcd884a8"
+  },
+  {
+   "file": "ابن الرومي - بلَّغكَ الله أن يهنَّأ مَوْ.txt",
+   "title": "بلَّغكَ الله أن يهنَّأ مَوْ",
+   "poet": "ابن الرومي",
+   "verses": 4,
+   "chars": 219,
+   "source": "https://ar.wikisource.org/wiki/بلغك_الله_أن_يهنأ_مو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "55f67fcab1ef8a30d4a4299dcf874d8733f57bb9"
+  },
+  {
+   "file": "ابن الرومي - بَخِلَت عليَّ بجدوى سواكَ.txt",
+   "title": "بَخِلَت عليَّ بجدوى سواكَ",
+   "poet": "ابن الرومي",
+   "verses": 16,
+   "chars": 800,
+   "source": "https://ar.wikisource.org/wiki/بخلت_علي_بجدوى_سواك",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "64df158df7910816a0cbbff769102cdbbd10cd39"
+  },
+  {
+   "file": "ابن الرومي - ترى شبهَ الآساد فيهم مبيّناً.txt",
+   "title": "ترى شبهَ الآساد فيهم مبيّناً",
+   "poet": "ابن الرومي",
+   "verses": 18,
+   "chars": 1039,
+   "source": "https://ar.wikisource.org/wiki/ترى_شبه_الآساد_فيهم_مبينا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "91e0a2b23d788120c03710fb596ccaada043cc27"
+  },
+  {
+   "file": "ابن الرومي - خالدٌ أمُّها وأنتَ أبوها.txt",
+   "title": "خالدٌ أمُّها وأنتَ أبوها",
+   "poet": "ابن الرومي",
+   "verses": 8,
+   "chars": 675,
+   "source": "https://ar.wikisource.org/wiki/خالد_أمها_وأنت_أبوها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "53090c1b122ad5367917a30581f8719248ff7950"
+  },
+  {
+   "file": "ابن الرومي - خلياني عند اصطكاك الخصوم.txt",
+   "title": "خلياني عند اصطكاك الخصوم",
+   "poet": "ابن الرومي",
+   "verses": 41,
+   "chars": 2197,
+   "source": "https://ar.wikisource.org/wiki/خلياني_عند_اصطكاك_الخصوم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cb89c26b79098ca9f9ec7c63d46d24c758ad5935"
+  },
+  {
+   "file": "ابن الرومي - زعم الناس أن للسَّعْدِ نَجْما.txt",
+   "title": "زعم الناس أن للسَّعْدِ نَجْما",
+   "poet": "ابن الرومي",
+   "verses": 4,
+   "chars": 247,
+   "source": "https://ar.wikisource.org/wiki/زعم_الناس_أن_للسعد_نجما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8cce9ceb22636981ef939e8ea246d8722d84a0c9"
+  },
+  {
+   "file": "ابن الرومي - عزَّتْ مطالب دُنيا كلِّ ذي أدبٍ.txt",
+   "title": "عزَّتْ مطالب دُنيا كلِّ ذي أدبٍ",
+   "poet": "ابن الرومي",
+   "verses": 9,
+   "chars": 757,
+   "source": "https://ar.wikisource.org/wiki/عزت_مطالب_دنيا_كل_ذي_أدب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fedd9077147dd54e706698dd4ac0adb68633a349"
+  },
+  {
+   "file": "ابن الرومي - عينَّي هذا ربيع الدَّمع فاحتشدا.txt",
+   "title": "عينَّي هذا ربيع الدَّمع فاحتشدا",
+   "poet": "ابن الرومي",
+   "verses": 20,
+   "chars": 1144,
+   "source": "https://ar.wikisource.org/wiki/عيني_هذا_ربيع_الدمع_فاحتشدا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "61ddebbaf89fa5ceda8c2f227c030a6b95ebfb71"
+  },
+  {
+   "file": "ابن الرومي - فرحَ الناسُ أن تَهيَّأ في الفِطْ.txt",
+   "title": "فرحَ الناسُ أن تَهيَّأ في الفِطْ",
+   "poet": "ابن الرومي",
+   "verses": 4,
+   "chars": 226,
+   "source": "https://ar.wikisource.org/wiki/فرح_الناس_أن_تهيأ_في_الفط",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "64d383c08ce0a5744101447b559e04c728d6a0be"
+  },
+  {
+   "file": "ابن الرومي - قالوا انتبِذْ قلت مهلاً.txt",
+   "title": "قالوا انتبِذْ قلت مهلاً",
+   "poet": "ابن الرومي",
+   "verses": 24,
+   "chars": 881,
+   "source": "https://ar.wikisource.org/wiki/قالوا_انتبذ_قلت_مهلا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1e062fac05967fbf4bb6c9fbf66ff5d8cce80452"
+  },
+  {
+   "file": "ابن الرومي - قل للأُلَى حرموني إذ مدحتُهُمُ.txt",
+   "title": "قل للأُلَى حرموني إذ مدحتُهُمُ",
+   "poet": "ابن الرومي",
+   "verses": 9,
+   "chars": 578,
+   "source": "https://ar.wikisource.org/wiki/قل_للألى_حرموني_إذ_مدحتهم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2cdb5a4d8cb75a121f16e3d78454d1a90508f938"
+  },
+  {
+   "file": "ابن المعتز - أخذتْ من شبابيَ الأيامُ.txt",
+   "title": "أخذتْ من شبابيَ الأيامُ",
+   "poet": "ابن المعتز",
+   "verses": 10,
+   "chars": 589,
+   "source": "https://ar.wikisource.org/wiki/أخذت_من_شبابي_الأيام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f7e08077cc5659a6cec01de46825682f8ba5cadc"
+  },
+  {
+   "file": "ابن المعتز - ألا مَن لَعينٍ وتَسكابِها.txt",
+   "title": "ألا مَن لَعينٍ وتَسكابِها",
+   "poet": "ابن المعتز",
+   "verses": 40,
+   "chars": 2097,
+   "source": "https://ar.wikisource.org/wiki/ألا_من_لعين_وتسكابها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ef388e57388cc2177edbff3eb3b37b499aa7b885"
+  },
+  {
+   "file": "ابن المعتز - رَفَعْتُ يدي أستوهِبُ الله صِحّة ً.txt",
+   "title": "رَفَعْتُ يدي أستوهِبُ الله صِحّة ً",
+   "poet": "ابن المعتز",
+   "verses": 4,
+   "chars": 289,
+   "source": "https://ar.wikisource.org/wiki/رفعت_يدي_أستوهب_الله_صحة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c4f0b1a8954e87ec4605f38eaf609e2b2a85006f"
+  },
+  {
+   "file": "ابن المعتز - سأُثني على عَهدِ المَطيرَة ِ والقَصرِ.txt",
+   "title": "سأُثني على عَهدِ المَطيرَة ِ والقَصرِ",
+   "poet": "ابن المعتز",
+   "verses": 25,
+   "chars": 1737,
+   "source": "https://ar.wikisource.org/wiki/سأثني_على_عهد_المطيرة_والقصر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "709a28f4bd3a31552bdadc6b24807afaa94a717c"
+  },
+  {
+   "file": "ابن النبيه - آنست بالعراق برقا منيرا.txt",
+   "title": "آنست بالعراق برقا منيرا",
+   "poet": "ابن النبيه",
+   "verses": 20,
+   "chars": 1095,
+   "source": "https://ar.wikisource.org/wiki/آنست_بالعراق_برقا_منيرا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0b909c160ba40ea7a5ced0145b66e8eb80e5d75e"
+  },
+  {
+   "file": "ابن النبيه - بغداد مكتنا وأحمد أحمد.txt",
+   "title": "بغداد مكتنا وأحمد أحمد",
+   "poet": "ابن النبيه",
+   "verses": 39,
+   "chars": 2011,
+   "source": "https://ar.wikisource.org/wiki/بغداد_مكتنا_وأحمد_أحمد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e0ba245e21a634d5f97681a3e08aeeec546a96c2"
+  },
+  {
+   "file": "ابن تيمية - القصيدة اللامية.txt",
+   "title": "القصيدة اللامية",
+   "poet": "ابن تيمية",
+   "verses": 16,
+   "chars": 1437,
+   "source": "https://ar.wikisource.org/wiki/القصيدة_اللامية_لابن_تيمية",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "208ff735605a97fb93a746cdffda4b3bdd8fef40"
+  },
+  {
+   "file": "ابن دارج القسطلي - إزرع المعروف حزنا وسهلا.txt",
+   "title": "إزرع المعروف حزنا وسهلا",
+   "poet": "ابن دارج القسطلي",
+   "verses": 28,
+   "chars": 1277,
+   "source": "https://ar.wikisource.org/wiki/إزرع_المعروف_حزنا_وسهلا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aa71c6013c73aafdfdb68678063702cda34c8575"
+  },
+  {
+   "file": "ابن دارج القسطلي - جاءتك خاضعة أعناقها الأمم.txt",
+   "title": "جاءتك خاضعة أعناقها الأمم",
+   "poet": "ابن دارج القسطلي",
+   "verses": 39,
+   "chars": 2186,
+   "source": "https://ar.wikisource.org/wiki/جاءتك_خاضعة_أعناقها_الأمم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c4514694721952af67ca071f216ea9ff637c81b9"
+  },
+  {
+   "file": "ابن دارج القسطلي - سر سار صنع الله حيث تسير.txt",
+   "title": "سر سار صنع الله حيث تسير",
+   "poet": "ابن دارج القسطلي",
+   "verses": 29,
+   "chars": 1450,
+   "source": "https://ar.wikisource.org/wiki/سر_سار_صنع_الله_حيث_تسير",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "91eac825cb389360aa399f723f1889249f281b48"
+  },
+  {
+   "file": "ابن دارج القسطلي - شكرا لمن أعطاك ما أعطاكا.txt",
+   "title": "شكرا لمن أعطاك ما أعطاكا",
+   "poet": "ابن دارج القسطلي",
+   "verses": 30,
+   "chars": 1576,
+   "source": "https://ar.wikisource.org/wiki/شكرا_لمن_أعطاك_ما_أعطاكا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3b3c1a16419e31d3d6d497002fa8cedbb0dc6521"
+  },
+  {
+   "file": "ابن دريد - أهلاً وسهلاً بالذينً أودُّهمْ.txt",
+   "title": "أهلاً وسهلاً بالذينً أودُّهمْ",
+   "poet": "ابن دريد",
+   "verses": 6,
+   "chars": 413,
+   "source": "https://ar.wikisource.org/wiki/أهلا_وسهلا_بالذين_أودهم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "47ad05b2a7a7546ec00b045f57e8954a51e285f5"
+  },
+  {
+   "file": "ابن زمرك - أسائل بدر التم كيف هلاله.txt",
+   "title": "أسائل بدر التم كيف هلاله",
+   "poet": "ابن زمرك",
+   "verses": 3,
+   "chars": 155,
+   "source": "https://ar.wikisource.org/wiki/أسائل_بدر_التم_كيف_هلاله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "108242f1b06bdfc1ca2675bc19b5f4538e8e66eb"
+  },
+  {
+   "file": "ابن زمرك - ضريح أمير المسلمين محمد.txt",
+   "title": "ضريح أمير المسلمين محمد",
+   "poet": "ابن زمرك",
+   "verses": 38,
+   "chars": 2117,
+   "source": "https://ar.wikisource.org/wiki/ضريح_أمير_المسلمين_محمد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9bdc62d42c47f31337d86b8ef5630cfaf9093b7c"
+  },
+  {
+   "file": "ابن شهاب - أنادي وكم ناديت سرّاً وإعلاناً.txt",
+   "title": "أنادي وكم ناديت سرّاً وإعلاناً",
+   "poet": "ابن شهاب",
+   "verses": 29,
+   "chars": 1758,
+   "source": "https://ar.wikisource.org/wiki/أنادي_وكم_ناديت_سرا_وإعلانا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "098cc6a3353203a482248f34b5b2b7c36824087d"
+  },
+  {
+   "file": "ابن شهاب - إذ كنت ذا عين إلى المجد رامقه.txt",
+   "title": "إذ كنت ذا عين إلى المجد رامقه",
+   "poet": "ابن شهاب",
+   "verses": 31,
+   "chars": 1789,
+   "source": "https://ar.wikisource.org/wiki/إذ_كنت_ذا_عين_إلى_المجد_رامقه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "59c57f54e3a58876aaadec5c5a3564fed9c88dc6"
+  },
+  {
+   "file": "ابن شهاب - جناية ليس بالمسؤول جانيها.txt",
+   "title": "جناية ليس بالمسؤول جانيها",
+   "poet": "ابن شهاب",
+   "verses": 24,
+   "chars": 1359,
+   "source": "https://ar.wikisource.org/wiki/جناية_ليس_بالمسؤول_جانيها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0b7e359c9ea0553d3ce78bf7e22792fe5f94908c"
+  },
+  {
+   "file": "ابن شهاب - زحزح البدر نقابه.txt",
+   "title": "زحزح البدر نقابه",
+   "poet": "ابن شهاب",
+   "verses": 27,
+   "chars": 983,
+   "source": "https://ar.wikisource.org/wiki/زحزح_البدر_نقابه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a81bd18640baf295bd6f0c1ceba4fe3cff5e6a01"
+  },
+  {
+   "file": "ابن شهاب - صحت في صحبي بمجلسهم.txt",
+   "title": "صحت في صحبي بمجلسهم",
+   "poet": "ابن شهاب",
+   "verses": 11,
+   "chars": 445,
+   "source": "https://ar.wikisource.org/wiki/صحت_في_صحبي_بمجلسهم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "97a06f9f82f1e3e16e42e5001e342b671ee5bb73"
+  },
+  {
+   "file": "ابن شهاب - غلت يد العادي إلى صدره.txt",
+   "title": "غلت يد العادي إلى صدره",
+   "poet": "ابن شهاب",
+   "verses": 33,
+   "chars": 1545,
+   "source": "https://ar.wikisource.org/wiki/غلت_يد_العادي_إلى_صدره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ea4da89b795fc1c3ceb45110b3e9d3b21ab8b90e"
+  },
+  {
+   "file": "ابن شهاب - قالوا الإمام أبو حنيفة مرجىء.txt",
+   "title": "قالوا الإمام أبو حنيفة مرجىء",
+   "poet": "ابن شهاب",
+   "verses": 8,
+   "chars": 430,
+   "source": "https://ar.wikisource.org/wiki/قالوا_الإمام_أبو_حنيفة_مرجىء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c72b76fb1d37451d348ad1a6bb22b1af5b346a6b"
+  },
+  {
+   "file": "ابن شهاب - قل لابن سنار بؤتا.txt",
+   "title": "قل لابن سنار بؤتا",
+   "poet": "ابن شهاب",
+   "verses": 37,
+   "chars": 1333,
+   "source": "https://ar.wikisource.org/wiki/قل_لابن_سنار_بؤتا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0027ab1970e2bbdc3f626a0e4662157b3dea791b"
+  },
+  {
+   "file": "ابن شيخان السالمي - أسيدنا السلطان فيصل لم يزل.txt",
+   "title": "أسيدنا السلطان فيصل لم يزل",
+   "poet": "ابن شيخان السالمي",
+   "verses": 15,
+   "chars": 1166,
+   "source": "https://ar.wikisource.org/wiki/أسيدنا_السلطان_فيصل_لم_يزل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5f96207079a4654f87935267f95a6d128f1b76a5"
+  },
+  {
+   "file": "ابن شيخان السالمي - غنىَّ أغن بروضة غناءِ.txt",
+   "title": "غنىَّ أغن بروضة غناءِ",
+   "poet": "ابن شيخان السالمي",
+   "verses": 23,
+   "chars": 1630,
+   "source": "https://ar.wikisource.org/wiki/غنى_أغن_بروضة_غناء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a0b85e2ac0d1fd1436097f4756671a3e623c07f1"
+  },
+  {
+   "file": "ابن عبد ربه - خليفة ُ اللّهِ وابنُ عمِّ رسو.txt",
+   "title": "خليفة ُ اللّهِ وابنُ عمِّ رسو",
+   "poet": "ابن عبد ربه",
+   "verses": 21,
+   "chars": 1231,
+   "source": "https://ar.wikisource.org/wiki/خليفة_الله_وابن_عم_رسو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3b369a1d89f6d8b9e2e4d47be869c66fb17b19c1"
+  },
+  {
+   "file": "ابن مشرف - الحمد لله الاله الواحد.txt",
+   "title": "الحمد لله الاله الواحد",
+   "poet": "ابن مشرف",
+   "verses": 12,
+   "chars": 574,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_الاله_الواحد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8721d48104f243818c91b9a6d80052147f4f2528"
+  },
+  {
+   "file": "ابن مشرف - الحمد لله حمدا دائما وكفى.txt",
+   "title": "الحمد لله حمدا دائما وكفى",
+   "poet": "ابن مشرف",
+   "verses": 5,
+   "chars": 284,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_حمدا_دائما_وكفى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b4ae40c9677836a9ec4e9e8a49484e5a582d2d35"
+  },
+  {
+   "file": "ابن مشرف - الليل غشا الدنيا أم الأفق مسود.txt",
+   "title": "الليل غشا الدنيا أم الأفق مسود",
+   "poet": "ابن مشرف",
+   "verses": 37,
+   "chars": 2147,
+   "source": "https://ar.wikisource.org/wiki/الليل_غشا_الدنيا_أم_الأفق_مسود",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "88876bc363d8e995f4f50fd6368621ce6f601ab3"
+  },
+  {
+   "file": "ابن مشرف - بشراك يا منفق الأموال بالخلف.txt",
+   "title": "بشراك يا منفق الأموال بالخلف",
+   "poet": "ابن مشرف",
+   "verses": 27,
+   "chars": 1560,
+   "source": "https://ar.wikisource.org/wiki/بشراك_يا_منفق_الأموال_بالخلف",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6f33e05797348d94a80f47f94589d20b4f8364a3"
+  },
+  {
+   "file": "ابن مشرف - تبكي الحساء بدمع سافح جارى.txt",
+   "title": "تبكي الحساء بدمع سافح جارى",
+   "poet": "ابن مشرف",
+   "verses": 38,
+   "chars": 2101,
+   "source": "https://ar.wikisource.org/wiki/تبكي_الحساء_بدمع_سافح_جارى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a78c2123c899907798e902afb3abee6cb1374205"
+  },
+  {
+   "file": "ابن مشرف - تلألأت بك للإسلام أنوار.txt",
+   "title": "تلألأت بك للإسلام أنوار",
+   "poet": "ابن مشرف",
+   "verses": 41,
+   "chars": 2234,
+   "source": "https://ar.wikisource.org/wiki/تلألأت_بك_للإسلام_أنوار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8ffe86c15cc2af05dd2711bc6cf073e2ad6282a2"
+  },
+  {
+   "file": "ابن مشرف - خرجنا والأمير بنجم سعد.txt",
+   "title": "خرجنا والأمير بنجم سعد",
+   "poet": "ابن مشرف",
+   "verses": 20,
+   "chars": 981,
+   "source": "https://ar.wikisource.org/wiki/خرجنا_والأمير_بنجم_سعد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f2d142425b3c7c5f6a83d81621c07df7735a1f3b"
+  },
+  {
+   "file": "ابن مشرف - سبحان من عقد الأمور وحلها.txt",
+   "title": "سبحان من عقد الأمور وحلها",
+   "poet": "ابن مشرف",
+   "verses": 30,
+   "chars": 1580,
+   "source": "https://ar.wikisource.org/wiki/سبحان_من_عقد_الأمور_وحلها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fcc3b19456c280b952b100ac7280332f707e5c4b"
+  },
+  {
+   "file": "ابن نباتة المصري - أبا الحسنِ الإمام عليك منا.txt",
+   "title": "أبا الحسنِ الإمام عليك منا",
+   "poet": "ابن نباتة المصري",
+   "verses": 3,
+   "chars": 161,
+   "source": "https://ar.wikisource.org/wiki/أبا_الحسن_الإمام_عليك_منا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3fd6c5bd76a1dcf0124067fea0449ff537d8e897"
+  },
+  {
+   "file": "ابن نباتة المصري - إن الإمامين مدّ الله ظلهما.txt",
+   "title": "إن الإمامين مدّ الله ظلهما",
+   "poet": "ابن نباتة المصري",
+   "verses": 2,
+   "chars": 121,
+   "source": "https://ar.wikisource.org/wiki/إن_الإمامين_مد_الله_ظلهما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "846f40eb183c4ba56ca9f8c955671ccf134e070e"
+  },
+  {
+   "file": "ابن نباتة المصري - بقيت لحمدٍ مثل فضلك واف.txt",
+   "title": "بقيت لحمدٍ مثل فضلك واف",
+   "poet": "ابن نباتة المصري",
+   "verses": 29,
+   "chars": 1592,
+   "source": "https://ar.wikisource.org/wiki/بقيت_لحمد_مثل_فضلك_واف",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e51b7aea6eca32e0046cd956c778dff19e3531a0"
+  },
+  {
+   "file": "ابن نباتة المصري - جل الإمام عن الأشعار يعرضها.txt",
+   "title": "جل الإمام عن الأشعار يعرضها",
+   "poet": "ابن نباتة المصري",
+   "verses": 6,
+   "chars": 340,
+   "source": "https://ar.wikisource.org/wiki/جل_الإمام_عن_الأشعار_يعرضها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d0f9213d34b718610e9e66ea1b3c812305b9cd43"
+  },
+  {
+   "file": "ابن نباتة المصري - في مرشفيه سلاف الراح من عصره.txt",
+   "title": "في مرشفيه سلاف الراح من عصره",
+   "poet": "ابن نباتة المصري",
+   "verses": 35,
+   "chars": 2019,
+   "source": "https://ar.wikisource.org/wiki/في_مرشفيه_سلاف_الراح_من_عصره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b8b89cc42890ae36f8ad12cff48aa01f7f45573d"
+  },
+  {
+   "file": "الأبيوردي - الفَجْرُ يا سَعْدَ بَني مُعاذِ.txt",
+   "title": "الفَجْرُ يا سَعْدَ بَني مُعاذِ",
+   "poet": "الأبيوردي",
+   "verses": 20,
+   "chars": 1373,
+   "source": "https://ar.wikisource.org/wiki/الفجر_يا_سعد_بني_معاذ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2a686b0547cad2a62b1239c10f08bad3bf0ac763"
+  },
+  {
+   "file": "الأبيوردي - خاض الدُّجى -وَرِواقُ اللَّيل مَسدولِ.txt",
+   "title": "خاض الدُّجى -وَرِواقُ اللَّيل مَسدولِ",
+   "poet": "الأبيوردي",
+   "verses": 30,
+   "chars": 2237,
+   "source": "https://ar.wikisource.org/wiki/خاض_الدجى_-ورواق_الليل_مسدول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8add222aa09162d74a56e16845a003ecf1b69eb1"
+  },
+  {
+   "file": "الأخطل - ألمْ تشكرْ لنا كلبٌ بأنا.txt",
+   "title": "ألمْ تشكرْ لنا كلبٌ بأنا",
+   "poet": "الأخطل",
+   "verses": 19,
+   "chars": 1112,
+   "source": "https://ar.wikisource.org/wiki/ألم_تشكر_لنا_كلب_بأنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2253f417eebc397a442f85798d75fa2956d0b1e7"
+  },
+  {
+   "file": "الأخطل - زعموا ولم أكُ شاهداً لمقامة ٍ.txt",
+   "title": "زعموا ولم أكُ شاهداً لمقامة ٍ",
+   "poet": "الأخطل",
+   "verses": 2,
+   "chars": 135,
+   "source": "https://ar.wikisource.org/wiki/زعموا_ولم_أك_شاهدا_لمقامة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6eb27ea0cfbe6e08b5e9c2e0b40f6ee56ef2601f"
+  },
+  {
+   "file": "الأعشى - ذَرِيني لكِ الوَيْلاتُ آتي الغَوَانِيَا.txt",
+   "title": "ذَرِيني لكِ الوَيْلاتُ آتي الغَوَانِيَا",
+   "poet": "الأعشى",
+   "verses": 18,
+   "chars": 1349,
+   "source": "https://ar.wikisource.org/wiki/ذريني_لك_الويلات_آتي_الغوانيا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d0995d12ae71a6f6376937493be149ad6fc73187"
+  },
+  {
+   "file": "الأقيشر السعدي - أبـا مُعْرِضٍ كُنْ أنْتَ إنْ مُتُّ دافني.txt",
+   "title": "أبـا مُعْرِضٍ كُنْ أنْتَ إنْ مُتُّ دافني",
+   "poet": "الأقيشر السعدي",
+   "verses": 4,
+   "chars": 336,
+   "source": "https://ar.wikisource.org/wiki/أبـا_معرض_كن_أنت_إن_مت_دافني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4a0e92177a62f26c057149804ef908a170c5ef4f"
+  },
+  {
+   "file": "الإمام الشافعي - تَوكلْتُ في رِزْقي عَلَى اللَّهِ خَالقي.txt",
+   "title": "تَوكلْتُ في رِزْقي عَلَى اللَّهِ خَالقي",
+   "poet": "الإمام الشافعي",
+   "verses": 4,
+   "chars": 287,
+   "source": "https://ar.wikisource.org/wiki/توكلت_في_رزقي_على_الله_خالقي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c5a461a58c74f5e62791671f9b760c9817300eaf"
+  },
+  {
+   "file": "الإمام الشافعي - شهدتُ بأنَّ الله لا ربَّ غيرهُ.txt",
+   "title": "شهدتُ بأنَّ الله لا ربَّ غيرهُ",
+   "poet": "الإمام الشافعي",
+   "verses": 5,
+   "chars": 336,
+   "source": "https://ar.wikisource.org/wiki/شهدتُ_بأنَّ_الله_لا_ربَّ_غيرهُ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "668e340a802b81267c84d4e81f6b93e7ee2b9feb"
+  },
+  {
+   "file": "الباخرزي - رعـى اللهُ أحبابَنـا الظـاعنينَ.txt",
+   "title": "رعـى اللهُ أحبابَنـا الظـاعنينَ",
+   "poet": "الباخرزي",
+   "verses": 3,
+   "chars": 171,
+   "source": "https://ar.wikisource.org/wiki/رعـى_الله_أحبابنـا_الظـاعنين",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5c01f7f0f87797e12c4652ba4b3879f08829f054"
+  },
+  {
+   "file": "البحتري - أبا حسن إن حسن العزا.txt",
+   "title": "أبا حسن إن حسن العزا",
+   "poet": "البحتري",
+   "verses": 5,
+   "chars": 341,
+   "source": "https://ar.wikisource.org/wiki/أبا_حسن_إن_حسن_العزا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2d68c1de6614d73f946374ee11bcde5dcc823df1"
+  },
+  {
+   "file": "البحتري - أبلغ لديك عبيد الله مألكة.txt",
+   "title": "أبلغ لديك عبيد الله مألكة",
+   "poet": "البحتري",
+   "verses": 6,
+   "chars": 502,
+   "source": "https://ar.wikisource.org/wiki/أبلغ_لديك_عبيد_الله_مألكة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "556bd6098d0f39bceb279e2197adcf7a29dca9d0"
+  },
+  {
+   "file": "البحتري - ألا هل أتاها بالمغيب سلامي.txt",
+   "title": "ألا هل أتاها بالمغيب سلامي",
+   "poet": "البحتري",
+   "verses": 28,
+   "chars": 2150,
+   "source": "https://ar.wikisource.org/wiki/ألا_هل_أتاها_بالمغيب_سلامي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f90a8d0d9a389483585db93e022a3d17197b256b"
+  },
+  {
+   "file": "البحتري - باكرتنا بواكر الوسمي.txt",
+   "title": "باكرتنا بواكر الوسمي",
+   "poet": "البحتري",
+   "verses": 11,
+   "chars": 781,
+   "source": "https://ar.wikisource.org/wiki/باكرتنا_بواكر_الوسمي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c2bca07bdecb540ba5d3e34a140c66b517971eca"
+  },
+  {
+   "file": "البحتري - بطول ضنى جسمي بكم وتبلدي.txt",
+   "title": "بطول ضنى جسمي بكم وتبلدي",
+   "poet": "البحتري",
+   "verses": 5,
+   "chars": 264,
+   "source": "https://ar.wikisource.org/wiki/بطول_ضنى_جسمي_بكم_وتبلدي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c51538ed1be459aec79fe034c8a97a586042c067"
+  },
+  {
+   "file": "البحتري - خيال يعتريني في المنام.txt",
+   "title": "خيال يعتريني في المنام",
+   "poet": "البحتري",
+   "verses": 38,
+   "chars": 2715,
+   "source": "https://ar.wikisource.org/wiki/خيال_يعتريني_في_المنام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "667fd926addfe07bd03602db61055ef08456a4cf"
+  },
+  {
+   "file": "البحتري - دواعي الحين سقن إلى نجاح.txt",
+   "title": "دواعي الحين سقن إلى نجاح",
+   "poet": "البحتري",
+   "verses": 10,
+   "chars": 479,
+   "source": "https://ar.wikisource.org/wiki/دواعي_الحين_سقن_إلى_نجاح",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "453d944abadae37948bbb2f7e9e019359f34949a"
+  },
+  {
+   "file": "البحتري - عهد المشوق بوصل الأنس الخرد.txt",
+   "title": "عهد المشوق بوصل الأنس الخرد",
+   "poet": "البحتري",
+   "verses": 16,
+   "chars": 912,
+   "source": "https://ar.wikisource.org/wiki/عهد_المشوق_بوصل_الأنس_الخرد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "804724117062c3e0442283b03cad42cc1052b31f"
+  },
+  {
+   "file": "البرعي - صدوا عن الصبِّ الكئيبِ وأعرضوا.txt",
+   "title": "صدوا عن الصبِّ الكئيبِ وأعرضوا",
+   "poet": "البرعي",
+   "verses": 31,
+   "chars": 1879,
+   "source": "https://ar.wikisource.org/wiki/صدوا_عن_الصب_الكئيب_وأعرضوا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f1ff69858acbe51b18a8493c66c1f35f37e73043"
+  },
+  {
+   "file": "البرعي - قفْ بالخضوعِ ونادِ ربكَ يا هو.txt",
+   "title": "قفْ بالخضوعِ ونادِ ربكَ يا هو",
+   "poet": "البرعي",
+   "verses": 37,
+   "chars": 2170,
+   "source": "https://ar.wikisource.org/wiki/قف_بالخضوع_وناد_ربك_يا_هو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "53f9cdd7e1f2950763b4837fcd9246982f71e497"
+  },
+  {
+   "file": "الحداد القيسي - أَسْتَوْدِعُ الرحمنَ مُسْتَوْدَعِي.txt",
+   "title": "أَسْتَوْدِعُ الرحمنَ مُسْتَوْدَعِي",
+   "poet": "الحداد القيسي",
+   "verses": 3,
+   "chars": 179,
+   "source": "https://ar.wikisource.org/wiki/أستودع_الرحمن_مستودعي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "18651c4d62a405494fa4fa3ac74e271d6c115264"
+  },
+  {
+   "file": "الحطيئة - قالت أمامة ُ عرسي وهي خالية.txt",
+   "title": "قالت أمامة ُ عرسي وهي خالية",
+   "poet": "الحطيئة",
+   "verses": 7,
+   "chars": 479,
+   "source": "https://ar.wikisource.org/wiki/قالت_أمامة_عرسي_وهي_خالية",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "20fcfe68ecf9c9283aed33fc61e8dc14fdd17ca2"
+  },
+  {
+   "file": "الخنساء - طَرَقَ النّعيُّ على صُفَيْنَة َ غُدْوَة ً.txt",
+   "title": "طَرَقَ النّعيُّ على صُفَيْنَة َ غُدْوَة ً",
+   "poet": "الخنساء",
+   "verses": 9,
+   "chars": 548,
+   "source": "https://ar.wikisource.org/wiki/طرق_النعي_على_صفينة_غدوة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c7c1e8c66544a8dcb067de7d5479a69a7368e52a"
+  },
+  {
+   "file": "الخُبز أَرزي - أتجرؤ في تلبيس ذكرك في ذكري.txt",
+   "title": "أتجرؤ في تلبيس ذكرك في ذكري",
+   "poet": "الخُبز أَرزي",
+   "verses": 15,
+   "chars": 941,
+   "source": "https://ar.wikisource.org/wiki/أتجرؤ_في_تلبيس_ذكرك_في_ذكري",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8080a08a512b9662e151d42ef58134c3b04a533f"
+  },
+  {
+   "file": "الخُبز أَرزي - أستغفر اللَه إن اللَه غفار.txt",
+   "title": "أستغفر اللَه إن اللَه غفار",
+   "poet": "الخُبز أَرزي",
+   "verses": 5,
+   "chars": 297,
+   "source": "https://ar.wikisource.org/wiki/أستغفر_الله_إن_الله_غفار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "17ea56b9e35c6b25fdcf66001d392ce29442064b"
+  },
+  {
+   "file": "الخُبز أَرزي - بكم غفلة عما بنا من هواكم.txt",
+   "title": "بكم غفلة عما بنا من هواكم",
+   "poet": "الخُبز أَرزي",
+   "verses": 2,
+   "chars": 139,
+   "source": "https://ar.wikisource.org/wiki/بكم_غفلة_عما_بنا_من_هواكم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "932fa8b737bf2ff52d62ced1d39d01eb9f6f1d88"
+  },
+  {
+   "file": "الخُبز أَرزي - ذهبت أطلب ألفاظاً أُخاطبه.txt",
+   "title": "ذهبت أطلب ألفاظاً أُخاطبه",
+   "poet": "الخُبز أَرزي",
+   "verses": 10,
+   "chars": 629,
+   "source": "https://ar.wikisource.org/wiki/ذهبت_أطلب_ألفاظا_أخاطبه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "dcabf8d12ab4dd33776091bd1dfadfafe6b03f2f"
+  },
+  {
+   "file": "السري الرفاء - أُقَارِعُ أَعْدَاءَ النَّبِيِّ وَ آلِهِ.txt",
+   "title": "أُقَارِعُ أَعْدَاءَ النَّبِيِّ وَ آلِهِ",
+   "poet": "السري الرفاء",
+   "verses": 6,
+   "chars": 540,
+   "source": "https://ar.wikisource.org/wiki/أقارع_أعداء_النبي_و_آله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1d5f0d18b4df151b1f2a01199f1139580af87459"
+  },
+  {
+   "file": "السري الرفاء - فتوحُك رَدَّتْ بَهجة َ المُلكِ سَرمَدا.txt",
+   "title": "فتوحُك رَدَّتْ بَهجة َ المُلكِ سَرمَدا",
+   "poet": "السري الرفاء",
+   "verses": 40,
+   "chars": 2922,
+   "source": "https://ar.wikisource.org/wiki/فتوحك_ردت_بهجة_الملك_سرمدا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "25a5389ef548f316b37b33dcb0d56004bf2d154f"
+  },
+  {
+   "file": "السيد الحميري - أقول لما رأيت الناس قد ذهبوا.txt",
+   "title": "أقول لما رأيت الناس قد ذهبوا",
+   "poet": "السيد الحميري",
+   "verses": 18,
+   "chars": 1006,
+   "source": "https://ar.wikisource.org/wiki/أقول_لما_رأيت_الناس_قد_ذهبوا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "16a610ae5674b7bfa9448a6ab0e318e689624c46"
+  },
+  {
+   "file": "السيد الحميري - أليس علي كان أول مؤمن.txt",
+   "title": "أليس علي كان أول مؤمن",
+   "poet": "السيد الحميري",
+   "verses": 13,
+   "chars": 750,
+   "source": "https://ar.wikisource.org/wiki/أليس_علي_كان_أول_مؤمن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e6a989f9e9d0f3556a072b0248b66307266877d8"
+  },
+  {
+   "file": "السيد الحميري - بعث النبي فما تلبث بعده.txt",
+   "title": "بعث النبي فما تلبث بعده",
+   "poet": "السيد الحميري",
+   "verses": 9,
+   "chars": 496,
+   "source": "https://ar.wikisource.org/wiki/بعث_النبي_فما_تلبث_بعده",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2fe69ae3aca1ea4719074fb1c85b4d821d4f97dd"
+  },
+  {
+   "file": "السيد الحميري - بلغ الهوى بفؤادك المجهودا.txt",
+   "title": "بلغ الهوى بفؤادك المجهودا",
+   "poet": "السيد الحميري",
+   "verses": 17,
+   "chars": 907,
+   "source": "https://ar.wikisource.org/wiki/بلغ_الهوى_بفؤادك_المجهودا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5412290623120a95778f794a754720e4cc5de730"
+  },
+  {
+   "file": "السيد الحميري - به وصى النبي غداة خم.txt",
+   "title": "به وصى النبي غداة خم",
+   "poet": "السيد الحميري",
+   "verses": 6,
+   "chars": 281,
+   "source": "https://ar.wikisource.org/wiki/به_وصى_النبي_غداة_خم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3760cb15ab9cf471880c44030798c7226d301c4c"
+  },
+  {
+   "file": "السيد الحميري - بيت الرسالة والنبوة والذين.txt",
+   "title": "بيت الرسالة والنبوة والذين",
+   "poet": "السيد الحميري",
+   "verses": 24,
+   "chars": 1229,
+   "source": "https://ar.wikisource.org/wiki/بيت_الرسالة_والنبوة_والذين",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c1d2b9fe077617ff4ee0665695b6a491c8d5b548"
+  },
+  {
+   "file": "السيد الحميري - توفي النبي عليه السلام.txt",
+   "title": "توفي النبي عليه السلام",
+   "poet": "السيد الحميري",
+   "verses": 11,
+   "chars": 502,
+   "source": "https://ar.wikisource.org/wiki/توفي_النبي_عليه_السلام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9a43c9243c18c60003e39c7db292cd991dedc35c"
+  },
+  {
+   "file": "السيد الحميري - خف يا محمد فالق الأصباح.txt",
+   "title": "خف يا محمد فالق الأصباح",
+   "poet": "السيد الحميري",
+   "verses": 10,
+   "chars": 506,
+   "source": "https://ar.wikisource.org/wiki/خف_يا_محمد_فالق_الأصباح",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8a4f26602bf86f52c230e40634d6019350962079"
+  },
+  {
+   "file": "السيد الحميري - ذاك قسيم النار من قيله.txt",
+   "title": "ذاك قسيم النار من قيله",
+   "poet": "السيد الحميري",
+   "verses": 16,
+   "chars": 775,
+   "source": "https://ar.wikisource.org/wiki/ذاك_قسيم_النار_من_قيله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9e73be6c2bd754bf72d1e4205945e181b50a6262"
+  },
+  {
+   "file": "السيد الحميري - سلطان أمهما الزهراء منجبة.txt",
+   "title": "سلطان أمهما الزهراء منجبة",
+   "poet": "السيد الحميري",
+   "verses": 4,
+   "chars": 222,
+   "source": "https://ar.wikisource.org/wiki/سلطان_أمهما_الزهراء_منجبة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3e3189a2a4908778cfd4252d6412364a74d5530c"
+  },
+  {
+   "file": "السيد الحميري - شفيت من نعثل في نحت أثلته.txt",
+   "title": "شفيت من نعثل في نحت أثلته",
+   "poet": "السيد الحميري",
+   "verses": 12,
+   "chars": 601,
+   "source": "https://ar.wikisource.org/wiki/شفيت_من_نعثل_في_نحت_أثلته",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "46067d9f0f359910ed2439d65e82197d1c1ecf29"
+  },
+  {
+   "file": "السيد الحميري - صح قولي بالإمامة.txt",
+   "title": "صح قولي بالإمامة",
+   "poet": "السيد الحميري",
+   "verses": 6,
+   "chars": 210,
+   "source": "https://ar.wikisource.org/wiki/صح_قولي_بالإمامة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "61e3523aa50a9ff2c02a0b236a997967b6f4365e"
+  },
+  {
+   "file": "السيد الحميري - علي عليه ردت الشمس مرة.txt",
+   "title": "علي عليه ردت الشمس مرة",
+   "poet": "السيد الحميري",
+   "verses": 7,
+   "chars": 355,
+   "source": "https://ar.wikisource.org/wiki/علي_عليه_ردت_الشمس_مرة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7719cedb7e0bd6266fb855a9a1cca07fe5d50b86"
+  },
+  {
+   "file": "السيد الحميري - علي وأبو ذر.txt",
+   "title": "علي وأبو ذر",
+   "poet": "السيد الحميري",
+   "verses": 14,
+   "chars": 484,
+   "source": "https://ar.wikisource.org/wiki/علي_وأبو_ذر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4abeead760e6a1b68f3de67bba1fd74e6e5bc824"
+  },
+  {
+   "file": "السيد الحميري - في قصى الطائر المشوي حين دعا.txt",
+   "title": "في قصى الطائر المشوي حين دعا",
+   "poet": "السيد الحميري",
+   "verses": 10,
+   "chars": 531,
+   "source": "https://ar.wikisource.org/wiki/في_قصى_الطائر_المشوي_حين_دعا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a3bcd42fb8bad207283329e5602d2585daf50684"
+  },
+  {
+   "file": "السيد الحميري - قائل للنبي إني غريب.txt",
+   "title": "قائل للنبي إني غريب",
+   "poet": "السيد الحميري",
+   "verses": 9,
+   "chars": 438,
+   "source": "https://ar.wikisource.org/wiki/قائل_للنبي_إني_غريب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2fecba12c41322bbdac2484c1a27e594d48b2a6d"
+  },
+  {
+   "file": "السيد الحميري - قد اطلتم في العذل والتنقيد.txt",
+   "title": "قد اطلتم في العذل والتنقيد",
+   "poet": "السيد الحميري",
+   "verses": 6,
+   "chars": 293,
+   "source": "https://ar.wikisource.org/wiki/قد_اطلتم_في_العذل_والتنقيد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ae016753602ba3be026a6f1c642acbe12897e435"
+  },
+  {
+   "file": "السيد الحميري - قل لابن عباس سمي محمد.txt",
+   "title": "قل لابن عباس سمي محمد",
+   "poet": "السيد الحميري",
+   "verses": 42,
+   "chars": 2223,
+   "source": "https://ar.wikisource.org/wiki/قل_لابن_عباس_سمي_محمد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fd32c76d5f649765138c7c6aa072e22751855bf5"
+  },
+  {
+   "file": "السيد الحميري - قل للإمام الذي ينجي بطاعته.txt",
+   "title": "قل للإمام الذي ينجي بطاعته",
+   "poet": "السيد الحميري",
+   "verses": 5,
+   "chars": 280,
+   "source": "https://ar.wikisource.org/wiki/قل_للإمام_الذي_ينجي_بطاعته",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d391e52acca7c90a5a7ae504f184cd7a8b8e783e"
+  },
+  {
+   "file": "الشريف المرتضى - إذا ما حَذرتَ الأمرَ فاجعَلْ إِزاءَه.txt",
+   "title": "إذا ما حَذرتَ الأمرَ فاجعَلْ إِزاءَه",
+   "poet": "الشريف المرتضى",
+   "verses": 6,
+   "chars": 383,
+   "source": "https://ar.wikisource.org/wiki/إذا_ما_حذرت_الأمر_فاجعل_إزاءه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ea1e3d0ba832647bf255c173d26d6f91c0091e61"
+  },
+  {
+   "file": "الفرزدق - تزود منها نظرة لم تدع له.txt",
+   "title": "تزود منها نظرة لم تدع له",
+   "poet": "الفرزدق",
+   "verses": 19,
+   "chars": 1580,
+   "source": "https://ar.wikisource.org/wiki/تزود_منها_نظرة_لم_تدع_له",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "bb6100f226acbb07275dbd687e3d508614a781cb"
+  },
+  {
+   "file": "الفرزدق - رأى عبد قيس خفقة شورت بها.txt",
+   "title": "رأى عبد قيس خفقة شورت بها",
+   "poet": "الفرزدق",
+   "verses": 20,
+   "chars": 1676,
+   "source": "https://ar.wikisource.org/wiki/رأى_عبد_قيس_خفقة_شورت_بها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1af1e69284dc8dd29d9ced4ac86d2ae7c117f0e8"
+  },
+  {
+   "file": "الهبل - آل النبي همُ أتباعُ ملتهِ.txt",
+   "title": "آل النبي همُ أتباعُ ملتهِ",
+   "poet": "الهبل",
+   "verses": 5,
+   "chars": 306,
+   "source": "https://ar.wikisource.org/wiki/آل_النبي_هم_أتباع_ملته",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f3a5b801ff2596e943be63442cb0d59b317fdeee"
+  },
+  {
+   "file": "الهبل - أنا غيظ كل مناصب.txt",
+   "title": "أنا غيظ كل مناصب",
+   "poet": "الهبل",
+   "verses": 20,
+   "chars": 823,
+   "source": "https://ar.wikisource.org/wiki/أنا_غيظ_كل_مناصب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "16235430266197b52b90459bfdf9d69db3be2f37"
+  },
+  {
+   "file": "الهبل - إن قيل من خير الورى.txt",
+   "title": "إن قيل من خير الورى",
+   "poet": "الهبل",
+   "verses": 8,
+   "chars": 298,
+   "source": "https://ar.wikisource.org/wiki/إن_قيل_من_خير_الورى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "bd06f7e85e0962f3e1aa46167e599bbf725b1722"
+  },
+  {
+   "file": "الهبل - الآن باح بمضمر الأسرار.txt",
+   "title": "الآن باح بمضمر الأسرار",
+   "poet": "الهبل",
+   "verses": 39,
+   "chars": 2096,
+   "source": "https://ar.wikisource.org/wiki/الآن_باح_بمضمر_الأسرار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "45baa1d448cec302d09263fc58b606a353982b5c"
+  },
+  {
+   "file": "الهبل - بحب الرسول وحب البتول وسبطيهما وعلي الرضى.txt",
+   "title": "بحب الرسول وحب البتول وسبطيهما وعلي الرضى",
+   "poet": "الهبل",
+   "verses": 5,
+   "chars": 235,
+   "source": "https://ar.wikisource.org/wiki/بحب_الرسول_وحب_البتول_وسبطيهما_وعلي_الرضى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a9f8c817e1ae62831da9591feb4c91e5afbf6a16"
+  },
+  {
+   "file": "الهبل - بحب المصطفى المختار قلبي مغرم مغرى.txt",
+   "title": "بحب المصطفى المختار قلبي مغرم مغرى",
+   "poet": "الهبل",
+   "verses": 7,
+   "chars": 279,
+   "source": "https://ar.wikisource.org/wiki/بحب_المصطفى_المختار_قلبي_مغرم_مغرى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6f0f880602c70007a2ff78b418d2a1d93c14357b"
+  },
+  {
+   "file": "الهبل - سقى العقيقَ فالديارَ فاللوى.txt",
+   "title": "سقى  العقيقَ   فالديارَ  فاللوى",
+   "poet": "الهبل",
+   "verses": 32,
+   "chars": 1753,
+   "source": "https://ar.wikisource.org/wiki/سقى_العقيق_فالديار_فاللوى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ff55d766761bebcf1e027aee614c64e947bf0ec5"
+  },
+  {
+   "file": "الهبل - قد آن آن تلوي العنان وتقصرا.txt",
+   "title": "قد آن آن تلوي العنان وتقصرا",
+   "poet": "الهبل",
+   "verses": 24,
+   "chars": 1278,
+   "source": "https://ar.wikisource.org/wiki/قد_آن_آن_تلوي_العنان_وتقصرا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "50ccd0773ac84c1f735ccf8500f8fc259511f025"
+  },
+  {
+   "file": "بدر شاكر السياب - اللعنات.txt",
+   "title": "اللعنات",
+   "poet": "بدر شاكر السياب",
+   "verses": 17,
+   "chars": 982,
+   "source": "https://ar.wikisource.org/wiki/اللعنات",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "445a9bd300eb5fdd87d45d977973d844016ec8f1"
+  },
+  {
+   "file": "بشار بن برد - أَبا خالِدٍ دَعْنِي وزنْجِيَّ خالِدٍ.txt",
+   "title": "أَبا خالِدٍ دَعْنِي وزنْجِيَّ خالِدٍ",
+   "poet": "بشار بن برد",
+   "verses": 7,
+   "chars": 515,
+   "source": "https://ar.wikisource.org/wiki/أبا_خالد_دعني_وزنجي_خالد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e369fb63b99c7bd64ba38dd783136c8a140f8145"
+  },
+  {
+   "file": "بشار بن برد - قَدْ لَعب الدَّهْرُ علَى هامَتِي.txt",
+   "title": "قَدْ لَعب الدَّهْرُ علَى هامَتِي",
+   "poet": "بشار بن برد",
+   "verses": 19,
+   "chars": 1051,
+   "source": "https://ar.wikisource.org/wiki/قد_لعب_الدهر_على_هامتي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ac6ed54e366fed514499124e844a3ec998888448"
+  },
+  {
+   "file": "بهاء الدين زهير - تعالوا بنا نطوي الحديث الذي جرى.txt",
+   "title": "تعالوا بنا نطوي الحديث الذي جرى",
+   "poet": "بهاء الدين زهير",
+   "verses": 10,
+   "chars": 677,
+   "source": "https://ar.wikisource.org/wiki/تعالوا_بنا_نطوي_الحديث_الذي_جرى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8bea91a387626168a37481f69645f0c79d197ab2"
+  },
+  {
+   "file": "بهاء الدين زهير - عَلا حِسُّ النّواعيرِ.txt",
+   "title": "عَلا حِسُّ النّواعيرِ",
+   "poet": "بهاء الدين زهير",
+   "verses": 24,
+   "chars": 1031,
+   "source": "https://ar.wikisource.org/wiki/علا_حس_النواعير",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "633cbe228a81330400d8058e65741ee0a86fb3fb"
+  },
+  {
+   "file": "جبران خليل جبران - آلاء فاروق المفدى.txt",
+   "title": "آلاء فاروق المفدى",
+   "poet": "جبران خليل جبران",
+   "verses": 34,
+   "chars": 1370,
+   "source": "https://ar.wikisource.org/wiki/آلاء_فاروق_المفدى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "42f7793aba985ff6d50d489f96eb4a8dd827e457"
+  },
+  {
+   "file": "جبران خليل جبران - أترى تلك الأعاريض التي.txt",
+   "title": "أترى تلك الأعاريض التي",
+   "poet": "جبران خليل جبران",
+   "verses": 23,
+   "chars": 1101,
+   "source": "https://ar.wikisource.org/wiki/أترى_تلك_الأعاريض_التي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b7c774f7b2a9033937c0a1a7749b476e4760b3bb"
+  },
+  {
+   "file": "جبران خليل جبران - أصبحت مطرانا وأنت الخوري.txt",
+   "title": "أصبحت مطرانا وأنت الخوري",
+   "poet": "جبران خليل جبران",
+   "verses": 14,
+   "chars": 658,
+   "source": "https://ar.wikisource.org/wiki/أصبحت_مطرانا_وأنت_الخوري",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4734d9ba8dead60ce17af9c5f381ae3d484a8ef6"
+  },
+  {
+   "file": "جبران خليل جبران - أقبلت حرة الشمائل تلججو.txt",
+   "title": "أقبلت حرة الشمائل تلججو",
+   "poet": "جبران خليل جبران",
+   "verses": 9,
+   "chars": 454,
+   "source": "https://ar.wikisource.org/wiki/أقبلت_حرة_الشمائل_تلججو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ca98c813445da1d2a7f34f176e68ad2547057197"
+  },
+  {
+   "file": "جبران خليل جبران - إلى أستاذنا العلم الجليل.txt",
+   "title": "إلى أستاذنا العلم الجليل",
+   "poet": "جبران خليل جبران",
+   "verses": 33,
+   "chars": 1602,
+   "source": "https://ar.wikisource.org/wiki/إلى_أستاذنا_العلم_الجليل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c99f44841fe116ad08c28946f4b784f837c3dae7"
+  },
+  {
+   "file": "جبران خليل جبران - بلغت أقصى العمر الفاني.txt",
+   "title": "بلغت أقصى العمر الفاني",
+   "poet": "جبران خليل جبران",
+   "verses": 23,
+   "chars": 982,
+   "source": "https://ar.wikisource.org/wiki/بلغت_أقصى_العمر_الفاني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "98f335e39b45c23e44e1b1a97986cd331caf54d5"
+  },
+  {
+   "file": "جبران خليل جبران - تمضي وذكرك ملء كل جنن.txt",
+   "title": "تمضي وذكرك ملء كل جنن",
+   "poet": "جبران خليل جبران",
+   "verses": 18,
+   "chars": 918,
+   "source": "https://ar.wikisource.org/wiki/تمضي_وذكرك_ملء_كل_جنن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1071eb4d401827d2ecb2aa0f1a7b6879ca1e2fad"
+  },
+  {
+   "file": "جبران خليل جبران - جمع الصحاب على هوى وإخاء.txt",
+   "title": "جمع الصحاب على هوى وإخاء",
+   "poet": "جبران خليل جبران",
+   "verses": 20,
+   "chars": 1035,
+   "source": "https://ar.wikisource.org/wiki/جمع_الصحاب_على_هوى_وإخاء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "69221ae48fcd0ccff5a030e2faacdec406e6711a"
+  },
+  {
+   "file": "جبران خليل جبران - حيوا الإمام الحق في الإسلام.txt",
+   "title": "حيوا الإمام الحق في الإسلام",
+   "poet": "جبران خليل جبران",
+   "verses": 4,
+   "chars": 203,
+   "source": "https://ar.wikisource.org/wiki/حيوا_الإمام_الحق_في_الإسلام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "bea22794d59ac55c1df0877672dc3a6d6e503fd3"
+  },
+  {
+   "file": "جبران خليل جبران - دم سالما يا صاحب اليوبيل.txt",
+   "title": "دم سالما يا صاحب اليوبيل",
+   "poet": "جبران خليل جبران",
+   "verses": 17,
+   "chars": 803,
+   "source": "https://ar.wikisource.org/wiki/دم_سالما_يا_صاحب_اليوبيل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8d45f0baea88050c4882e6ebd6808edfe490a4a5"
+  },
+  {
+   "file": "جبران خليل جبران - سبرت نهاية الإخلاص خوفا.txt",
+   "title": "سبرت نهاية الإخلاص خوفا",
+   "poet": "جبران خليل جبران",
+   "verses": 6,
+   "chars": 298,
+   "source": "https://ar.wikisource.org/wiki/سبرت_نهاية_الإخلاص_خوفا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "eed6c58ca0b5095559c6cc63bf7c6cbc5e2b3941"
+  },
+  {
+   "file": "جبران خليل جبران - فخر الرصانة والكمال.txt",
+   "title": "فخر الرصانة والكمال",
+   "poet": "جبران خليل جبران",
+   "verses": 12,
+   "chars": 468,
+   "source": "https://ar.wikisource.org/wiki/فخر_الرصانة_والكمال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8efcff0b106f93d51a69e1111463c3baa5221de6"
+  },
+  {
+   "file": "جحظة البرمكي - رُبَّ خِلٍّ طَرَقتُهُ لِلسَلامِ.txt",
+   "title": "رُبَّ خِلٍّ طَرَقتُهُ لِلسَلامِ",
+   "poet": "جحظة البرمكي",
+   "verses": 5,
+   "chars": 333,
+   "source": "https://ar.wikisource.org/wiki/رب_خل_طرقته_للسلام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "45ecc7fbafb5dc51aba3c928bfb9eff7684ac0a3"
+  },
+  {
+   "file": "جحظة البرمكي - فَدَيتُ مَن مَرَّ بِنا مُسرِعاً.txt",
+   "title": "فَدَيتُ مَن مَرَّ بِنا مُسرِعاً",
+   "poet": "جحظة البرمكي",
+   "verses": 4,
+   "chars": 253,
+   "source": "https://ar.wikisource.org/wiki/فديت_من_مر_بنا_مسرعا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f264e035946be59c7f483f1dad725794c68bf6d1"
+  },
+  {
+   "file": "جحظة البرمكي - قَد مَتَّعَ اللَهُ بِالخَريفِ وَقَد.txt",
+   "title": "قَد مَتَّعَ اللَهُ بِالخَريفِ وَقَد",
+   "poet": "جحظة البرمكي",
+   "verses": 9,
+   "chars": 634,
+   "source": "https://ar.wikisource.org/wiki/قد_متع_الله_بالخريف_وقد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "069e8afaa0bd760597b03a37c291646cdb5fe067"
+  },
+  {
+   "file": "جرير - ألا ربَّ يومٍ قدْ أتيحَ لكَ الصبا.txt",
+   "title": "ألا ربَّ يومٍ قدْ أتيحَ لكَ الصبا",
+   "poet": "جرير",
+   "verses": 10,
+   "chars": 714,
+   "source": "https://ar.wikisource.org/wiki/ألا_رب_يوم_قد_أتيح_لك_الصبا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0a8c51d8ad006b8433d3a2a2e9a40d1fb438f960"
+  },
+  {
+   "file": "جرير - إنَّ الذي بعثَ محمداً.txt",
+   "title": "إنَّ الذي بعثَ محمداً",
+   "poet": "جرير",
+   "verses": 5,
+   "chars": 368,
+   "source": "https://ar.wikisource.org/wiki/إن_الذي_بعث_محمدا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0dacb76088d0383a27bad4835ddd8fb770af0e09"
+  },
+  {
+   "file": "حسان بن ثابت - أشاقَكَ مِنْ أُمّ الوَلِيدِ رُبُوعُ.txt",
+   "title": "أشاقَكَ مِنْ أُمّ الوَلِيدِ رُبُوعُ",
+   "poet": "حسان بن ثابت",
+   "verses": 18,
+   "chars": 1227,
+   "source": "https://ar.wikisource.org/wiki/أشاقك_من_أم_الوليد_ربوع",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f6862c1eff8073ff8a884aa804ae530beb0fc6e5"
+  },
+  {
+   "file": "حسان بن ثابت - أغَرُّ عَلَيْهِ لِلنُّبُوَّة ِ خَاتَمٌ.txt",
+   "title": "أغَرُّ عَلَيْهِ لِلنُّبُوَّة ِ خَاتَمٌ",
+   "poet": "حسان بن ثابت",
+   "verses": 9,
+   "chars": 661,
+   "source": "https://ar.wikisource.org/wiki/أغر_عليه_للنبوة_خاتم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0e101bceff1b324b1cc45fd8ca0c5d25aed5f8af"
+  },
+  {
+   "file": "حسان بن ثابت - أقامَ على عهدِ النبيّ وهديهِ.txt",
+   "title": "أقامَ على عهدِ النبيّ وهديهِ",
+   "poet": "حسان بن ثابت",
+   "verses": 9,
+   "chars": 628,
+   "source": "https://ar.wikisource.org/wiki/أقام_على_عهد_النبي_وهديه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0bb6993c303e1b3f1babf1fe73c9d9210d31541b"
+  },
+  {
+   "file": "حسان بن ثابت - إذا اللَّهُ حَيّا مَعْشَراً بِفَعالِهِمْ إذا اللَّهُ حَيّا مَعْشَراً بِفَعالِهِمْ.txt",
+   "title": "إذا اللَّهُ حَيّا مَعْشَراً بِفَعالِهِمْ إذا اللَّهُ حَيّا مَعْشَراً بِفَعالِهِمْ",
+   "poet": "حسان بن ثابت",
+   "verses": 5,
+   "chars": 421,
+   "source": "https://ar.wikisource.org/wiki/إذا_الله_حيا_معشرا_بفعالهم_إذا_الله_حيا_معشرا_بفعالهم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "92701ae1da4bf34ba8b869c2fa455f3e11e00619"
+  },
+  {
+   "file": "حسان بن ثابت - تسائلُ عن قرمٍ هجانٍ سميذعٍ.txt",
+   "title": "تسائلُ عن قرمٍ هجانٍ سميذعٍ",
+   "poet": "حسان بن ثابت",
+   "verses": 10,
+   "chars": 696,
+   "source": "https://ar.wikisource.org/wiki/تسائل_عن_قرم_هجان_سميذع",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d34f6f872b17c6c66fdfccc78fb62f8da65c7e33"
+  },
+  {
+   "file": "حيدر بن سليمان الحلي - أسفرتِ الأيامُ عن مرأى حَسن.txt",
+   "title": "أسفرتِ الأيامُ عن مرأى حَسن",
+   "poet": "حيدر بن سليمان الحلي",
+   "verses": 33,
+   "chars": 1858,
+   "source": "https://ar.wikisource.org/wiki/أسفرت_الأيام_عن_مرأى_حسن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c7da06202600410064f44267f36b226c97e85e08"
+  },
+  {
+   "file": "حيدر بن سليمان الحلي - قدَّمتك العلى وكنتَ زعيماً.txt",
+   "title": "قدَّمتك العلى وكنتَ زعيماً",
+   "poet": "حيدر بن سليمان الحلي",
+   "verses": 29,
+   "chars": 1554,
+   "source": "https://ar.wikisource.org/wiki/قدمتك_العلى_وكنت_زعيما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9e3e23ba127518f62fad55f4371040187bd13336"
+  },
+  {
+   "file": "خليل مطران - آلاَءُ فَارُوقَ المُفَدَّى.txt",
+   "title": "آلاَءُ فَارُوقَ المُفَدَّى",
+   "poet": "خليل مطران",
+   "verses": 42,
+   "chars": 2653,
+   "source": "https://ar.wikisource.org/wiki/آلاَءُ_فَارُوقَ_المُفَدَّى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "91f1533208e9915fe7f79ce10aea9df2b862368e"
+  },
+  {
+   "file": "خليل مطران - أَصْبَحْتَ مَطراناً وَأَنتَ الْخوري.txt",
+   "title": "أَصْبَحْتَ مَطراناً وَأَنتَ الْخوري",
+   "poet": "خليل مطران",
+   "verses": 14,
+   "chars": 1026,
+   "source": "https://ar.wikisource.org/wiki/أَصْبَحْتَ_مَطراناً_وَأَنتَ_الْخوري",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "dfbd0b0101c68ea237a0ae157a2f8b44b28ca6cb"
+  },
+  {
+   "file": "خليل مطران - إِذَا وهَى الحُبُّ فَالهِجْرَانُ يَقْتلهُ.txt",
+   "title": "إِذَا وهَى الحُبُّ فَالهِجْرَانُ يَقْتلهُ",
+   "poet": "خليل مطران",
+   "verses": 2,
+   "chars": 175,
+   "source": "https://ar.wikisource.org/wiki/إِذَا_وهَى_الحُبُّ_فَالهِجْرَانُ_يَقْتلهُ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7c01c71d6ef1946e94ae14fd743c72b78b61b742"
+  },
+  {
+   "file": "خليل مطران - إِلَى أُسْتَاذِنَا الْعَلَمِ الجَلِيلِ.txt",
+   "title": "إِلَى أُسْتَاذِنَا الْعَلَمِ الجَلِيلِ",
+   "poet": "خليل مطران",
+   "verses": 33,
+   "chars": 2525,
+   "source": "https://ar.wikisource.org/wiki/إِلَى_أُسْتَاذِنَا_الْعَلَمِ_الجَلِيلِ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f6a9f3022ecaa747624f510f621b540204045748"
+  },
+  {
+   "file": "خليل مطران - جَمَعَ الصِّحَابَ علَى هَوىً وَإِخَاءِ.txt",
+   "title": "جَمَعَ الصِّحَابَ علَى هَوىً وَإِخَاءِ",
+   "poet": "خليل مطران",
+   "verses": 20,
+   "chars": 1615,
+   "source": "https://ar.wikisource.org/wiki/جَمَعَ_الصِّحَابَ_علَى_هَوىً_وَإِخَاءِ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ba922a998b5a9b0bc1326b61623dd29e27015a04"
+  },
+  {
+   "file": "خليل مطران - دُمْ سَالِماً يَا صاحِبَ اليُوبيلِ.txt",
+   "title": "دُمْ سَالِماً يَا صاحِبَ اليُوبيلِ",
+   "poet": "خليل مطران",
+   "verses": 17,
+   "chars": 1284,
+   "source": "https://ar.wikisource.org/wiki/دُمْ_سَالِماً_يَا_صاحِبَ_اليُوبيلِ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "633aa780ee2d3d35d4f19f705cbcefdb8a4d9c35"
+  },
+  {
+   "file": "خليل مطران - رَبِّ صنْ فَاروقَنْا الْمفْتَدَى.txt",
+   "title": "رَبِّ صنْ فَاروقَنْا الْمفْتَدَى",
+   "poet": "خليل مطران",
+   "verses": 2,
+   "chars": 133,
+   "source": "https://ar.wikisource.org/wiki/رَبِّ_صنْ_فَاروقَنْا_الْمفْتَدَى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "62cdef9b3e29969a65a5f451989ee6e2790f9108"
+  },
+  {
+   "file": "خليل مطران - سَبَرْتُ نِهَايَةَ الإِخْلاصِ خُوْفاً.txt",
+   "title": "سَبَرْتُ نِهَايَةَ الإِخْلاصِ خُوْفاً",
+   "poet": "خليل مطران",
+   "verses": 6,
+   "chars": 468,
+   "source": "https://ar.wikisource.org/wiki/سَبَرْتُ_نِهَايَةَ_الإِخْلاصِ_خُوْفاً",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "78f5d0f765f42449663cf5e7b3966d222046d064"
+  },
+  {
+   "file": "دعبل الخزاعي - أبو ترابٍ حيدرهْ.txt",
+   "title": "أبو ترابٍ حيدرهْ",
+   "poet": "دعبل  الخزاعي",
+   "verses": 8,
+   "chars": 314,
+   "source": "https://ar.wikisource.org/wiki/أبو_تراب_حيدره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "db075401b4ce9816d2ae03e9059a5fe2d8d23498"
+  },
+  {
+   "file": "دعبل الخزاعي - أعدَّ للهِ يومَ يلقاهُ.txt",
+   "title": "أعدَّ للهِ يومَ يلقاهُ",
+   "poet": "دعبل  الخزاعي",
+   "verses": 3,
+   "chars": 179,
+   "source": "https://ar.wikisource.org/wiki/أعد_لله_يوم_يلقاه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4db7c0a04aa0f22c520d3d590bcc22a9750d3a3d"
+  },
+  {
+   "file": "دعبل الخزاعي - سَلامٌ بالغَداة ِ وبالعَشيِّ.txt",
+   "title": "سَلامٌ بالغَداة ِ وبالعَشيِّ",
+   "poet": "دعبل  الخزاعي",
+   "verses": 9,
+   "chars": 571,
+   "source": "https://ar.wikisource.org/wiki/سلام_بالغداة_وبالعشي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3e2ba1e09776bd93f929f3032750017b708baedf"
+  },
+  {
+   "file": "دعبل الخزاعي - شَفيعي في القِيامة ِ عندَ رَبِّي.txt",
+   "title": "شَفيعي في القِيامة ِ عندَ رَبِّي",
+   "poet": "دعبل  الخزاعي",
+   "verses": 2,
+   "chars": 124,
+   "source": "https://ar.wikisource.org/wiki/شفيعي_في_القيامة_عند_ربي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d0ea68ff4069775af54340d9942ffd95ba9f293a"
+  },
+  {
+   "file": "دعبل الخزاعي - فإِذا جالَسْتَهُ صدَّرْتَهُ.txt",
+   "title": "فإِذا جالَسْتَهُ صدَّرْتَهُ",
+   "poet": "دعبل  الخزاعي",
+   "verses": 5,
+   "chars": 283,
+   "source": "https://ar.wikisource.org/wiki/فإذا_جالسته_صدرته",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ba0557d1d7716d8bd1ef4eb9dc656a11d114ee5a"
+  },
+  {
+   "file": "ديك الجن - إنّ الرسولَ لم يزلْ يقولُُ.txt",
+   "title": "إنّ الرسولَ لم يزلْ يقولُُ",
+   "poet": "ديك الجن",
+   "verses": 20,
+   "chars": 1268,
+   "source": "https://ar.wikisource.org/wiki/إن_الرسول_لم_يزل_يقول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "35cbb44bafd94d187e428eb0b393511790d4b61f"
+  },
+  {
+   "file": "ديك الجن - دعوا ابنَ أبي طالبٍ للهدى ُ.txt",
+   "title": "دعوا ابنَ أبي طالبٍ للهدى ُ",
+   "poet": "ديك الجن",
+   "verses": 11,
+   "chars": 648,
+   "source": "https://ar.wikisource.org/wiki/دعوا_ابن_أبي_طالب_للهدى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0f32a501b4e8f06a54a71863736865cab3e11fd9"
+  },
+  {
+   "file": "ديك الجن - سمعوا الصلاة َ على النبيِّ توالى ُ.txt",
+   "title": "سمعوا الصلاة َ على النبيِّ توالى ُ",
+   "poet": "ديك الجن",
+   "verses": 5,
+   "chars": 325,
+   "source": "https://ar.wikisource.org/wiki/سمعوا_الصلاة_على_النبي_توالى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "eda591336568e2762868682b93fdf47d46671488"
+  },
+  {
+   "file": "شكيب أرسلان - أَقسَمتُ إِذا طَلَعَت عَلَيَّ شُموسَها.txt",
+   "title": "أَقسَمتُ إِذا طَلَعَت عَلَيَّ شُموسَها",
+   "poet": "شكيب أرسلان",
+   "verses": 22,
+   "chars": 1624,
+   "source": "https://ar.wikisource.org/wiki/أقسمت_إذا_طلعت_علي_شموسها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "65384754134155e4e0f87655db88c34b06c1fbae"
+  },
+  {
+   "file": "شكيب أرسلان - أَلا يا بَني عُثمانِ حَسبِكُم بُشرى.txt",
+   "title": "أَلا يا بَني عُثمانِ حَسبِكُم بُشرى",
+   "poet": "شكيب أرسلان",
+   "verses": 34,
+   "chars": 2742,
+   "source": "https://ar.wikisource.org/wiki/ألا_يا_بني_عثمان_حسبكم_بشرى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "97023763b1c772c8b34310c9340c773bf8dc0fae"
+  },
+  {
+   "file": "شكيب أرسلان - قِف بَينَ مُعتَرِكِ الأَمواجِ وَالهَضبِ.txt",
+   "title": "قِف بَينَ مُعتَرِكِ الأَمواجِ وَالهَضبِ",
+   "poet": "شكيب أرسلان",
+   "verses": 10,
+   "chars": 803,
+   "source": "https://ar.wikisource.org/wiki/قف_بين_معترك_الأمواج_والهضب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9cf288ed1fda174143c6453757aacd1470286495"
+  },
+  {
+   "file": "صريع الغواني - أَدَهراً تَوَلّى هَل نَعيمُكَ مُقبِلُ.txt",
+   "title": "أَدَهراً تَوَلّى هَل نَعيمُكَ مُقبِلُ",
+   "poet": "صريع الغواني",
+   "verses": 17,
+   "chars": 1336,
+   "source": "https://ar.wikisource.org/wiki/أدهرا_تولى_هل_نعيمك_مقبل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fa4553547ad6db31206c20a50131154926bc9c9c"
+  },
+  {
+   "file": "صفي الدين الحلي - أمَرَ اللَّهُ أن يُطيعَكَ لُبّي.txt",
+   "title": "أمَرَ اللَّهُ أن يُطيعَكَ لُبّي",
+   "poet": "صفي الدين الحلي",
+   "verses": 4,
+   "chars": 246,
+   "source": "https://ar.wikisource.org/wiki/أمر_الله_أن_يطيعك_لبي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ed8611eb5109f083b590142d7a916cf7a23c555c"
+  },
+  {
+   "file": "صفي الدين الحلي - أيا ابنَ الكرامِ الكماة ِ الحماة ِ.txt",
+   "title": "أيا ابنَ الكرامِ الكماة ِ الحماة ِ",
+   "poet": "صفي الدين الحلي",
+   "verses": 10,
+   "chars": 604,
+   "source": "https://ar.wikisource.org/wiki/أيا_ابن_الكرام_الكماة_الحماة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "563f0e004d05c27efd4d17f3d35efab5812edcdf"
+  },
+  {
+   "file": "صفي الدين الحلي - إذا أبطا الرّسولُ فظُنّ خَيراً.txt",
+   "title": "إذا أبطا الرّسولُ فظُنّ خَيراً",
+   "poet": "صفي الدين الحلي",
+   "verses": 2,
+   "chars": 122,
+   "source": "https://ar.wikisource.org/wiki/إذا_أبطا_الرسول_فظن_خيرا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "86acce8046cb3f4395c0467aa9bb164be6e88192"
+  },
+  {
+   "file": "صفي الدين الحلي - تنزهُ عتبي عن خطاكَ صوابُ.txt",
+   "title": "تنزهُ عتبي عن خطاكَ صوابُ",
+   "poet": "صفي الدين الحلي",
+   "verses": 15,
+   "chars": 986,
+   "source": "https://ar.wikisource.org/wiki/تنزه_عتبي_عن_خطاك_صواب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9ad829c1fa67a8cfe8c1e6d54bfac76811dd9ea0"
+  },
+  {
+   "file": "صفي الدين الحلي - تَوالَ عليّاً وأبناءَهُ.txt",
+   "title": "تَوالَ عليّاً وأبناءَهُ",
+   "poet": "صفي الدين الحلي",
+   "verses": 4,
+   "chars": 212,
+   "source": "https://ar.wikisource.org/wiki/توال_عليا_وأبناءه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3e8b9e304771d5137424a8c351d0ddb525193793"
+  },
+  {
+   "file": "صفي الدين الحلي - ربّ أنعمتَ في المديدِ من العمـ.txt",
+   "title": "ربّ أنعمتَ في المديدِ من العمـ",
+   "poet": "صفي الدين الحلي",
+   "verses": 2,
+   "chars": 121,
+   "source": "https://ar.wikisource.org/wiki/رب_أنعمت_في_المديد_من_العمـ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ac968474ca9e2fd2e75ad0e1d8017183504d9660"
+  },
+  {
+   "file": "صفي الدين الحلي - رَعَى اللَّهُ مَن لم يَرْعَ لي حقّ صُحبَة ٍ.txt",
+   "title": "رَعَى اللَّهُ مَن لم يَرْعَ لي حقّ صُحبَة ٍ",
+   "poet": "صفي الدين الحلي",
+   "verses": 8,
+   "chars": 556,
+   "source": "https://ar.wikisource.org/wiki/رعى_الله_من_لم_يرع_لي_حق_صحبة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5afde3a4f32fccffb07c6de271afb3ba3cb007c4"
+  },
+  {
+   "file": "صفي الدين الحلي - سرى نعشهُ من بعدِ ما سارَ غشهُ.txt",
+   "title": "سرى نعشهُ من بعدِ ما سارَ غشهُ",
+   "poet": "صفي الدين الحلي",
+   "verses": 4,
+   "chars": 260,
+   "source": "https://ar.wikisource.org/wiki/سرى_نعشه_من_بعد_ما_سار_غشه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "04681b74c89172e8155560985c4f43b6cf6c2d27"
+  },
+  {
+   "file": "صفي الدين الحلي - سلامٌ عليكم من محبٍ متيِّمٍ.txt",
+   "title": "سلامٌ عليكم من محبٍ متيِّمٍ",
+   "poet": "صفي الدين الحلي",
+   "verses": 5,
+   "chars": 323,
+   "source": "https://ar.wikisource.org/wiki/سلام_عليكم_من_محب_متيم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9a95d8c81b1b52ce81bf0fe901e87698d148f746"
+  },
+  {
+   "file": "صفي الدين الحلي - صاحبَ السيفِ الصقيلِ المحلاّ.txt",
+   "title": "صاحبَ السيفِ الصقيلِ المحلاّ",
+   "poet": "صفي الدين الحلي",
+   "verses": 28,
+   "chars": 1114,
+   "source": "https://ar.wikisource.org/wiki/صاحب_السيف_الصقيل_المحلا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "12ff69b33dfdf0b050d2ec577afb0f394c26fca4"
+  },
+  {
+   "file": "طرفة بن العبد - قفي ودّعينا اليومَ يا ابنة َ مالكِ.txt",
+   "title": "قفي ودّعينا اليومَ يا ابنة َ مالكِ",
+   "poet": "طرفة بن العبد",
+   "verses": 17,
+   "chars": 1145,
+   "source": "https://ar.wikisource.org/wiki/قفي_ودعينا_اليوم_يا_ابنة_مالك",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8277b8faeb409711215777128c64b6dd89732297"
+  },
+  {
+   "file": "عائشة التيمورية - الهى سَيدي أَنتَ الجَليل.txt",
+   "title": "الهى سَيدي أَنتَ الجَليل",
+   "poet": "عائشة التيمورية",
+   "verses": 13,
+   "chars": 787,
+   "source": "https://ar.wikisource.org/wiki/الهى_سيدي_أنت_الجليل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "017bbe17bb76c73a66b2752136aab9534e9bcc37"
+  },
+  {
+   "file": "عبد الجبار بن حمديس - فؤادِي نجيبٌ والجلالُ نجيبُ.txt",
+   "title": "فؤادِي نجيبٌ والجلالُ نجيبُ",
+   "poet": "عبد الجبار بن حمديس",
+   "verses": 32,
+   "chars": 1900,
+   "source": "https://ar.wikisource.org/wiki/فؤادي_نجيب_والجلال_نجيب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1af3ec4da6b05a62a2448020e40a9e7a5ea4d4a3"
+  },
+  {
+   "file": "عبد الصمد بن المعذل - أطاع الفريضة والسُّنَّة.txt",
+   "title": "أطاع الفريضة والسُّنَّة",
+   "poet": "عبد الصمد بن المعذل",
+   "verses": 3,
+   "chars": 142,
+   "source": "https://ar.wikisource.org/wiki/أطاع_الفريضة_والسنة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4e8d71cc2d74e585f6dc47af1cb6b7fa6896c4a1"
+  },
+  {
+   "file": "عبد الغفار الأخرس - أقولُ لصاحبي ورضيعِ كأسي.txt",
+   "title": "أقولُ لصاحبي ورضيعِ كأسي",
+   "poet": "عبد الغفار الأخرس",
+   "verses": 27,
+   "chars": 1421,
+   "source": "https://ar.wikisource.org/wiki/أقول_لصاحبي_ورضيع_كأسي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3c10b6f56f98e365ef0d2e16b75e4350f38f43ef"
+  },
+  {
+   "file": "عبد الغفار الأخرس - ألا أيّها النّحريرُ والعالمُ الذي.txt",
+   "title": "ألا أيّها النّحريرُ والعالمُ الذي",
+   "poet": "عبد الغفار الأخرس",
+   "verses": 9,
+   "chars": 544,
+   "source": "https://ar.wikisource.org/wiki/ألا_أيها_النحرير_والعالم_الذي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c1afa3385f80267168c79f321ad00ba185e63223"
+  },
+  {
+   "file": "عبد الغفار الأخرس - إنَّ النَّقيب عليّاً طابَ عنصره.txt",
+   "title": "إنَّ النَّقيب عليّاً طابَ عنصره",
+   "poet": "عبد الغفار الأخرس",
+   "verses": 8,
+   "chars": 484,
+   "source": "https://ar.wikisource.org/wiki/إن_النقيب_عليا_طاب_عنصره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8a91ae78ab35df475cddc01aea0795c88bfb74d4"
+  },
+  {
+   "file": "عبد الغفار الأخرس - انْظُرْ إلى الأشراف كيف تسودُ.txt",
+   "title": "انْظُرْ إلى  الأشراف كيف تسودُ",
+   "poet": "عبد الغفار الأخرس",
+   "verses": 38,
+   "chars": 1996,
+   "source": "https://ar.wikisource.org/wiki/انظر_إلى_الأشراف_كيف_تسود",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e1aedf7f7087084f72f5720710d174636d526273"
+  },
+  {
+   "file": "عبد الغفار الأخرس - عليُّ لا زلتَ مسروراً بسلمان.txt",
+   "title": "عليُّ لا زلتَ مسروراً بسلمان",
+   "poet": "عبد الغفار الأخرس",
+   "verses": 19,
+   "chars": 1120,
+   "source": "https://ar.wikisource.org/wiki/علي_لا_زلت_مسرورا_بسلمان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b9e7cd2e3dcc24dbbf07c377b9a01b752b23ee0a"
+  },
+  {
+   "file": "عبد الغني النابلسي - أمامنا هو الإمام الأعظم.txt",
+   "title": "أمامنا هو الإمام الأعظم",
+   "poet": "عبد الغني النابلسي",
+   "verses": 12,
+   "chars": 597,
+   "source": "https://ar.wikisource.org/wiki/أمامنا_هو_الإمام_الأعظم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cca0de22662b855e96af86b3fefb9a92917adb26"
+  },
+  {
+   "file": "عبد الغني النابلسي - أنا الوجود كما أني أنا العدم.txt",
+   "title": "أنا الوجود كما أني أنا العدم",
+   "poet": "عبد الغني النابلسي",
+   "verses": 12,
+   "chars": 767,
+   "source": "https://ar.wikisource.org/wiki/أنا_الوجود_كما_أني_أنا_العدم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6bb8d5b7a8831031ffc84ce96c0d176a031148fc"
+  },
+  {
+   "file": "عبد الغني النابلسي - أنا كالحرف قائم بالمداد.txt",
+   "title": "أنا كالحرف قائم بالمداد",
+   "poet": "عبد الغني النابلسي",
+   "verses": 29,
+   "chars": 1403,
+   "source": "https://ar.wikisource.org/wiki/أنا_كالحرف_قائم_بالمداد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ad35708713466c84cf7d5e5a2c50c54b4eef7b25"
+  },
+  {
+   "file": "عبد الغني النابلسي - أنت الذي طول عمري الهمّ تكفيني.txt",
+   "title": "أنت الذي طول عمري الهمّ تكفيني",
+   "poet": "عبد الغني النابلسي",
+   "verses": 31,
+   "chars": 1719,
+   "source": "https://ar.wikisource.org/wiki/أنت_الذي_طول_عمري_الهم_تكفيني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cd78804026e41c5a4220ac9ec6e5f96af711125a"
+  },
+  {
+   "file": "عبد الغني النابلسي - أيها الشحص الذي قال أنا.txt",
+   "title": "أيها الشحص الذي قال أنا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 520,
+   "source": "https://ar.wikisource.org/wiki/أيها_الشحص_الذي_قال_أنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "af2d5dd405fb063437f1b48311063d74f6d0fa78"
+  },
+  {
+   "file": "عبد الغني النابلسي - إلى الذات سيري في مراتب أسماء.txt",
+   "title": "إلى الذات سيري في مراتب أسماء",
+   "poet": "عبد الغني النابلسي",
+   "verses": 20,
+   "chars": 996,
+   "source": "https://ar.wikisource.org/wiki/إلى_الذات_سيري_في_مراتب_أسماء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1c561ed37d0b849350cc43bdd460266f08bd807b"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن الغني إلى المولى من افتقرا.txt",
+   "title": "إن الغني إلى المولى من افتقرا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 17,
+   "chars": 974,
+   "source": "https://ar.wikisource.org/wiki/إن_الغني_إلى_المولى_من_افتقرا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2714337b02c514d41f9dbbe74ece8d238a4f146f"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن القناعة في الدنيا هي الشرف.txt",
+   "title": "إن القناعة في الدنيا هي الشرف",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 381,
+   "source": "https://ar.wikisource.org/wiki/إن_القناعة_في_الدنيا_هي_الشرف",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8a0e6a079619fe765cfbe88fdf7a94de7685b0d0"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن المعشرات أحرف الهجا.txt",
+   "title": "إن المعشرات أحرف الهجا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 497,
+   "source": "https://ar.wikisource.org/wiki/إن_المعشرات_أحرف_الهجا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "545ade1fd113a7d39f16449b7b6e3397d444b9b6"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن المولى في كل حال معنا.txt",
+   "title": "إن المولى في كل حال معنا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 32,
+   "chars": 1693,
+   "source": "https://ar.wikisource.org/wiki/إن_المولى_في_كل_حال_معنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a0a0133cc41e7eccbbaf0478d4b23e5018514d10"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن ترم أن تعرف الأحوال.txt",
+   "title": "إن ترم أن تعرف الأحوال",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 319,
+   "source": "https://ar.wikisource.org/wiki/إن_ترم_أن_تعرف_الأحوال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "199f4627972e90916475f4fb9dfd620ac5c745c9"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن رمت بالمثل التقريب مقتصدا.txt",
+   "title": "إن رمت بالمثل التقريب مقتصدا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 19,
+   "chars": 1111,
+   "source": "https://ar.wikisource.org/wiki/إن_رمت_بالمثل_التقريب_مقتصدا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "db08fec5a5f5c42f10103abf1da6f192ac1d344f"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن قلت لم أقدر ولم أستطع.txt",
+   "title": "إن قلت لم أقدر ولم أستطع",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 328,
+   "source": "https://ar.wikisource.org/wiki/إن_قلت_لم_أقدر_ولم_أستطع",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0bb4f654e41e21c9df3b1d209cc8887755336f7c"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن قولي مؤبد بالنقول.txt",
+   "title": "إن قولي مؤبد بالنقول",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 362,
+   "source": "https://ar.wikisource.org/wiki/إن_قولي_مؤبد_بالنقول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "11b528ce6f703fee8ab5c0661912e6d1e8c5a5af"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن كنت تنكر علينا أيها المحجوب.txt",
+   "title": "إن كنت تنكر علينا أيها المحجوب",
+   "poet": "عبد الغني النابلسي",
+   "verses": 2,
+   "chars": 124,
+   "source": "https://ar.wikisource.org/wiki/إن_كنت_تنكر_علينا_أيها_المحجوب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "335764f355ec920340e5f6357b511881cca050aa"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن محسوسات الحواس الظواهر.txt",
+   "title": "إن محسوسات الحواس الظواهر",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 350,
+   "source": "https://ar.wikisource.org/wiki/إن_محسوسات_الحواس_الظواهر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "98ee392c66f432845dc2c16a6d95b7d78cc76852"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن من آيات ربي هو قال.txt",
+   "title": "إن من آيات ربي هو قال",
+   "poet": "عبد الغني النابلسي",
+   "verses": 23,
+   "chars": 1090,
+   "source": "https://ar.wikisource.org/wiki/إن_من_آيات_ربي_هو_قال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2606048ef12329b3ba188d1b4613e5f1ad04ac23"
+  },
+  {
+   "file": "عبد الغني النابلسي - إن مولانا كريم.txt",
+   "title": "إن مولانا كريم",
+   "poet": "عبد الغني النابلسي",
+   "verses": 25,
+   "chars": 833,
+   "source": "https://ar.wikisource.org/wiki/إن_مولانا_كريم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c1f3579f15b9d10e6d2652084c435f9607ed1080"
+  },
+  {
+   "file": "عبد الغني النابلسي - إنا فهمنا عنه أمثالالنا.txt",
+   "title": "إنا فهمنا عنه أمثالالنا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 32,
+   "chars": 1614,
+   "source": "https://ar.wikisource.org/wiki/إنا_فهمنا_عنه_أمثالالنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d0eb35711248e282f6a6388bb413b8f067fb404a"
+  },
+  {
+   "file": "عبد الغني النابلسي - إنما الدين كله تقليد.txt",
+   "title": "إنما الدين كله تقليد",
+   "poet": "عبد الغني النابلسي",
+   "verses": 31,
+   "chars": 1543,
+   "source": "https://ar.wikisource.org/wiki/إنما_الدين_كله_تقليد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aabfb24cf3aa4b1b596b401889b3e238b173c523"
+  },
+  {
+   "file": "عبد الغني النابلسي - اذبح النفس بسيف الاجتهاد.txt",
+   "title": "اذبح النفس بسيف الاجتهاد",
+   "poet": "عبد الغني النابلسي",
+   "verses": 6,
+   "chars": 303,
+   "source": "https://ar.wikisource.org/wiki/اذبح_النفس_بسيف_الاجتهاد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e165715ed86024f2fd4789779a79fd1f695f7561"
+  },
+  {
+   "file": "عبد الغني النابلسي - اسلك طريق السلامه واغتنم عيدو.txt",
+   "title": "اسلك طريق السلامه واغتنم عيدو",
+   "poet": "عبد الغني النابلسي",
+   "verses": 3,
+   "chars": 180,
+   "source": "https://ar.wikisource.org/wiki/اسلك_طريق_السلامه_واغتنم_عيدو",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "41586ef3a4b7edf29e225bd2b05c35946a42cbf1"
+  },
+  {
+   "file": "عبد الغني النابلسي - افتح عيونك في الآيات والسور.txt",
+   "title": "افتح عيونك في الآيات والسور",
+   "poet": "عبد الغني النابلسي",
+   "verses": 7,
+   "chars": 451,
+   "source": "https://ar.wikisource.org/wiki/افتح_عيونك_في_الآيات_والسور",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "46ecd4d0833a795f6376448980d9bee842a3c901"
+  },
+  {
+   "file": "عبد الغني النابلسي - الا إنما المخلوق يعرف بالعقل.txt",
+   "title": "الا إنما المخلوق يعرف بالعقل",
+   "poet": "عبد الغني النابلسي",
+   "verses": 17,
+   "chars": 986,
+   "source": "https://ar.wikisource.org/wiki/الا_إنما_المخلوق_يعرف_بالعقل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "596741d253ddb8504e00551acfcedf039240b789"
+  },
+  {
+   "file": "عبد الغني النابلسي - الحمد لله لا جاه ومال.txt",
+   "title": "الحمد لله لا جاه ومال",
+   "poet": "عبد الغني النابلسي",
+   "verses": 25,
+   "chars": 1374,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_لا_جاه_ومال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "eedc9e4ae503bd4e2fd673195ed12369be62b571"
+  },
+  {
+   "file": "عبد الغني النابلسي - انظر الكون خارجا من وجوده.txt",
+   "title": "انظر الكون خارجا من وجوده",
+   "poet": "عبد الغني النابلسي",
+   "verses": 11,
+   "chars": 533,
+   "source": "https://ar.wikisource.org/wiki/انظر_الكون_خارجا_من_وجوده",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e874823355885f767e9136a2900d1d54a890dc9f"
+  },
+  {
+   "file": "عبد الغني النابلسي - بحمد الله خلاق الوجود.txt",
+   "title": "بحمد الله خلاق الوجود",
+   "poet": "عبد الغني النابلسي",
+   "verses": 44,
+   "chars": 2157,
+   "source": "https://ar.wikisource.org/wiki/بحمد_الله_خلاق_الوجود",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aef30f53a6c003002b0559815e5858e60f3869b8"
+  },
+  {
+   "file": "عبد الغني النابلسي - به انتفيت انتفاء الباب بالخشب.txt",
+   "title": "به انتفيت انتفاء الباب بالخشب",
+   "poet": "عبد الغني النابلسي",
+   "verses": 25,
+   "chars": 1421,
+   "source": "https://ar.wikisource.org/wiki/به_انتفيت_انتفاء_الباب_بالخشب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e4c9ff8d1e72910e6528814ce7d6eec9687ee0c3"
+  },
+  {
+   "file": "عبد الغني النابلسي - تعلم حفظ آفات اللسان.txt",
+   "title": "تعلم حفظ آفات اللسان",
+   "poet": "عبد الغني النابلسي",
+   "verses": 27,
+   "chars": 1268,
+   "source": "https://ar.wikisource.org/wiki/تعلم_حفظ_آفات_اللسان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "567c2a2f0a534c1fe6459d27d603460a053d93c0"
+  },
+  {
+   "file": "عبد الغني النابلسي - تمنيت لي عبدا ثمانون عمره.txt",
+   "title": "تمنيت لي عبدا ثمانون عمره",
+   "poet": "عبد الغني النابلسي",
+   "verses": 5,
+   "chars": 286,
+   "source": "https://ar.wikisource.org/wiki/تمنيت_لي_عبدا_ثمانون_عمره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4d5e5fe042d8cef66c9da87eb7aa06d14570e2e0"
+  },
+  {
+   "file": "عبد الغني النابلسي - حرك الذات آلة الأسماء.txt",
+   "title": "حرك الذات آلة الأسماء",
+   "poet": "عبد الغني النابلسي",
+   "verses": 17,
+   "chars": 829,
+   "source": "https://ar.wikisource.org/wiki/حرك_الذات_آلة_الأسماء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "064a7da24178f0855cb2a987f98b99302cace553"
+  },
+  {
+   "file": "عبد الغني النابلسي - خذوا علمكم بالله لا تتأخروا.txt",
+   "title": "خذوا علمكم بالله لا تتأخروا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 25,
+   "chars": 1356,
+   "source": "https://ar.wikisource.org/wiki/خذوا_علمكم_بالله_لا_تتأخروا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e6ec13f12c27fcae5f31ee431278146ac26c293e"
+  },
+  {
+   "file": "عبد الغني النابلسي - خيطان خيط أبيض وهو الوجود.txt",
+   "title": "خيطان خيط أبيض وهو الوجود",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 512,
+   "source": "https://ar.wikisource.org/wiki/خيطان_خيط_أبيض_وهو_الوجود",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8ffb300621433419c4a0062fbade486a3c6ff70d"
+  },
+  {
+   "file": "عبد الغني النابلسي - دللناك يا من أنت ذمي ديننا.txt",
+   "title": "دللناك يا من أنت ذمي ديننا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 21,
+   "chars": 1163,
+   "source": "https://ar.wikisource.org/wiki/دللناك_يا_من_أنت_ذمي_ديننا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "be2b55a14a32c029e75ae9bbab4abdf9d53db8bb"
+  },
+  {
+   "file": "عبد الغني النابلسي - رؤية الحق رؤية الأغيار.txt",
+   "title": "رؤية الحق رؤية الأغيار",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 489,
+   "source": "https://ar.wikisource.org/wiki/رؤية_الحق_رؤية_الأغيار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8b06dc375ae9c28723a752ba395e8ffe65d5c2d7"
+  },
+  {
+   "file": "عبد الغني النابلسي - رب شخص تقوده الأقدار.txt",
+   "title": "رب شخص تقوده الأقدار",
+   "poet": "عبد الغني النابلسي",
+   "verses": 11,
+   "chars": 507,
+   "source": "https://ar.wikisource.org/wiki/رب_شخص_تقوده_الأقدار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8830fbdff205ab5851911a29fa88e2410c3a7830"
+  },
+  {
+   "file": "عبد الغني النابلسي - ربما يكذب حسادي عليّ.txt",
+   "title": "ربما يكذب حسادي عليّ",
+   "poet": "عبد الغني النابلسي",
+   "verses": 23,
+   "chars": 1092,
+   "source": "https://ar.wikisource.org/wiki/ربما_يكذب_حسادي_علي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ef90c8f1586db5e827d2d81dbdd472b8e0924824"
+  },
+  {
+   "file": "عبد الغني النابلسي - ربنا الله شارع الأحكام.txt",
+   "title": "ربنا الله شارع الأحكام",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 491,
+   "source": "https://ar.wikisource.org/wiki/ربنا_الله_شارع_الأحكام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a4039c6e6fa7a37550fc584062f8fd909ac8fd6f"
+  },
+  {
+   "file": "عبد الغني النابلسي - رعى الله بستانا بفيجة جلق.txt",
+   "title": "رعى الله بستانا بفيجة جلق",
+   "poet": "عبد الغني النابلسي",
+   "verses": 16,
+   "chars": 708,
+   "source": "https://ar.wikisource.org/wiki/رعى_الله_بستانا_بفيجة_جلق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "15aa59d854191ede99070b0541725566a223c9d9"
+  },
+  {
+   "file": "عبد الغني النابلسي - ركب الحجاز سرى الحادي بهم ودنا.txt",
+   "title": "ركب الحجاز سرى الحادي بهم ودنا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 20,
+   "chars": 787,
+   "source": "https://ar.wikisource.org/wiki/ركب_الحجاز_سرى_الحادي_بهم_ودنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "857a3ae8ddced001cd591d41f81369c302ca3367"
+  },
+  {
+   "file": "عبد الغني النابلسي - روح تغذت بتقوى الله طيبة.txt",
+   "title": "روح تغذت بتقوى الله طيبة",
+   "poet": "عبد الغني النابلسي",
+   "verses": 6,
+   "chars": 324,
+   "source": "https://ar.wikisource.org/wiki/روح_تغذت_بتقوى_الله_طيبة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ac361be231a7fb920b6ac4f689719ba9e515b369"
+  },
+  {
+   "file": "عبد الغني النابلسي - صدقت عباد الله أسماؤه الحسنى.txt",
+   "title": "صدقت عباد الله أسماؤه الحسنى",
+   "poet": "عبد الغني النابلسي",
+   "verses": 25,
+   "chars": 1532,
+   "source": "https://ar.wikisource.org/wiki/صدقت_عباد_الله_أسماؤه_الحسنى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e8cfcf651621c55cf2ca17849267c198521c2a91"
+  },
+  {
+   "file": "عبد الغني النابلسي - طرف الذي طلب التحقيق سهران.txt",
+   "title": "طرف الذي طلب التحقيق سهران",
+   "poet": "عبد الغني النابلسي",
+   "verses": 21,
+   "chars": 1082,
+   "source": "https://ar.wikisource.org/wiki/طرف_الذي_طلب_التحقيق_سهران",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "62790f7248936d0242cbe618815b1a9e0ca039fd"
+  },
+  {
+   "file": "عبد الغني النابلسي - طلعة كلها جمال.txt",
+   "title": "طلعة كلها جمال",
+   "poet": "عبد الغني النابلسي",
+   "verses": 16,
+   "chars": 581,
+   "source": "https://ar.wikisource.org/wiki/طلعة_كلها_جمال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "12b75ececd534d6f40612e7fc6b4e0df83266b18"
+  },
+  {
+   "file": "عبد الغني النابلسي - ظهر النور من النور ولا.txt",
+   "title": "ظهر النور من النور ولا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 10,
+   "chars": 458,
+   "source": "https://ar.wikisource.org/wiki/ظهر_النور_من_النور_ولا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "711f31e3f19a092571b90e1daf78491718218e4c"
+  },
+  {
+   "file": "عبد الغني النابلسي - ظهر الوجود الحق في مرءآتنا.txt",
+   "title": "ظهر الوجود الحق في مرءآتنا",
+   "poet": "عبد الغني النابلسي",
+   "verses": 13,
+   "chars": 710,
+   "source": "https://ar.wikisource.org/wiki/ظهر_الوجود_الحق_في_مرءآتنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b3f23fe30144504aa1ae3b2b250454b7372c8b33"
+  },
+  {
+   "file": "عبد الغني النابلسي - في كل جنس من الأجناس معلوم.txt",
+   "title": "في كل جنس من الأجناس معلوم",
+   "poet": "عبد الغني النابلسي",
+   "verses": 18,
+   "chars": 988,
+   "source": "https://ar.wikisource.org/wiki/في_كل_جنس_من_الأجناس_معلوم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "79b3ca5ed45dc06e82a879ba7086b7e340183b36"
+  },
+  {
+   "file": "عبد الغني النابلسي - قد ظهر مني وجودي.txt",
+   "title": "قد ظهر مني وجودي",
+   "poet": "عبد الغني النابلسي",
+   "verses": 15,
+   "chars": 575,
+   "source": "https://ar.wikisource.org/wiki/قد_ظهر_مني_وجودي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4bb23d3644eca1b827e0bec4181d80a6ae34ff90"
+  },
+  {
+   "file": "عبد الغني النابلسي - قد فال من قال من جهل وإغواء.txt",
+   "title": "قد فال من قال من جهل وإغواء",
+   "poet": "عبد الغني النابلسي",
+   "verses": 38,
+   "chars": 2062,
+   "source": "https://ar.wikisource.org/wiki/قد_فال_من_قال_من_جهل_وإغواء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0796b21cc9bd2da9973886d3e39be084d844cb1f"
+  },
+  {
+   "file": "عبد الغني النابلسي - قل لمن قال عن ذوي العرفان.txt",
+   "title": "قل لمن قال عن ذوي العرفان",
+   "poet": "عبد الغني النابلسي",
+   "verses": 31,
+   "chars": 1533,
+   "source": "https://ar.wikisource.org/wiki/قل_لمن_قال_عن_ذوي_العرفان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8f4da7cbf31281732049a7a0a1bef70573634168"
+  },
+  {
+   "file": "عبد الغني النابلسي - قلت للعارف النبيل النبيه.txt",
+   "title": "قلت للعارف النبيل النبيه",
+   "poet": "عبد الغني النابلسي",
+   "verses": 20,
+   "chars": 977,
+   "source": "https://ar.wikisource.org/wiki/قلت_للعارف_النبيل_النبيه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b7e34400463e2966f5d595198d99c39fa09a7875"
+  },
+  {
+   "file": "عبد القادر الجيلاني - رُفِعَتْ عَلَى أَعْلَى الْوَرَى أَعَلاَمُنَا.txt",
+   "title": "رُفِعَتْ عَلَى أَعْلَى الْوَرَى أَعَلاَمُنَا",
+   "poet": "عبد القادر الجيلاني",
+   "verses": 17,
+   "chars": 1446,
+   "source": "https://ar.wikisource.org/wiki/رفعت_على_أعلى_الورى_أعلامنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3376330352feca3e8b418cc67166a6cab4dedadf"
+  },
+  {
+   "file": "عبد القادر الجيلاني - طُفْ بِحَانِي سَبْعاً ولُذْ بِذِمَامِي.txt",
+   "title": "طُفْ بِحَانِي سَبْعاً ولُذْ بِذِمَامِي",
+   "poet": "عبد القادر الجيلاني",
+   "verses": 21,
+   "chars": 1608,
+   "source": "https://ar.wikisource.org/wiki/طف_بحاني_سبعا_ولذ_بذمامي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e320efc03a84eb1d81a90486b82840075bbcd352"
+  },
+  {
+   "file": "عدي بن زيد - أرواح مودع أم بكور.txt",
+   "title": "أرواح مودع أم بكور",
+   "poet": "عدي بن زيد",
+   "verses": 21,
+   "chars": 1424,
+   "source": "https://ar.wikisource.org/wiki/أرواح_مودع_أم_بكور",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cc189536fed4d22448112fa792c1c0b86ca839e1"
+  },
+  {
+   "file": "عرقلة الكلبي - رُوَيْدَكُمُ يا لصوص الشآم.txt",
+   "title": "رُوَيْدَكُمُ يا لصوص الشآم",
+   "poet": "عرقلة الكلبي",
+   "verses": 3,
+   "chars": 161,
+   "source": "https://ar.wikisource.org/wiki/رويدكم_يا_لصوص_الشآم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3c2330dcfa2984ad43d869f5e6850bf9271aeac5"
+  },
+  {
+   "file": "عرقلة الكلبي - عليُّ صوته سَوْطٌ.txt",
+   "title": "عليُّ صوته سَوْطٌ",
+   "poet": "عرقلة الكلبي",
+   "verses": 4,
+   "chars": 159,
+   "source": "https://ar.wikisource.org/wiki/علي_صوته_سوط",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7ec9ae0b8191916b6a49ce0ea22685dbb13a7c1b"
+  },
+  {
+   "file": "عرقلة الكلبي - قف بجيرون أو بباب البريد.txt",
+   "title": "قف بجيرون أو بباب البريد",
+   "poet": "عرقلة الكلبي",
+   "verses": 21,
+   "chars": 1167,
+   "source": "https://ar.wikisource.org/wiki/قف_بجيرون_أو_بباب_البريد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "97d097f6c3b99ec4f4f351d6f67bcece01841707"
+  },
+  {
+   "file": "علي بن أبي طالب - أمن بعدِ تكفين النبي ودفنه.txt",
+   "title": "أمن بعدِ تكفين النبي ودفنه",
+   "poet": "علي بن أبي طالب",
+   "verses": 11,
+   "chars": 801,
+   "source": "https://ar.wikisource.org/wiki/أمن_بعد_تكفين_النبي_ودفنه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "87d1c69cc8f4c02836a2fb40783f0936b31afbb4"
+  },
+  {
+   "file": "علي بن أبي طالب - أَلاَ باعَدَ اللُه أَهْلَ النِّفاقِ.txt",
+   "title": "أَلاَ باعَدَ اللُه أَهْلَ النِّفاقِ",
+   "poet": "علي بن أبي طالب",
+   "verses": 7,
+   "chars": 386,
+   "source": "https://ar.wikisource.org/wiki/ألا_باعد_الله_أهل_النفاق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c274a42004d983d6f0fbf798372d09474e6e1dae"
+  },
+  {
+   "file": "علي بن الجهم - اِغتَنِم جِدَّةَ الزَمانِ الجَديدِ.txt",
+   "title": "اِغتَنِم جِدَّةَ الزَمانِ الجَديدِ",
+   "poet": "علي بن الجهم",
+   "verses": 22,
+   "chars": 1558,
+   "source": "https://ar.wikisource.org/wiki/اغتنم_جدة_الزمان_الجديد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7b65240ec1c12d0beee28176bb2be1e829ad51b8"
+  },
+  {
+   "file": "علي بن الجهم - طالَ بِالهَمِّ لَيلُكَ المَوصولُ.txt",
+   "title": "طالَ بِالهَمِّ لَيلُكَ المَوصولُ",
+   "poet": "علي بن الجهم",
+   "verses": 29,
+   "chars": 1992,
+   "source": "https://ar.wikisource.org/wiki/طال_بالهم_ليلك_الموصول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5322fc9388c2c73119d14aa1bcea1820e000b0ea"
+  },
+  {
+   "file": "علي بن محمد التهامي - أتانيَ عن تاج الزمان تعتُّب.txt",
+   "title": "أتانيَ عن تاج الزمان تعتُّب",
+   "poet": "علي بن محمد التهامي",
+   "verses": 9,
+   "chars": 542,
+   "source": "https://ar.wikisource.org/wiki/أتاني_عن_تاج_الزمان_تعتب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c8acf40dd320c5a00060b0700a12b32e974f609b"
+  },
+  {
+   "file": "علي بن محمد التهامي - أحياه بعد الله إذ حياه.txt",
+   "title": "أحياه بعد الله إذ حياه",
+   "poet": "علي بن محمد التهامي",
+   "verses": 43,
+   "chars": 2254,
+   "source": "https://ar.wikisource.org/wiki/أحياه_بعد_الله_إذ_حياه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1fc019df0b0e3d605647671fe2a4de6369b9ac9c"
+  },
+  {
+   "file": "عماد الدين الأصبهاني - بالجد أدركت ما أدركت لا اللعب.txt",
+   "title": "بالجد أدركت ما أدركت لا اللعب",
+   "poet": "عماد الدين الأصبهاني",
+   "verses": 27,
+   "chars": 1533,
+   "source": "https://ar.wikisource.org/wiki/بالجد_أدركت_ما_أدركت_لا_اللعب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4d9695585e1d60a12e06c63bfc70d6f12f13a263"
+  },
+  {
+   "file": "عماد الدين الأصبهاني - قد خطبنا للمستضيء بمصر.txt",
+   "title": "قد خطبنا للمستضيء بمصر",
+   "poet": "عماد الدين الأصبهاني",
+   "verses": 39,
+   "chars": 1896,
+   "source": "https://ar.wikisource.org/wiki/قد_خطبنا_للمستضيء_بمصر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "13a4fbe4871b0b82b7e45a69b48a9ea6c0ec9695"
+  },
+  {
+   "file": "عمر ابن أبي ربيعة - ذَكَرَ القَلْبُ ذُكْرَة ً.txt",
+   "title": "ذَكَرَ القَلْبُ ذُكْرَة ً",
+   "poet": "عمر ابن أبي ربيعة",
+   "verses": 13,
+   "chars": 522,
+   "source": "https://ar.wikisource.org/wiki/ذكر_القلب_ذكرة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8baceeee6ac9647de096bdc9cc6f91915e6f903d"
+  },
+  {
+   "file": "عمر ابن أبي ربيعة - عاودَ القلبُ يا لقوميَ سقما.txt",
+   "title": "عاودَ القلبُ يا لقوميَ سقما",
+   "poet": "عمر ابن أبي ربيعة",
+   "verses": 16,
+   "chars": 1020,
+   "source": "https://ar.wikisource.org/wiki/عاود_القلب_يا_لقومي_سقما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "de2044406082be42f84f9f4aaade014865b18cc6"
+  },
+  {
+   "file": "قيس بن الخطيم - ردَّ الخليطُ الجمالَ فانصرفوا.txt",
+   "title": "ردَّ الخليطُ الجمالَ فانصرفوا",
+   "poet": "قيس بن الخطيم",
+   "verses": 28,
+   "chars": 1785,
+   "source": "https://ar.wikisource.org/wiki/رد_الخليط_الجمال_فانصرفوا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "da7f20af1bf964ff160fecfdb0b95b8825b0ca72"
+  },
+  {
+   "file": "لسان الدين الخطيب - أنتم من مناسب الأمجاد.txt",
+   "title": "أنتم من مناسب الأمجاد",
+   "poet": "لسان الدين الخطيب",
+   "verses": 36,
+   "chars": 1762,
+   "source": "https://ar.wikisource.org/wiki/أنتم_من_مناسب_الأمجاد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f83d9b02a0396493c84e9a0e0d702343c77b9295"
+  },
+  {
+   "file": "لسان الدين الخطيب - أيغلبُ من عاداك والله غالبُه.txt",
+   "title": "أيغلبُ من عاداك والله غالبُه",
+   "poet": "لسان الدين الخطيب",
+   "verses": 14,
+   "chars": 874,
+   "source": "https://ar.wikisource.org/wiki/أيغلب_من_عاداك_والله_غالبه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e97a4bea02353cd9604fbd570a6bce6a7f6a3d11"
+  },
+  {
+   "file": "لسان الدين الخطيب - الحمدُ لله مَوْصُولا كما وجبا.txt",
+   "title": "الحمدُ لله مَوْصُولا كما وجبا",
+   "poet": "لسان الدين الخطيب",
+   "verses": 32,
+   "chars": 2328,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_موصولا_كما_وجبا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0b1383b1ea925dd2f6bc0d00285de4c0398cca35"
+  },
+  {
+   "file": "لسان الدين الخطيب - السعد هذا بابه المفتوح.txt",
+   "title": "السعد هذا بابه المفتوح",
+   "poet": "لسان الدين الخطيب",
+   "verses": 3,
+   "chars": 149,
+   "source": "https://ar.wikisource.org/wiki/السعد_هذا_بابه_المفتوح",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6339baf34817397ef4ab6e0a7e99ab6fd1536873"
+  },
+  {
+   "file": "محمد إقبال - أخرجت أرض خجند صانعا.txt",
+   "title": "أخرجت أرض خجند صانعا",
+   "poet": "محمد إقبال",
+   "verses": 18,
+   "chars": 838,
+   "source": "https://ar.wikisource.org/wiki/أخرجت_أرض_خجند_صانعا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "56b844a88135340d5a6fb22d233d9f726076dcb6"
+  },
+  {
+   "file": "محمد إقبال - أم عيسى نسبة واحدة.txt",
+   "title": "أم عيسى نسبة واحدة",
+   "poet": "محمد إقبال",
+   "verses": 17,
+   "chars": 827,
+   "source": "https://ar.wikisource.org/wiki/أم_عيسى_نسبة_واحدة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "042a1b873ae82291822158f805acaf3e89a6c21a"
+  },
+  {
+   "file": "محمد إقبال - جمل نفسك تربو بالعلف.txt",
+   "title": "جمل نفسك تربو بالعلف",
+   "poet": "محمد إقبال",
+   "verses": 21,
+   "chars": 992,
+   "source": "https://ar.wikisource.org/wiki/جمل_نفسك_تربو_بالعلف",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ae66b1b89557e87b5b338b369f81bc15fcf1e126"
+  },
+  {
+   "file": "محمد إقبال - عبد الإنسان أصنام البشر.txt",
+   "title": "عبد الإنسان أصنام البشر",
+   "poet": "محمد إقبال",
+   "verses": 22,
+   "chars": 1037,
+   "source": "https://ar.wikisource.org/wiki/عبد_الإنسان_أصنام_البشر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "22afa670bfc5be12740231cef6969fa1f5830e08"
+  },
+  {
+   "file": "محمد إقبال - عصرنا هذا ملئ بالفتن.txt",
+   "title": "عصرنا هذا ملئ بالفتن",
+   "poet": "محمد إقبال",
+   "verses": 27,
+   "chars": 1296,
+   "source": "https://ar.wikisource.org/wiki/عصرنا_هذا_ملئ_بالفتن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "387a38050165f6454edd040210b2b069e74a285d"
+  },
+  {
+   "file": "محمد إقبال - قطعوا الأرحام بين الأخوة.txt",
+   "title": "قطعوا الأرحام بين الأخوة",
+   "poet": "محمد إقبال",
+   "verses": 19,
+   "chars": 870,
+   "source": "https://ar.wikisource.org/wiki/قطعوا_الأرحام_بين_الأخوة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7faf10ef2a8c93a4979e8abe43fef6074fd10b7e"
+  },
+  {
+   "file": "محمد بن عثيمين - أريجُ مَجدٍ منَ الرَيّانِ حَيّانا.txt",
+   "title": "أريجُ مَجدٍ منَ الرَيّانِ حَيّانا",
+   "poet": "محمد بن عثيمين",
+   "verses": 32,
+   "chars": 2435,
+   "source": "https://ar.wikisource.org/wiki/أريج_مجد_من_الريان_حيانا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b29fa04e3f0fc68b1738f7bb57868daffa3dc511"
+  },
+  {
+   "file": "محمد بن عثيمين - الحَمدُ لِلّهِ صُبحُ الحَقِّ قَد وَضَحا.txt",
+   "title": "الحَمدُ لِلّهِ صُبحُ الحَقِّ قَد وَضَحا",
+   "poet": "محمد بن عثيمين",
+   "verses": 42,
+   "chars": 3340,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_صبح_الحق_قد_وضحا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5f1c742e6c3ef102be07438effb88faecd8fd23d"
+  },
+  {
+   "file": "محمد بن عثيمين - تَلَألَأَت بِكَ لِلإِسلامِ أَنوارُ.txt",
+   "title": "تَلَألَأَت بِكَ لِلإِسلامِ أَنوارُ",
+   "poet": "محمد بن عثيمين",
+   "verses": 41,
+   "chars": 3168,
+   "source": "https://ar.wikisource.org/wiki/تَلَألَأَت_بِكَ_لِلإِسلامِ_أَنوارُ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "227d21628e01763c733195ee28ac65259c95a8ec"
+  },
+  {
+   "file": "محمد حسن أبو المحاسن - أرى أمية بعد المصطفى طلبت.txt",
+   "title": "أرى أمية بعد المصطفى طلبت",
+   "poet": "محمد حسن أبو المحاسن",
+   "verses": 5,
+   "chars": 276,
+   "source": "https://ar.wikisource.org/wiki/أرى_أمية_بعد_المصطفى_طلبت",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fde0059a99e3b15d4ed0d9bddba1f47506e3ca34"
+  },
+  {
+   "file": "محمد حسن أبو المحاسن - أشرق نور القمر الزاهر.txt",
+   "title": "أشرق نور القمر الزاهر",
+   "poet": "محمد حسن أبو المحاسن",
+   "verses": 25,
+   "chars": 1182,
+   "source": "https://ar.wikisource.org/wiki/أشرق_نور_القمر_الزاهر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "333de8608bbf23714ced8a5ac6466ed0a16292ef"
+  },
+  {
+   "file": "محيي الدين بن عربي - أجوعُ معَ الوجدانِ من أجلِ جائعٍ.txt",
+   "title": "أجوعُ معَ الوجدانِ من أجلِ جائعٍ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 8,
+   "chars": 485,
+   "source": "https://ar.wikisource.org/wiki/أجوع_مع_الوجدان_من_أجل_جائع",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f37eeab04222bcf1bd9e7f24d732303e34177963"
+  },
+  {
+   "file": "محيي الدين بن عربي - ألا إنهُ الفرقانُ عينُ وجودي.txt",
+   "title": "ألا إنهُ الفرقانُ عينُ وجودي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 12,
+   "chars": 689,
+   "source": "https://ar.wikisource.org/wiki/ألا_إنه_الفرقان_عين_وجودي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a314569e1e73d6e7b6f681791eefd495f61eb5d2"
+  },
+  {
+   "file": "محيي الدين بن عربي - ألا إنَّ أمرَ الله أمرُ رسولهِ.txt",
+   "title": "ألا إنَّ أمرَ الله أمرُ رسولهِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 21,
+   "chars": 1277,
+   "source": "https://ar.wikisource.org/wiki/ألا_إن_أمر_الله_أمر_رسوله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7b90517536c36f89bdeb30f4a4dc94d93dc4112a"
+  },
+  {
+   "file": "محيي الدين بن عربي - ألا انعم صباحا أيها الوارد الذي.txt",
+   "title": "ألا انعم صباحا أيها الوارد الذي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 26,
+   "chars": 1611,
+   "source": "https://ar.wikisource.org/wiki/ألا_انعم_صباحا_أيها_الوارد_الذي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0253a9de57b470177c15221c0755ea5b02dc4e05"
+  },
+  {
+   "file": "محيي الدين بن عربي - ألا فاتبع من كان عبداً مخصصاً.txt",
+   "title": "ألا فاتبع من كان عبداً مخصصاً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 13,
+   "chars": 825,
+   "source": "https://ar.wikisource.org/wiki/ألا_فاتبع_من_كان_عبدا_مخصصا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e13237dbee8932dd23cdf36f14c44c364c1b88b4"
+  },
+  {
+   "file": "محيي الدين بن عربي - ألمْ ترَ أنَّ اللهَ أكرمَ أحمداً.txt",
+   "title": "ألمْ ترَ أنَّ اللهَ أكرمَ أحمداً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 38,
+   "chars": 2342,
+   "source": "https://ar.wikisource.org/wiki/ألم_تر_أن_الله_أكرم_أحمدا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "eb7720106ca43c960c2ccd7efe891c6f250dca17"
+  },
+  {
+   "file": "محيي الدين بن عربي - أمر الإله من.txt",
+   "title": "أمر الإله من",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 5,
+   "chars": 269,
+   "source": "https://ar.wikisource.org/wiki/أمر_الإله_من",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c466304272db82edcefe28e5ffcacceb9d2599a2"
+  },
+  {
+   "file": "محيي الدين بن عربي - أنا في الأمرِ مثلكمْ.txt",
+   "title": "أنا في الأمرِ مثلكمْ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 9,
+   "chars": 341,
+   "source": "https://ar.wikisource.org/wiki/أنا_في_الأمر_مثلكم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cab3b48803cec90f8df08ded927a8d41e4e8c121"
+  },
+  {
+   "file": "محيي الدين بن عربي - أنض الركاب إلى ربِّ السموات.txt",
+   "title": "أنض الركاب إلى ربِّ السموات",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 6,
+   "chars": 372,
+   "source": "https://ar.wikisource.org/wiki/أنض_الركاب_إلى_رب_السموات",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "94e9e958456e3dc4b7f0c5111aa2b494bf387253"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا أخذَ الفرقانُ منْ كانَ يتقي.txt",
+   "title": "إذا أخذَ الفرقانُ منْ كانَ يتقي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 9,
+   "chars": 561,
+   "source": "https://ar.wikisource.org/wiki/إذا_أخذ_الفرقان_من_كان_يتقي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d4f4b29bb7f38229bd88ce35b85ae0ebb577308c"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا النور من فارٍ أو من طُور سيناء.txt",
+   "title": "إذا النور من فارٍ أو من طُور سيناء",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 27,
+   "chars": 1680,
+   "source": "https://ar.wikisource.org/wiki/إذا_النور_من_فار_أو_من_طور_سيناء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ea33a70de14cea8eaf1d1424993e4fa7ffabf7a7"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا كانت الأعراف تعطى عوارفا.txt",
+   "title": "إذا كانت الأعراف تعطى عوارفا",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 5,
+   "chars": 317,
+   "source": "https://ar.wikisource.org/wiki/إذا_كانت_الأعراف_تعطى_عوارفا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3c219d1dcf8c5a79e392ebf6ed98cad84e4c4285"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا كنتَ بالأمرِ الذي أنتَ عالمٌ.txt",
+   "title": "إذا كنتَ بالأمرِ الذي أنتَ عالمٌ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 29,
+   "chars": 1723,
+   "source": "https://ar.wikisource.org/wiki/إذا_كنت_بالأمر_الذي_أنت_عالم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e59a42c5cf41619f6b89674223ec63f79d196736"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا ما نعتَّ الحقَّ يوماً فقيدِ.txt",
+   "title": "إذا ما نعتَّ الحقَّ يوماً فقيدِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 626,
+   "source": "https://ar.wikisource.org/wiki/إذا_ما_نعت_الحق_يوما_فقيد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1651bcf95b53d2b914bb0a3d41778304a04b7e44"
+  },
+  {
+   "file": "محيي الدين بن عربي - إذا يضيق بنا أمر ليزعجنا.txt",
+   "title": "إذا يضيق بنا أمر ليزعجنا",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 20,
+   "chars": 1216,
+   "source": "https://ar.wikisource.org/wiki/إذا_يضيق_بنا_أمر_ليزعجنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "0e948315f6ec5d1325dade3200a689a21a978f26"
+  },
+  {
+   "file": "محيي الدين بن عربي - إلهي وفقني إلى كلِّ ما يرضي.txt",
+   "title": "إلهي وفقني إلى كلِّ ما يرضي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 14,
+   "chars": 861,
+   "source": "https://ar.wikisource.org/wiki/إلهي_وفقني_إلى_كل_ما_يرضي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6ad83f0df089ceecd188eba9dc42e17d99970140"
+  },
+  {
+   "file": "محيي الدين بن عربي - إن المحامد أنواع منوّعة.txt",
+   "title": "إن المحامد أنواع منوّعة",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 11,
+   "chars": 644,
+   "source": "https://ar.wikisource.org/wiki/إن_المحامد_أنواع_منوعة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "96bf894dc2d4659b294c2be656547a33f7f27c05"
+  },
+  {
+   "file": "محيي الدين بن عربي - إني أقمت لدينِ الله أنصره.txt",
+   "title": "إني أقمت لدينِ الله أنصره",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 8,
+   "chars": 472,
+   "source": "https://ar.wikisource.org/wiki/إني_أقمت_لدين_الله_أنصره",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "fa6e55a5053d966b9153e6bfda61c123b667fea8"
+  },
+  {
+   "file": "محيي الدين بن عربي - إني اتخذْتُ إلى ذي العرشِ معراجاً.txt",
+   "title": "إني اتخذْتُ إلى ذي العرشِ معراجاً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 623,
+   "source": "https://ar.wikisource.org/wiki/إني_اتخذت_إلى_ذي_العرش_معراجا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3197b39fa30950486caa03fca083074b9a18ac50"
+  },
+  {
+   "file": "محيي الدين بن عربي - إني بنيتُ على علمي بأسلافي.txt",
+   "title": "إني بنيتُ على علمي بأسلافي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 34,
+   "chars": 1990,
+   "source": "https://ar.wikisource.org/wiki/إني_بنيت_على_علمي_بأسلافي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f2ff1e46702b64433bb824268b26d2719dc5601d"
+  },
+  {
+   "file": "محيي الدين بن عربي - إني رأيتُ وجوداً لا يقيدُهُ.txt",
+   "title": "إني رأيتُ وجوداً لا يقيدُهُ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 15,
+   "chars": 920,
+   "source": "https://ar.wikisource.org/wiki/إني_رأيت_وجودا_لا_يقيده",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ea9ed36af63f7691b383a74dff14d926c4dccfe5"
+  },
+  {
+   "file": "محيي الدين بن عربي - إني سمعت كلاماً ليس يدريه.txt",
+   "title": "إني سمعت كلاماً ليس يدريه",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 580,
+   "source": "https://ar.wikisource.org/wiki/إني_سمعت_كلاما_ليس_يدريه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "013822e7de50828b3b1adbc0611f5ed3eb8cdbf6"
+  },
+  {
+   "file": "محيي الدين بن عربي - إنَّ الحبيبَ هوَ الوجودُ المجملُ.txt",
+   "title": "إنَّ الحبيبَ هوَ الوجودُ المجملُ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 24,
+   "chars": 1389,
+   "source": "https://ar.wikisource.org/wiki/إن_الحبيب_هو_الوجود_المجمل",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5cc8a9b6fefba0a62c6dfb99e454b397ac3e8081"
+  },
+  {
+   "file": "محيي الدين بن عربي - إنَّ الغمامَ مطارحُ الأنوارِ.txt",
+   "title": "إنَّ الغمامَ مطارحُ الأنوارِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 11,
+   "chars": 625,
+   "source": "https://ar.wikisource.org/wiki/إن_الغمام_مطارح_الأنوار",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4452d39bad55f9b039c1abe04244ac6e265c5fd1"
+  },
+  {
+   "file": "محيي الدين بن عربي - إنَّ الفتى منْ يراعي حقَّ خالقهِ.txt",
+   "title": "إنَّ الفتى منْ يراعي حقَّ خالقهِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 618,
+   "source": "https://ar.wikisource.org/wiki/إن_الفتى_من_يراعي_حق_خالقه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a13f52e8ff352d3026a3d4bed33710d882934ed4"
+  },
+  {
+   "file": "محيي الدين بن عربي - استغفرُ اللهَ منْ علمٍ أفوهُ بهِ.txt",
+   "title": "استغفرُ اللهَ منْ علمٍ أفوهُ بهِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 22,
+   "chars": 1385,
+   "source": "https://ar.wikisource.org/wiki/استغفر_الله_من_علم_أفوه_به",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "62e324528c00f03c4c8d6d686e8adf82c2c0c249"
+  },
+  {
+   "file": "محيي الدين بن عربي - الحمدُ للهِ الذي أنعما.txt",
+   "title": "الحمدُ للهِ الذي أنعما",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 19,
+   "chars": 927,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_الذي_أنعما",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1f032d94010f9e96b992ed930e7dc677d016c9f1"
+  },
+  {
+   "file": "محيي الدين بن عربي - الحمدُ للهِ الذي صيرا.txt",
+   "title": "الحمدُ للهِ الذي صيرا",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 33,
+   "chars": 1646,
+   "source": "https://ar.wikisource.org/wiki/الحمد_لله_الذي_صيرا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "ecffa9406b560514111eba8b39ee888ba94b3154"
+  },
+  {
+   "file": "محيي الدين بن عربي - الشيءُ مختلفُ الأحكامِ والنسبِ.txt",
+   "title": "الشيءُ مختلفُ الأحكامِ والنسبِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 9,
+   "chars": 576,
+   "source": "https://ar.wikisource.org/wiki/الشيء_مختلف_الأحكام_والنسب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d29543335b4d65e21a78901cb4e8de88042f0e35"
+  },
+  {
+   "file": "محيي الدين بن عربي - القصر ذو الشُّرفاء من بَغدادِ.txt",
+   "title": "القصر ذو الشُّرفاء من بَغدادِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 8,
+   "chars": 508,
+   "source": "https://ar.wikisource.org/wiki/القصر_ذو_الشرفاء_من_بغداد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "669e5fc00a43d2260399fe8a43e57255413e77c8"
+  },
+  {
+   "file": "محيي الدين بن عربي - النار تضرم في قلبي وفي كبدي.txt",
+   "title": "النار تضرم في قلبي وفي كبدي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 4,
+   "chars": 244,
+   "source": "https://ar.wikisource.org/wiki/النار_تضرم_في_قلبي_وفي_كبدي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "631bbf0ef32814566546e6cd16e7546d0335f7f0"
+  },
+  {
+   "file": "محيي الدين بن عربي - الوحيُ بالشرعِ قدْ سدتْ مغالقُهُ.txt",
+   "title": "الوحيُ بالشرعِ قدْ سدتْ مغالقُهُ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 11,
+   "chars": 673,
+   "source": "https://ar.wikisource.org/wiki/الوحي_بالشرع_قد_سدت_مغالقه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "64442b2a2aa9d5ab14ba4a6c4b8d503408290af9"
+  },
+  {
+   "file": "محيي الدين بن عربي - بإخباره عن نفسِه لا بعقلنا إلهي إذا ناديتُ فالسمع أنتم.txt",
+   "title": "بإخباره عن نفسِه لا بعقلنا إلهي إذا ناديتُ فالسمع أنتم",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 8,
+   "chars": 492,
+   "source": "https://ar.wikisource.org/wiki/بإخباره_عن_نفسه_لا_بعقلنا_إلهي_إذا_ناديت_فالسمع_أنتم",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "aec83c1705c3023b5a810712c29efa6a35452c7a"
+  },
+  {
+   "file": "محيي الدين بن عربي - بشرى من الله الكريم أتت بها.txt",
+   "title": "بشرى من الله الكريم أتت بها",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 13,
+   "chars": 703,
+   "source": "https://ar.wikisource.org/wiki/بشرى_من_الله_الكريم_أتت_بها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3f8c51f9d86681040dd9602dbac5748fd6c26ebc"
+  },
+  {
+   "file": "محيي الدين بن عربي - تباركتَ أنت الله جلَّ جلالُه.txt",
+   "title": "تباركتَ أنت الله جلَّ جلالُه",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 11,
+   "chars": 662,
+   "source": "https://ar.wikisource.org/wiki/تباركت_أنت_الله_جل_جلاله",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e17996f8bb3755799d4f6e83d52f012bdc1c01fd"
+  },
+  {
+   "file": "محيي الدين بن عربي - تعجبت من أنثى يقاوم مكرها.txt",
+   "title": "تعجبت من أنثى يقاوم مكرها",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 601,
+   "source": "https://ar.wikisource.org/wiki/تعجبت_من_أنثى_يقاوم_مكرها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "85c6c87e5913459410ef0f30f47fa2ada0746453"
+  },
+  {
+   "file": "محيي الدين بن عربي - ثوبُ التقى والهدى أليستَ فاطمة َ.txt",
+   "title": "ثوبُ التقى والهدى أليستَ فاطمة َ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 5,
+   "chars": 313,
+   "source": "https://ar.wikisource.org/wiki/ثوب_التقى_والهدى_أليست_فاطمة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "762881e8003317843f42999869243eb8dc39fc56"
+  },
+  {
+   "file": "محيي الدين بن عربي - جمعتُ همي عليا.txt",
+   "title": "جمعتُ همي عليا",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 29,
+   "chars": 1048,
+   "source": "https://ar.wikisource.org/wiki/جمعت_همي_عليا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e49abc62a86a4f230e08166e40e56b7666b8ae47"
+  },
+  {
+   "file": "محيي الدين بن عربي - دنا وتدلى عبدُ ربٍّ وربهُ.txt",
+   "title": "دنا وتدلى عبدُ ربٍّ وربهُ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 613,
+   "source": "https://ar.wikisource.org/wiki/دنا_وتدلى_عبد_رب_وربه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2ea1475c8e3c3d50ae4c911a0b3e9727cbfb0ac9"
+  },
+  {
+   "file": "محيي الدين بن عربي - ذكرى إلهي ليسَ عنْ نسيانِ.txt",
+   "title": "ذكرى إلهي ليسَ عنْ نسيانِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 542,
+   "source": "https://ar.wikisource.org/wiki/ذكرى_إلهي_ليس_عن_نسيان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "2f0c575da2a402de715505ee2690f3df0ba77bb6"
+  },
+  {
+   "file": "محيي الدين بن عربي - رأيتُ بارقة ً كالنجمِ لامعة ً.txt",
+   "title": "رأيتُ بارقة ً كالنجمِ لامعة ً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 12,
+   "chars": 728,
+   "source": "https://ar.wikisource.org/wiki/رأيت_بارقة_كالنجم_لامعة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3cb1b335755ed1053285ae123e14f104d31fb21f"
+  },
+  {
+   "file": "محيي الدين بن عربي - سبحان من صار لنا مطلباً.txt",
+   "title": "سبحان من صار لنا مطلباً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 19,
+   "chars": 907,
+   "source": "https://ar.wikisource.org/wiki/سبحان_من_صار_لنا_مطلبا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b86bc7786d57058993c9c4e80d3b1b5f8335f38b"
+  },
+  {
+   "file": "محيي الدين بن عربي - شذَّ الذينَ تفردوا عنهمْ بمنْ.txt",
+   "title": "شذَّ الذينَ تفردوا عنهمْ بمنْ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 9,
+   "chars": 513,
+   "source": "https://ar.wikisource.org/wiki/شذ_الذين_تفردوا_عنهم_بمن",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a37c6c8b43f201495189392ac2955ec39470f1cc"
+  },
+  {
+   "file": "محيي الدين بن عربي - شرع القتلُ للرجوع سريعاً.txt",
+   "title": "شرع القتلُ للرجوع سريعاً",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 12,
+   "chars": 654,
+   "source": "https://ar.wikisource.org/wiki/شرع_القتل_للرجوع_سريعا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "23213f183fefc84338676845298726486333ccd2"
+  },
+  {
+   "file": "محيي الدين بن عربي - شغلي بمن شرَّع لي الشـ.txt",
+   "title": "شغلي بمن شرَّع لي الشـ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 16,
+   "chars": 571,
+   "source": "https://ar.wikisource.org/wiki/شغلي_بمن_شرع_لي_الشـ",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "6ac6e9f5d910e69e076b73ed35b21954e3d01e3a"
+  },
+  {
+   "file": "محيي الدين بن عربي - عجبت لمن دعا ولمن أجابا.txt",
+   "title": "عجبت لمن دعا ولمن أجابا",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 16,
+   "chars": 843,
+   "source": "https://ar.wikisource.org/wiki/عجبت_لمن_دعا_ولمن_أجابا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "732d3a4b8141e35714e9ecbc2ed5dbe14a0c2d98"
+  },
+  {
+   "file": "محيي الدين بن عربي - فبيني إنْ نظرتُ وبين ربي تعالى جدُّ ربي عن وجودي.txt",
+   "title": "فبيني إنْ نظرتُ وبين ربي تعالى جدُّ ربي عن وجودي",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 10,
+   "chars": 576,
+   "source": "https://ar.wikisource.org/wiki/فبيني_إن_نظرت_وبين_ربي_تعالى_جد_ربي_عن_وجودي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "c3947ba94e7d1fa87cb736d104861f617b90b51a"
+  },
+  {
+   "file": "محيي الدين بن عربي - فمن نام عن وقتِ الصلاة فإنه.txt",
+   "title": "فمن نام عن وقتِ الصلاة فإنه",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 2,
+   "chars": 123,
+   "source": "https://ar.wikisource.org/wiki/فمن_نام_عن_وقت_الصلاة_فإنه",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "82a095a2e51c7d22f0d222a7763b9bc61b16d69a"
+  },
+  {
+   "file": "محيي الدين بن عربي - قالَ ابنُ ثابتِ الذي فخرتْ بهِ.txt",
+   "title": "قالَ ابنُ ثابتِ الذي فخرتْ بهِ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 16,
+   "chars": 900,
+   "source": "https://ar.wikisource.org/wiki/قال_ابن_ثابت_الذي_فخرت_به",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e1a41258b5e0a70178d2b827e9f5b8965c42bf1f"
+  },
+  {
+   "file": "محيي الدين بن عربي - قد طهر الله الإمام الرضى.txt",
+   "title": "قد طهر الله الإمام الرضى",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 7,
+   "chars": 348,
+   "source": "https://ar.wikisource.org/wiki/قد_طهر_الله_الإمام_الرضى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1132e81a59edc627835dbe1b4b80cf0bf70e37cb"
+  },
+  {
+   "file": "محيي الدين بن عربي - قرّة العينِ والبصرْ.txt",
+   "title": "قرّة العينِ والبصرْ",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 14,
+   "chars": 529,
+   "source": "https://ar.wikisource.org/wiki/قرة_العين_والبصر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9ffed41b3008bc4bbe15b98e3b1ea21a6a72d446"
+  },
+  {
+   "file": "محيي الدين بن عربي - قلْ للشخصِ الذي بالحقِّ يعرفني.txt",
+   "title": "قلْ للشخصِ الذي بالحقِّ يعرفني",
+   "poet": "محيي الدين  بن عربي",
+   "verses": 27,
+   "chars": 1641,
+   "source": "https://ar.wikisource.org/wiki/قل_للشخص_الذي_بالحق_يعرفني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3ce0012c1ce8ad9702b5e4259bdfde042108e4fa"
+  },
+  {
+   "file": "مروان ابن أبي حفصة - إلى المصطفى المهديَّ خاضتْ ركابنا.txt",
+   "title": "إلى المصطفى المهديَّ خاضتْ ركابنا",
+   "poet": "مروان ابن أبي حفصة",
+   "verses": 4,
+   "chars": 322,
+   "source": "https://ar.wikisource.org/wiki/إلى_المصطفى_المهدي_خاضت_ركابنا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "122c60652fa55a0c64d879b6c9dcd48f080fc238"
+  },
+  {
+   "file": "مروان ابن أبي حفصة - طَافَ الخَيالُ وَحَيِّهِ بِسَلامِ.txt",
+   "title": "طَافَ الخَيالُ وَحَيِّهِ بِسَلامِ",
+   "poet": "مروان ابن أبي حفصة",
+   "verses": 7,
+   "chars": 481,
+   "source": "https://ar.wikisource.org/wiki/طاف_الخيال_وحيه_بسلام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b9dc7afc6fb3e53993669d795e429688940db452"
+  },
+  {
+   "file": "مصطفى وهبي التل (عرار) - إلى برفين.txt",
+   "title": "إلى  \" برفين \"",
+   "poet": "مصطفى وهبي التل (عرار)",
+   "verses": 17,
+   "chars": 833,
+   "source": "https://ar.wikisource.org/wiki/إلى_\"_برفين_\"",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4fd847756a52c696cda567e3deaf001372cc98df"
+  },
+  {
+   "file": "معاوية بن أبي سفيان - إنْ تُناقِشْ يكنْ نِقاشُكَ يا ربْ.txt",
+   "title": "إنْ تُناقِشْ يكنْ نِقاشُكَ يا ربْ",
+   "poet": "معاوية بن أبي سفيان",
+   "verses": 2,
+   "chars": 125,
+   "source": "https://ar.wikisource.org/wiki/إن_تناقش_يكن_نقاشك_يا_رب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "051dbe7b1de54e54c588e5152f054dbac013462a"
+  },
+  {
+   "file": "نور الدين السالمي - قضت أحسابنا ألا تدينا.txt",
+   "title": "قضت أحسابنا ألا تدينا",
+   "poet": "نور الدين السالمي",
+   "verses": 32,
+   "chars": 1550,
+   "source": "https://ar.wikisource.org/wiki/قضت_أحسابنا_ألا_تدينا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "925d0effb135b9a9580b754ee36d90c6bfd0d6fd"
+  },
+  {
+   "file": "وديع عقل - أين فخر الدين فالضيف امير.txt",
+   "title": "أين فخر الدين فالضيف امير",
+   "poet": "وديع عقل",
+   "verses": 29,
+   "chars": 1447,
+   "source": "https://ar.wikisource.org/wiki/أين_فخر_الدين_فالضيف_امير",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "cc5a8de64ed9799bb6c332ffb399a87e919cf1c9"
+  },
+  {
+   "file": "وديع عقل - روضةٌ لا تحبُّ سلمي سواها.txt",
+   "title": "روضةٌ لا تحبُّ سلمي سواها",
+   "poet": "وديع عقل",
+   "verses": 24,
+   "chars": 1206,
+   "source": "https://ar.wikisource.org/wiki/روضة_لا_تحب_سلمي_سواها",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7bde63854432b71c031822aa50c2da526ef639f5"
+  },
+  {
+   "file": "وردة اليازجي - حبذا من حديقةِ الوردِ نشرٌ.txt",
+   "title": "حبذا من حديقةِ الوردِ نشرٌ",
+   "poet": "وردة اليازجي",
+   "verses": 8,
+   "chars": 476,
+   "source": "https://ar.wikisource.org/wiki/حبذا_من_حديقة_الورد_نشر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "889520a0ece23660c4341cda44eb57f9b002aa99"
+  }
+ ]
+}
