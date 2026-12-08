@@ -1,7 +1,304 @@
 {
  "folder": "ديوان",
- "count": 981,
+ "count": 1019,
  "items": [
+  {
+   "file": "أبو الحسن التهامي، علي بن محمد - 152023 - ديوان ابى الحسن التهامى.txt",
+   "title": "152023 - ديوان ابى الحسن التهامى",
+   "poet": "\"أبو الحسن التهامي، علي بن محمد\"",
+   "verses": 5406,
+   "chars": 129191,
+   "source": "https://archive.org/details/AAlexandrina-152023",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "049de52a7c3a12e4500ea48f5ba4a95b0e3efe77",
+   "year": "1893"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى.txt",
+   "title": "056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 15933,
+   "chars": 884121,
+   "source": "https://archive.org/details/AAlexandrina-056367",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "c2a222045d3fa2f0225b8326f4d7b061b13bc57f",
+   "year": "1800"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 092524_الجزء_الاول_العشرون_من_كتاب_الاغانى.txt",
+   "title": "092524_الجزء_الاول_العشرون_من_كتاب_الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 11293,
+   "chars": 572166,
+   "source": "https://archive.org/details/AAlexandrina-092524",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "4c693e0169fd5b21da84ccae9145a03ca3c8b33f",
+   "year": "1285"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 102610_الجزء_الاول_العشرون_من_كتاب_الاغانى.txt",
+   "title": "102610_الجزء_الاول_العشرون_من_كتاب_الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 2183,
+   "chars": 101756,
+   "source": "https://archive.org/details/AAlexandrina-102610",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "ebcf2caf03c15b19dae544ff23c64e4936545552",
+   "year": "1284"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 160827_الجزء_الاول_العشرون_من_كتاب_الاغانى.txt",
+   "title": "160827_الجزء_الاول_العشرون_من_كتاب_الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 11583,
+   "chars": 571643,
+   "source": "https://archive.org/details/AAlexandrina-160827",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "9421d72f0c9809e48cea4d5c2426150e0a0c898d",
+   "year": "1285"
+  },
+  {
+   "file": "أبو حاتم السجستاني، سهل بن محمد - 027870_كتاب_المعمرين_من_العرب_وطرف_من_اخبارهم_وما_قالوه_فى_منتهى.txt",
+   "title": "027870_كتاب_المعمرين_من_العرب_وطرف_من_اخبارهم_وما_قالوه_فى_منتهى",
+   "poet": "\"أبو حاتم السجستاني، سهل بن محمد\"",
+   "verses": 2419,
+   "chars": 104654,
+   "source": "https://archive.org/details/AAlexandrina-027870",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "f2d342920af19d6d0b76672f7947d559d637a60c",
+   "year": "1905"
+  },
+  {
+   "file": "إبن رشيق القيرواني، الحسن - 224004 - قراضة الذهب.txt",
+   "title": "224004 - قراضة الذهب",
+   "poet": "\"إبن رشيق القيرواني، الحسن\"",
+   "verses": 1237,
+   "chars": 54759,
+   "source": "https://archive.org/details/AAlexandrina-224004",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "6ed4d20fa59dd549defa383dd692c0f097c2279e",
+   "year": "1926"
+  },
+  {
+   "file": "ابن غالب، رشيد - 209437 - شرح ديوان ابن الفارض.txt",
+   "title": "209437 - شرح ديوان ابن الفارض",
+   "poet": "\"ابن غالب، رشيد\"",
+   "verses": 13909,
+   "chars": 1015929,
+   "source": "https://archive.org/details/AAlexandrina-209437",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "0c4d532fedc46398d2915e234abbe4b2ef3f0dbd",
+   "year": "1888"
+  },
+  {
+   "file": "ابن هاني، محمد - 123852_هذا_ديوان_الشاعر_الاديب_المجيد_الاريب_متنبى_الغرب_والاخ_اسم.txt",
+   "title": "123852_هذا_ديوان_الشاعر_الاديب_المجيد_الاريب_متنبى_الغرب_والاخ_اسم",
+   "poet": "\"ابن هاني، محمد\"",
+   "verses": 5298,
+   "chars": 133647,
+   "source": "https://archive.org/details/AAlexandrina-123852",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "0f189747df5947219f518972e4f29a3c046a2344",
+   "year": "1886"
+  },
+  {
+   "file": "ابن هاني، محمد - 141471_هذا_ديوان_الشاعر_الاديب_المجيد_الاريب_متنبى_الغرب_و_اسم_مح.txt",
+   "title": "141471_هذا_ديوان_الشاعر_الاديب_المجيد_الاريب_متنبى_الغرب_و_اسم_مح",
+   "poet": "\"ابن هاني، محمد\"",
+   "verses": 7891,
+   "chars": 186286,
+   "source": "https://archive.org/details/AAlexandrina-141471",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "901e62ae59414a5e40d13201034577e9e431976f",
+   "year": "1857"
+  },
+  {
+   "file": "الأخطل، غياث بن غوث - 132766 - شعر الاخطل.txt",
+   "title": "132766 - شعر الاخطل",
+   "poet": "\"الأخطل، غياث بن غوث\"",
+   "verses": 12214,
+   "chars": 576767,
+   "source": "https://archive.org/details/AAlexandrina-132766",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "4b97b7c0e555540d498008f24fa1551040d99792",
+   "year": "1891"
+  },
+  {
+   "file": "الأخطل، غياث بن غوث - 133063 - شعر الاخطل.txt",
+   "title": "133063 - شعر الاخطل",
+   "poet": "\"الأخطل، غياث بن غوث\"",
+   "verses": 26953,
+   "chars": 970944,
+   "source": "https://archive.org/details/AAlexandrina-133063",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "fdec9f97a99bb39f2c36675eb383d5341d47f9db",
+   "year": "1891"
+  },
+  {
+   "file": "البرنبالى، طاهر. - 167208 - طفلة بتحبى تحت السقف - شعر.txt",
+   "title": "167208 - طفلة بتحبى تحت السقف - شعر",
+   "poet": "\"البرنبالى، طاهر.\"",
+   "verses": 1236,
+   "chars": 27802,
+   "source": "https://archive.org/details/AAlexandrina-167208",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "9ae1422b33a45e18c8dbe12405139a117105c392",
+   "year": "1900"
+  },
+  {
+   "file": "البستانى، فؤاد افرام. - 204251 - الخنساء - منتخبات شعرية.txt",
+   "title": "204251 - الخنساء - منتخبات شعرية",
+   "poet": "\"البستانى، فؤاد افرام.\"",
+   "verses": 1495,
+   "chars": 62123,
+   "source": "https://archive.org/details/AAlexandrina-204251",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "9463cd0f12fa1f485ac0f6598c9b260687ce1d76",
+   "year": "1930"
+  },
+  {
+   "file": "الراجكوتى، عبد العزيز الميمنى. - 027771_ابن_رشيق_المعز_بن_باديس_عمران_القيروان_حياة_ابن_رشيق_وترجمة.txt",
+   "title": "027771_ابن_رشيق_المعز_بن_باديس_عمران_القيروان_حياة_ابن_رشيق_وترجمة",
+   "poet": "\"الراجكوتى، عبد العزيز الميمنى.\"",
+   "verses": 1698,
+   "chars": 68169,
+   "source": "https://archive.org/details/AAlexandrina-027771",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "e440e0c13336afc024d143958da166d10f7bfb62",
+   "year": "1343"
+  },
+  {
+   "file": "السيوطي، عبد الرحمن بن أبي بكر - 238769_نزهة_العمر_فى_التفضيل_بين_البيض_و_السود_و_السمر.txt",
+   "title": "238769_نزهة_العمر_فى_التفضيل_بين_البيض_و_السود_و_السمر",
+   "poet": "\"السيوطي، عبد الرحمن بن أبي بكر\"",
+   "verses": 409,
+   "chars": 12228,
+   "source": "https://archive.org/details/AAlexandrina-238769",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "73cb1cf73e3ff9fe38b9b6f95e16ec8198e4b037",
+   "year": "1833"
+  },
+  {
+   "file": "الشربيني، يوسف بن محمد - 156549_هذا_كتاب_هز_القحوف_فى_شرح_قصيد_ابى_شادوف.txt",
+   "title": "156549_هذا_كتاب_هز_القحوف_فى_شرح_قصيد_ابى_شادوف",
+   "poet": "\"الشربيني، يوسف بن محمد\"",
+   "verses": 7198,
+   "chars": 247851,
+   "source": "https://archive.org/details/AAlexandrina-156549",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "593a1a6e78f9e77171737d752f33b321b7f76d4d",
+   "year": "1289"
+  },
+  {
+   "file": "الشرتونى، سعيد الخورى. - 146950_ديوان_فخر_زمانه_الحبر_العلامة_والامام_الفهامة_السيد_جر_فرحات.txt",
+   "title": "146950_ديوان_فخر_زمانه_الحبر_العلامة_والامام_الفهامة_السيد_جر_فرحات",
+   "poet": "\"الشرتونى، سعيد الخورى.\"",
+   "verses": 18222,
+   "chars": 663583,
+   "source": "https://archive.org/details/AAlexandrina-146950",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "95cc090c52fadbb17c02d095f29b149780887ed4",
+   "year": "1894"
+  },
+  {
+   "file": "الصديقى، محمد عبد القدير. - 154504 - روح الادب من كلام العرب.txt",
+   "title": "154504 - روح الادب من كلام العرب",
+   "poet": "\"الصديقى، محمد عبد القدير.\"",
+   "verses": 2638,
+   "chars": 36474,
+   "source": "https://archive.org/details/AAlexandrina-154504",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "46ef1bf551461722def3bb09ec7b287f07041852",
+   "year": "1320"
+  },
+  {
+   "file": "العطار، عزت. - 154048_المتشابه_فى_نظم_النثر_وحل_الشعر.txt",
+   "title": "154048_المتشابه_فى_نظم_النثر_وحل_الشعر",
+   "poet": "\"العطار، عزت.\"",
+   "verses": 2170,
+   "chars": 81181,
+   "source": "https://archive.org/details/AAlexandrina-154048",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "c28266898b4113e0506619174bffd0a620de4cfc",
+   "year": "1927"
+  },
+  {
+   "file": "القالي، إسماعيل بن القاسم - 206620 - كتاب الامالى.txt",
+   "title": "206620 - كتاب الامالى",
+   "poet": "\"القالي، إسماعيل بن القاسم\"",
+   "verses": 8330,
+   "chars": 296822,
+   "source": "https://archive.org/details/AAlexandrina-206620",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "6e4f5fad305403b26abdee3749eb95f510ac71d8",
+   "year": "1906"
+  },
+  {
+   "file": "القرشي، محمد بن أبي الخطاب - 009224 - جمهرة اشعار العرب.txt",
+   "title": "009224 - جمهرة اشعار العرب",
+   "poet": "\"القرشي، محمد بن أبي الخطاب\"",
+   "verses": 9745,
+   "chars": 348681,
+   "source": "https://archive.org/details/AAlexandrina-009224",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "cd7b8db9db01779f6d16d1fb24963103f51a4ea6",
+   "year": "1900"
+  },
+  {
+   "file": "المدني، أحمد محمد حسن. - 050997_كتاب_بغية_السالكين_وكفاية_السائرين.txt",
+   "title": "050997_كتاب_بغية_السالكين_وكفاية_السائرين",
+   "poet": "\"المدني، أحمد محمد حسن.\"",
+   "verses": 6194,
+   "chars": 262447,
+   "source": "https://archive.org/details/AAlexandrina-050997",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "bffb0938a098e13d7923977e85af3af4db3d4f52",
+   "year": "1925"
+  },
+  {
+   "file": "باقرزاده بيوكى، حميد رضا. - 406483_روزنه_اى_به_روشنى_شعر_اجتماعى_ايران_در_قرن_بيستم.txt",
+   "title": "406483_روزنه_اى_به_روشنى_شعر_اجتماعى_ايران_در_قرن_بيستم",
+   "poet": "\"باقرزاده بيوكى، حميد رضا.\"",
+   "verses": 12483,
+   "chars": 388978,
+   "source": "https://archive.org/details/AAlexandrina-406483",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "2d396a84bbf1280e84208cb08888a6261cd0fb6b",
+   "year": "1379"
+  },
+  {
+   "file": "جلال الدين الرومي، محمد بن محمد - 056200 - كتاب مثنوئ معنوى.txt",
+   "title": "056200 - كتاب مثنوئ معنوى",
+   "poet": "\"جلال الدين الرومي، محمد بن محمد\"",
+   "verses": 15458,
+   "chars": 685857,
+   "source": "https://archive.org/details/AAlexandrina-056200",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "64e9cba46bd4f07c0f80cd26dbfd403a5af863c3",
+   "year": "1929"
+  },
+  {
+   "file": "شاكر، أحمد محمد - 150072 - المفضليات.txt",
+   "title": "150072 - المفضليات",
+   "poet": "\"شاكر، أحمد محمد\"",
+   "verses": 7572,
+   "chars": 376722,
+   "source": "https://archive.org/details/AAlexandrina-150072",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "a804350221c2339ae0f3ec1425ae4833c01f64ff",
+   "year": "1362"
+  },
+  {
+   "file": "صبرى، محمد - 204324_محمود_سامى_البارودى_حياته_و_شعره.txt",
+   "title": "204324_محمود_سامى_البارودى_حياته_و_شعره",
+   "poet": "\"صبرى، محمد\"",
+   "verses": 2314,
+   "chars": 74780,
+   "source": "https://archive.org/details/AAlexandrina-204324",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "df7f22925e0a71470b87116302074d2bce15719b",
+   "year": "1923"
+  },
   {
    "file": "[[مؤلف أبو العلاء المعري - رسالة الغفران.txt",
    "title": "رسالة الغفران",
@@ -191,6 +488,28 @@
    "source": "https://ar.wikisource.org/wiki/عسى_وطن_يدنو_بهم_ولعلما",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "0fcef86b7542328cc7e0343e3a349bb9ddb0501c"
+  },
+  {
+   "file": "أبو تمام حبيب بن أوس - 093177_الجزء_الثانى_من_ديوان_الحماسة_وهو_ما_اختاره_ابو_تمام_حب_العرب.txt",
+   "title": "093177_الجزء_الثانى_من_ديوان_الحماسة_وهو_ما_اختاره_ابو_تمام_حب_العرب",
+   "poet": "أبو تمام حبيب بن أوس",
+   "verses": 9047,
+   "chars": 444137,
+   "source": "https://archive.org/details/AAlexandrina-093177",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "b17c9bb529e39297901d2e81299e4823d930c7d2",
+   "year": "1927"
+  },
+  {
+   "file": "أبو تمام حبيب بن أوس - 141267 - ديوان الحماسة.txt",
+   "title": "141267 - ديوان الحماسة",
+   "poet": "أبو تمام حبيب بن أوس",
+   "verses": 19195,
+   "chars": 931090,
+   "source": "https://archive.org/details/AAlexandrina-141267",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "bb20ff11ad5a970ed60a576764d7c4e77f37a95d",
+   "year": "1907"
   },
   {
    "file": "أبو شراعة - ديوان أبي شراعة.txt",
@@ -3403,6 +3722,17 @@
    "hash": "796d02c25ba5443a2a901c93a20aedb4faad8227"
   },
   {
+   "file": "ابن منظور المصري - أخبار أبي نواس تاريخه نوادره شعره مجونه.txt",
+   "title": "أخبار أبي نواس تاريخه نوادره شعره مجونه",
+   "poet": "ابن منظور المصري",
+   "verses": 7415,
+   "chars": 233694,
+   "source": "https://archive.org/details/hm2191",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "fa6ef3218c2d1a1f66173559781ce57fa6e5c2de",
+   "year": "1343"
+  },
+  {
    "file": "ابن نباتة المصري - أثنى شذا الروض على فضل السحب.txt",
    "title": "أثنى شذا الروض على فضل السحب",
    "poet": "ابن نباتة المصري",
@@ -3781,6 +4111,17 @@
    "source": "https://ar.wikisource.org/wiki/قفا_!_فلأمر_ما_سرينا_وما_نسري",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "4409379e3189401fe7b28be614da0d2b973e648c"
+  },
+  {
+   "file": "اتيليه الاسكندرية - 125009_الورشة_مجموعة_شعرية_تصدر_عن_ورشة_الشعر_باتيليه_الاسكندرية.txt",
+   "title": "125009_الورشة_مجموعة_شعرية_تصدر_عن_ورشة_الشعر_باتيليه_الاسكندرية",
+   "poet": "اتيليه الاسكندرية",
+   "verses": 1456,
+   "chars": 32427,
+   "source": "https://archive.org/details/AAlexandrina-125009",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "28f77be3fe3e7747bdb96fd50057a7552f81221b",
+   "year": "1900"
   },
   {
    "file": "الأبيوردي - أثرها وهي تنتعلُ الظِّلالا.txt",
@@ -4873,6 +5214,17 @@
    "hash": "ce476755d416b4b49df1c5813b35cc288f519194"
   },
   {
+   "file": "الشماخ بن ضرار - 055799_ديوان_الشماخ_بن_ضرار_الصحابى_الغطفانى.txt",
+   "title": "055799_ديوان_الشماخ_بن_ضرار_الصحابى_الغطفانى",
+   "poet": "الشماخ بن ضرار",
+   "verses": 2927,
+   "chars": 158486,
+   "source": "https://archive.org/details/AAlexandrina-055799",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "80133011316014881d68ae03bb25b056ee65753d",
+   "year": "1327"
+  },
+  {
    "file": "الطرماح - ألمْ تزعِ الهوَى إذْ لمْ يُواتِ.txt",
    "title": "ألمْ تزعِ الهوَى إذْ لمْ يُواتِ",
    "poet": "الطرماح",
@@ -5031,6 +5383,17 @@
    "source": "https://ar.wikisource.org/wiki/طوال_قنا_تطاعنها_قصار",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "99524f4e8418f2924c0dad4f70688cf6ba0c0175"
+  },
+  {
+   "file": "المطبعة الوهبية - 152426_هذا_مجموع_مزدوجات_لجماعة_من_الافاضل_الاخيار_الذين_وا_على.txt",
+   "title": "152426_هذا_مجموع_مزدوجات_لجماعة_من_الافاضل_الاخيار_الذين_وا_على",
+   "poet": "المطبعة الوهبية",
+   "verses": 2206,
+   "chars": 73896,
+   "source": "https://archive.org/details/AAlexandrina-152426",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "32cedfc3f3d7e0b7498b74d5f8b66604c0d6b83b",
+   "year": "1283"
   },
   {
    "file": "النابغة الشيباني - آذَنَ اليومَ جِيرتي بارتحالِ.txt",
@@ -5641,6 +6004,17 @@
    "source": "https://ar.wikisource.org/wiki/لم_تطيقي_بعد_الأليف_البقاء",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "a2b46afc336b213e5114984a1208d2d12cde7f10"
+  },
+  {
+   "file": "جرير - 152411_الجزء_الاول_الثانى_من_ديوان_جرير_بن_عطية_الخطفى_التميمى.txt",
+   "title": "152411_الجزء_الاول_الثانى_من_ديوان_جرير_بن_عطية_الخطفى_التميمى",
+   "poet": "جرير",
+   "verses": 9105,
+   "chars": 392980,
+   "source": "https://archive.org/details/AAlexandrina-152411",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "2c4b5d8a6eed2adc289123d8bdc4cc3742a40e04",
+   "year": "1313"
   },
   {
    "file": "جرير - أقَمْنَا وَرَبّتْنَا الدّيَارُ، وَلا أرَى.txt",
@@ -6883,6 +7257,17 @@
    "hash": "a2639ef441b3e04cbad2d6c55c364c3d494f4d67"
   },
   {
+   "file": "طرفة بن العبد - 145450_العقد_الثمين_فى_دواوين_الشعراء_الثلاثة_الجاهليين.txt",
+   "title": "145450_العقد_الثمين_فى_دواوين_الشعراء_الثلاثة_الجاهليين",
+   "poet": "طرفة بن العبد",
+   "verses": 2983,
+   "chars": 78533,
+   "source": "https://archive.org/details/AAlexandrina-145450",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "80df9c2bb9d36e864fb8cb9a208b11a598008ed0",
+   "year": "1886"
+  },
+  {
    "file": "طرفة بن العبد - أصحوتَ اليومَ أم شاقتكَ هرّ.txt",
    "title": "أصحوتَ اليومَ أم شاقتكَ هرّ",
    "poet": "طرفة بن العبد",
@@ -7331,6 +7716,17 @@
    "source": "https://ar.wikisource.org/wiki/صرمت_سعيدة_ودها_وخلالها",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "f4bb961cbb3ba88cbb832ea05c96a7b1d40ec320"
+  },
+  {
+   "file": "عروة بن الورد - 144692_شرح_ديوان_عروة_بن_الورد_العبسي.txt",
+   "title": "144692_شرح_ديوان_عروة_بن_الورد_العبسي",
+   "poet": "عروة بن الورد",
+   "verses": 3275,
+   "chars": 127535,
+   "source": "https://archive.org/details/AAlexandrina-144692",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "74e6c2748bcff71f0bd20cfbd1213b7b424dbe4e",
+   "year": "1926"
   },
   {
    "file": "عروة بن حزام - خليليَّ منْ عليا هلالِ بنِ عامرٍ.txt",
@@ -7861,6 +8257,17 @@
    "source": "https://ar.wikisource.org/wiki/ألا_هبي_بصحنك_فاصبحينا_(_معلقة_)",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "999c87663d4e15d5e281ee9dbb97ac82fa064827"
+  },
+  {
+   "file": "عنترة العبسي - 167181 - ديوان عنتر.txt",
+   "title": "167181 - ديوان عنتر",
+   "poet": "عنترة العبسي",
+   "verses": 3685,
+   "chars": 90207,
+   "source": "https://archive.org/details/AAlexandrina-167181",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "96de219ff7fcd582051b2b5a2726f06d156b0caf",
+   "year": "1893"
   },
   {
    "file": "غير معروف - ألفية ابن مالك.txt",
@@ -8461,6 +8868,17 @@
    "source": "https://ar.wikisource.org/wiki/قضت_المطامع_أن_نطيل_جدالا",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "b8507a61ff5a29a646f7c191e417f40d9f89b719"
+  },
+  {
+   "file": "مهيار الديلمي - 140065 - ديوان مهيار الديلمى.txt",
+   "title": "140065 - ديوان مهيار الديلمى",
+   "poet": "مهيار الديلمي",
+   "verses": 32389,
+   "chars": 766999,
+   "source": "https://archive.org/details/AAlexandrina-140065",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "55ddffc56c04d57f1a0cada773c791e4a4339216",
+   "year": "1925"
   },
   {
    "file": "مهيار الديلمي - آنسَ برقاً بالشَّريفِ لامعاً.txt",
