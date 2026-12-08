@@ -16,10 +16,6 @@
    "count": 360,
    "index": "رثاء/index.json"
   },
-  "هجاء": {
-   "count": 19,
-   "index": "هجاء/index.json"
-  },
   "حكمة": {
    "count": 1586,
    "index": "حكمة/index.json"
@@ -33,7 +29,7 @@
    "index": "شعر ديني/index.json"
   },
   "شعر عام": {
-   "count": 13227,
+   "count": 13246,
    "index": "شعر عام/index.json"
   },
   "ديوان": {
