@@ -1,6 +1,6 @@
 {
  "folder": "كتب أدبية",
- "count": 43,
+ "count": 46,
  "items": [
   {
    "file": "أبو العلاء المعري، أحمد بن عبد الله - 115765 - شرح التنوير على سقط الزند.txt",
@@ -56,6 +56,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "6b4f2c3bb30ce7fd342e0dfbf27ce733974dca89",
    "year": "1937"
+  },
+  {
+   "file": "ابراهيم، يحيى. - 141310 - كتاب القطع المنتخبه.txt",
+   "title": "141310 - كتاب القطع المنتخبه",
+   "poet": "\"ابراهيم، يحيى.\"",
+   "verses": 17157,
+   "chars": 1136028,
+   "source": "https://archive.org/details/AAlexandrina-141310",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "0b850fba7ce1b780a882449ce3e78df6fb7cc2a3",
+   "year": "1893"
   },
   {
    "file": "ابن الفارض، عمر بن علي - 110528_الجزء_الاول_الثانى_من_شرح_ديوان_ابن_الفارض.txt",
@@ -474,6 +485,28 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "e057cad470c67ed1046e78df1ceedddaff17e697",
    "year": "1373"
+  },
+  {
+   "file": "المطبعة الحميدية - 166949_قصة_دليلة_المحتالة_وبنتها_زينب_النصابة_واخيها_رزيق_الس_المقدم.txt",
+   "title": "166949_قصة_دليلة_المحتالة_وبنتها_زينب_النصابة_واخيها_رزيق_الس_المقدم",
+   "poet": "المطبعة الحميدية",
+   "verses": 987,
+   "chars": 66558,
+   "source": "https://archive.org/details/AAlexandrina-166949",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "16e62922e81c62a08d0a785bc2d23d4574ad69dc",
+   "year": "1318"
+  },
+  {
+   "file": "بيدبا. - 140980_فاكهة_الخلفاء_ومفكهة_الظرفاء.txt",
+   "title": "140980_فاكهة_الخلفاء_ومفكهة_الظرفاء",
+   "poet": "بيدبا.",
+   "verses": 12789,
+   "chars": 734229,
+   "source": "https://archive.org/details/AAlexandrina-140980",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "2e1293181cb2293febf47563b755088d7bdf5789",
+   "year": "1907"
   }
  ]
 }
