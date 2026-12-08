@@ -1,6 +1,6 @@
 {
  "folder": "ديوان",
- "count": 1303,
+ "count": 1322,
  "items": [
   {
    "file": "آدم، الهادي - 105510 - ديوان كوخ الاشواق.txt",
@@ -300,6 +300,17 @@
    "year": "1926"
   },
   {
+   "file": "إبن قتيبة، عبد الله بن مسلم - 223905 - شرح أدب الكاتب.txt",
+   "title": "223905 - شرح أدب الكاتب",
+   "poet": "\"إبن قتيبة، عبد الله بن مسلم\"",
+   "verses": 9736,
+   "chars": 459820,
+   "source": "https://archive.org/details/AAlexandrina-223905",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "043431e770cf151747b728f5ba21fdded780e758",
+   "year": "1931"
+  },
+  {
    "file": "إبن قتيبة، عبد الله بن مسلم - 223999 - كتاب عيون الأخبار.txt",
    "title": "223999 - كتاب عيون الأخبار",
    "poet": "\"إبن قتيبة، عبد الله بن مسلم\"",
@@ -441,6 +452,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "6f4bb6f9d0a88f7d3c03102c459355e78861526b",
    "year": "1307"
+  },
+  {
+   "file": "ابن المقفع، ابو محمد عبد الله - 138212 - كتاب الادب الكبير.txt",
+   "title": "138212 - كتاب الادب الكبير",
+   "poet": "\"ابن المقفع، ابو محمد عبد الله\"",
+   "verses": 2280,
+   "chars": 79751,
+   "source": "https://archive.org/details/AAlexandrina-138212",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "04dc56e99ad6027d3d1ee0a2a67ab768e77d50fd",
+   "year": "1331"
   },
   {
    "file": "ابن النحاس، فتح الله بن عبد الله - 160771_ديوان_الشيخ_فتح_الله_بن_النحاس.txt",
@@ -1070,6 +1092,17 @@
    "year": "1303"
   },
   {
+   "file": "الجاحظ، عمرو بن بحر - 144703_ثلاث_رسائل_لأبي_عثمان_عمرو_بن_بحر_الجاحظ.txt",
+   "title": "144703_ثلاث_رسائل_لأبي_عثمان_عمرو_بن_بحر_الجاحظ",
+   "poet": "\"الجاحظ، عمرو بن بحر\"",
+   "verses": 1676,
+   "chars": 96063,
+   "source": "https://archive.org/details/AAlexandrina-144703",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "3cf0aad8a50d682944cba96d879f05b9cf0c9f49",
+   "year": "1926"
+  },
+  {
    "file": "الحريري، القاسم بن علي - 142415_كتاب_مقامات_الحريرى_الرسالتين_السينية_والشينية.txt",
    "title": "142415_كتاب_مقامات_الحريرى_الرسالتين_السينية_والشينية",
    "poet": "\"الحريري، القاسم بن علي\"",
@@ -1202,6 +1235,17 @@
    "year": "1923"
   },
   {
+   "file": "الرافعى، مصطفى صادق - 027807_رسائل_الأحزان_فى_فلسفة_الجمال_والحب_السحاب_الأحمر_تكملة_على.txt",
+   "title": "027807_رسائل_الأحزان_فى_فلسفة_الجمال_والحب_السحاب_الأحمر_تكملة_على",
+   "poet": "\"الرافعى، مصطفى صادق\"",
+   "verses": 3006,
+   "chars": 98140,
+   "source": "https://archive.org/details/AAlexandrina-027807",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "5e46e6a89442fb6851a047c9df2724d1e6ebcd53",
+   "year": "1924"
+  },
+  {
    "file": "الرافعى، مصطفى صادق - 028013_رسائل_الأحزان_فى_فلسفة_الجمال_والحب_السحاب_الأحمر_تكملة_على.txt",
    "title": "028013_رسائل_الأحزان_فى_فلسفة_الجمال_والحب_السحاب_الأحمر_تكملة_على",
    "poet": "\"الرافعى، مصطفى صادق\"",
@@ -1233,6 +1277,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "524102a89baabff22dd0a8f3a1383716ff96aa8b",
    "year": "1928"
+  },
+  {
+   "file": "الزمخشري، محمود بن عمر - 203001 - نوابغ الكلم.txt",
+   "title": "203001 - نوابغ الكلم",
+   "poet": "\"الزمخشري، محمود بن عمر\"",
+   "verses": 833,
+   "chars": 35479,
+   "source": "https://archive.org/details/AAlexandrina-203001",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "849b64a3d1cb68bdba26bc40f7ffd90ce8f73d9f",
+   "year": "1914"
   },
   {
    "file": "الزوزني، حسين بن أحمد - 100875 - شرح المعلقات السبع.txt",
@@ -1730,6 +1785,17 @@
    "year": "1906"
   },
   {
+   "file": "القالي، إسماعيل بن القاسم - 223816 - كتاب الأمالي.txt",
+   "title": "223816 - كتاب الأمالي",
+   "poet": "\"القالي، إسماعيل بن القاسم\"",
+   "verses": 8599,
+   "chars": 333229,
+   "source": "https://archive.org/details/AAlexandrina-223816",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "c63d001c3bdd362d781ca12e035c7ac93c8c3700",
+   "year": "1906"
+  },
+  {
    "file": "القرشي، محمد بن أبي الخطاب - 009224 - جمهرة اشعار العرب.txt",
    "title": "009224 - جمهرة اشعار العرب",
    "poet": "\"القرشي، محمد بن أبي الخطاب\"",
@@ -1774,6 +1840,17 @@
    "year": "1903"
   },
   {
+   "file": "القلقشندى، أحمد بن علي - 223755 - صبح الأعشى في صناعة الإنشا.txt",
+   "title": "223755 - صبح الأعشى في صناعة الإنشا",
+   "poet": "\"القلقشندى، أحمد بن علي\"",
+   "verses": 10830,
+   "chars": 582483,
+   "source": "https://archive.org/details/AAlexandrina-223755",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "d754fe40a4e0f4768a96ba6dc08d3b1e6ab6cc2d",
+   "year": "1903"
+  },
+  {
    "file": "القلقشندى، أحمد بن علي - 223756 - صبح الأعشى في صناعة الإنشا.txt",
    "title": "223756 - صبح الأعشى في صناعة الإنشا",
    "poet": "\"القلقشندى، أحمد بن علي\"",
@@ -1796,6 +1873,17 @@
    "year": "1903"
   },
   {
+   "file": "القلقشندى، أحمد بن علي - 223763 - صبح الأعشى في صناعة الإنشا.txt",
+   "title": "223763 - صبح الأعشى في صناعة الإنشا",
+   "poet": "\"القلقشندى، أحمد بن علي\"",
+   "verses": 9340,
+   "chars": 478262,
+   "source": "https://archive.org/details/AAlexandrina-223763",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "3129ef67c8cc25eed6daf8bff47db75d2f9da3be",
+   "year": "1903"
+  },
+  {
    "file": "القلقشندى، أحمد بن علي - 224221 - صبح الأعشى في صناعة الإنشا.txt",
    "title": "224221 - صبح الأعشى في صناعة الإنشا",
    "poet": "\"القلقشندى، أحمد بن علي\"",
@@ -1804,6 +1892,17 @@
    "source": "https://archive.org/details/AAlexandrina-224221",
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "b2c2fb1eb5d6eb04a527439e71e8a09f4bc2ddd0",
+   "year": "1903"
+  },
+  {
+   "file": "القلقشندى، أحمد بن علي - 224222 - صبح الأعشى في صناعة الإنشا.txt",
+   "title": "224222 - صبح الأعشى في صناعة الإنشا",
+   "poet": "\"القلقشندى، أحمد بن علي\"",
+   "verses": 8389,
+   "chars": 458344,
+   "source": "https://archive.org/details/AAlexandrina-224222",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "ab4405c86f88a1f81bdf890a5c3c95a1e1e1f124",
    "year": "1903"
   },
   {
@@ -2192,6 +2291,17 @@
    "year": "1923"
   },
   {
+   "file": "بيومي، السباعي. - 203025_تهذيب_الكامل_فى_اللغة_والادب.txt",
+   "title": "203025_تهذيب_الكامل_فى_اللغة_والادب",
+   "poet": "\"بيومي، السباعي.\"",
+   "verses": 9909,
+   "chars": 520347,
+   "source": "https://archive.org/details/AAlexandrina-203025",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "eb2c516dabf6fa92162cd70a73d6d315c4908549",
+   "year": "1923"
+  },
+  {
    "file": "تقلا، سليم - 144712 - نبذة من ديوان سليم بك تقلا.txt",
    "title": "144712 - نبذة من ديوان سليم بك تقلا",
    "poet": "\"تقلا، سليم\"",
@@ -2333,6 +2443,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "e4d801b24fad2a69ceb4d50c69b7fcbbfcc31272",
    "year": "1919"
+  },
+  {
+   "file": "زكى، احمد - 139577 - الادب الكبير.txt",
+   "title": "139577 - الادب الكبير",
+   "poet": "\"زكى، احمد\"",
+   "verses": 2073,
+   "chars": 70469,
+   "source": "https://archive.org/details/AAlexandrina-139577",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "325e2b4f471416438549769dd2b408a8d20ef13d",
+   "year": "1912"
   },
   {
    "file": "سعيد، أمين - 142763_شرح_ديوان_عنترة_بن_شداد_ابن_معاوية_بن_قراد_العبسى.txt",
@@ -2542,6 +2663,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "1299b9e2f7e291acd9e25752d2da546d82b12167",
    "year": "1900"
+  },
+  {
+   "file": "شيخو، لويس - 164112_كتاب_علم_الادب_مقالات_لمشاهير_العرب_على_الجزء_ال_الادب.txt",
+   "title": "164112_كتاب_علم_الادب_مقالات_لمشاهير_العرب_على_الجزء_ال_الادب",
+   "poet": "\"شيخو، لويس\"",
+   "verses": 11211,
+   "chars": 283036,
+   "source": "https://archive.org/details/AAlexandrina-164112",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "d76afe8982c7d7ec39f9dc8633e65410a9691ac1",
+   "year": "1889"
   },
   {
    "file": "شيخو، لويس - 183245_كتاب_شعراء_النصرانية_بعد_الاسلام.txt",
@@ -2940,6 +3072,17 @@
    "year": "1886"
   },
   {
+   "file": "Ibn Ḥabīb al-Ḥalabī, Badr al-Dīn al-Ḥasan ibn ʻUmar, 1310-1377 - Kitāb Nasīm al-ṣabā ...txt",
+   "title": "Kitāb Nasīm al-ṣabā ..",
+   "poet": "Ibn Ḥabīb al-Ḥalabī, Badr al-Dīn al-Ḥasan ibn ʻUmar, 1310-1377",
+   "verses": 2799,
+   "chars": 105620,
+   "source": "https://archive.org/details/ldpd_14230902_000",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "d8c1b83f56c7e88386aef34d11971ffaa2d0bdc8",
+   "year": "1700"
+  },
+  {
    "file": "Ibn ʻAbd Rabbih, Aḥmad ibn Muḥammad, 860-940, author - al-Juzʼ al-awwal [-al-thālith] min al-ʻIqd al-farīd.txt",
    "title": "al-Juzʼ al-awwal [-al-thālith] min al-ʻIqd al-farīd",
    "poet": "Ibn ʻAbd Rabbih, Aḥmad ibn Muḥammad, 860-940, author",
@@ -2949,6 +3092,28 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "e6a3706addc69be084864d3b663aa8c404ea8d00",
    "year": "1293"
+  },
+  {
+   "file": "Jazūlī, Muḥammad ibn Sulaymān, 1404-1465 - Dalāʼil al-khayrāt wa-shawāriq al-anwār fī dhikr al-ṣalāh ʻalá al-Nabī al-mukhtār.txt",
+   "title": "Dalāʼil al-khayrāt wa-shawāriq al-anwār fī dhikr al-ṣalāh ʻalá al-Nabī al-mukhtār",
+   "poet": "Jazūlī, Muḥammad ibn Sulaymān, 1404-1465",
+   "verses": 2234,
+   "chars": 37139,
+   "source": "https://archive.org/details/ldpd_14649887_000",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "d68450dad0d0b5b44e6c768a182aaf70066a58b8",
+   "year": "1836"
+  },
+  {
+   "file": "Jurjānī, ʻAlī ibn Muḥammad, al-Sayyid al-Sharīf, 1340-1413, author - al-Miṣbāḥ fī sharḥ al-Miftāḥ.txt",
+   "title": "al-Miṣbāḥ fī sharḥ al-Miftāḥ",
+   "poet": "Jurjānī, ʻAlī ibn Muḥammad, al-Sayyid al-Sharīf, 1340-1413, author",
+   "verses": 10953,
+   "chars": 415166,
+   "source": "https://archive.org/details/McGillLibrary-rbsc_blackerwood_folioMSBWIvanow0228-17184",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "3904d3536749807d7cb5e6d271f083fc1be5b18a",
+   "year": "1800"
   },
   {
    "file": "[[مؤلف أبو العلاء المعري - رسالة الغفران.txt",
@@ -8440,6 +8605,17 @@
    "hash": "4a49cbc535e9a5abaac70592ddd8e7989dca822f"
   },
   {
+   "file": "بيدبا. - 197458_فاكهة_الخلفاء_ومفاكهة_الظرفاء.txt",
+   "title": "197458_فاكهة_الخلفاء_ومفاكهة_الظرفاء",
+   "poet": "بيدبا.",
+   "verses": 13742,
+   "chars": 696758,
+   "source": "https://archive.org/details/AAlexandrina-197458",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "9018e2a0648f8d7bf1c4b793d57d60abd8916d94",
+   "year": "1885"
+  },
+  {
    "file": "جبران خليل جبران - أبقى ويرفض حولي عقد خلاني.txt",
    "title": "أبقى ويرفض حولي عقد خلاني",
    "poet": "جبران خليل جبران",
@@ -11262,6 +11438,28 @@
    "year": "1893"
   },
   {
+   "file": "غير معروف - Kitāb Ṣalawāt al-nahārīyah. كتاب صلوات النهارية.txt",
+   "title": "Kitāb Ṣalawāt al-nahārīyah. كتاب صلوات النهارية",
+   "poet": "غير معروف",
+   "verses": 1940,
+   "chars": 38828,
+   "source": "https://archive.org/details/harris_037",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "a1334d6a635f2a36ef0dd984e7dd034e3b23bf37",
+   "year": "1700"
+  },
+  {
+   "file": "غير معروف - [Devotional book].txt",
+   "title": "[Devotional book]",
+   "poet": "غير معروف",
+   "verses": 1772,
+   "chars": 29147,
+   "source": "https://archive.org/details/ldpd_14230569_000",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "08ef7b709d8ef4694d34a037f820dd5eb553c86d",
+   "year": "1757"
+  },
+  {
    "file": "غير معروف - ألفية ابن مالك.txt",
    "title": "ألفية ابن مالك",
    "poet": "غير معروف",
@@ -11857,6 +12055,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "f65f03334a403c24e866d392de71bce8cf25f2f2",
    "year": "1331"
+  },
+  {
+   "file": "مطبعة بريل ) - 145071_طرف_عربية_التنبيه_على_غلط_الجاهل_والنبيه_مجلد_1.txt",
+   "title": "145071_طرف_عربية_التنبيه_على_غلط_الجاهل_والنبيه_مجلد_1",
+   "poet": "مطبعة بريل )",
+   "verses": 1672,
+   "chars": 82759,
+   "source": "https://archive.org/details/AAlexandrina-145071",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "939023cbf8d893b66d63881e31df9a79b5e8fa3c",
+   "year": "1886"
   },
   {
    "file": "مطبعة جمعية الفنون - 140411 - ديوان ابى نواس.txt",
