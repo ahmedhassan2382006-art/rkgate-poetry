@@ -1,7 +1,18 @@
 {
  "folder": "كتب أدبية",
- "count": 25,
+ "count": 29,
  "items": [
+  {
+   "file": "أبو العلاء المعري، أحمد بن عبد الله - 115765 - شرح التنوير على سقط الزند.txt",
+   "title": "115765 - شرح التنوير على سقط الزند",
+   "poet": "\"أبو العلاء المعري، أحمد بن عبد الله\"",
+   "verses": 13960,
+   "chars": 707715,
+   "source": "https://archive.org/details/AAlexandrina-115765",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "8779d059ea3a8437342ffdce0fe8a4e27d569239",
+   "year": "1286"
+  },
   {
    "file": "أبو الفرج الأصبهاني، علي بن الحسين - 056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى.txt",
    "title": "056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى",
@@ -12,6 +23,17 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "c2a222045d3fa2f0225b8326f4d7b061b13bc57f",
    "year": "1800"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 140528 - كتاب الاغانى.txt",
+   "title": "140528 - كتاب الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 25110,
+   "chars": 1327202,
+   "source": "https://archive.org/details/AAlexandrina-140528",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "bf0216fe3d719da3c5c3edaea5e70b9cf25c590a",
+   "year": "1900"
   },
   {
    "file": "أبو الفرج الأصبهاني، علي بن الحسين - 140594 - كتاب الاغانى.txt",
@@ -56,6 +78,28 @@
    "license": "Public domain (نُشر قبل 1930)",
    "hash": "17bd0b81b236eade2ab4c11ffa6ad2a5e55f4ae1",
    "year": "1925"
+  },
+  {
+   "file": "ابن عبد ربه، أحمد بن محمد - 141614 - العقد الفريد.txt",
+   "title": "141614 - العقد الفريد",
+   "poet": "\"ابن عبد ربه، أحمد بن محمد\"",
+   "verses": 21476,
+   "chars": 1297891,
+   "source": "https://archive.org/details/AAlexandrina-141614",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "0bfeb2b02887bbe574affadb44388c5b429787bb",
+   "year": "1913"
+  },
+  {
+   "file": "ابن عبد ربه، أحمد بن محمد - 203071 - العقد الفريد.txt",
+   "title": "203071 - العقد الفريد",
+   "poet": "\"ابن عبد ربه، أحمد بن محمد\"",
+   "verses": 17534,
+   "chars": 1051136,
+   "source": "https://archive.org/details/AAlexandrina-203071",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "83a29c842fc757d1a0e6f6325c5f97a44f71829b",
+   "year": "1903"
   },
   {
    "file": "ابن غالب، رشيد - 209437 - شرح ديوان ابن الفارض.txt",
