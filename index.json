@@ -2,7 +2,7 @@
  "generated": "2026-12-08",
  "source": "ويكي مصدر العربية (ar.wikisource.org)",
  "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
- "total": 35499,
+ "total": 35533,
  "folders": {
   "غزل": {
    "count": 4506,
@@ -33,11 +33,11 @@
    "index": "شعر عام/index.json"
   },
   "ديوان": {
-   "count": 1345,
+   "count": 1377,
    "index": "ديوان/index.json"
   },
   "كتب أدبية": {
-   "count": 50,
+   "count": 52,
    "index": "كتب أدبية/index.json"
   },
   "ملاحم ومطولات": {
