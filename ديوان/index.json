@@ -1,7 +1,37 @@
 {
  "folder": "ديوان",
- "count": 957,
+ "count": 981,
  "items": [
+  {
+   "file": "[[مؤلف أبو العلاء المعري - رسالة الغفران.txt",
+   "title": "رسالة الغفران",
+   "poet": "[[مؤلف:أبو العلاء المعري",
+   "verses": 12,
+   "chars": 615,
+   "source": "https://ar.wikisource.org/wiki/رسالة_الغفران/مقدمة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e3d293097a67061d63dc4ced74d149da11b249f4"
+  },
+  {
+   "file": "[[مؤلف أبو العلاء المعري - رسالة الغفران (2).txt",
+   "title": "رسالة الغفران",
+   "poet": "[[مؤلف:أبو العلاء المعري",
+   "verses": 592,
+   "chars": 31804,
+   "source": "https://ar.wikisource.org/wiki/رسالة_الغفران/الجزء_الأول",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9654e833a03703e709a3742d8847c41ab23f8f6b"
+  },
+  {
+   "file": "[[مؤلف أبو العلاء المعري - رسالة الغفران (3).txt",
+   "title": "رسالة الغفران",
+   "poet": "[[مؤلف:أبو العلاء المعري",
+   "verses": 397,
+   "chars": 20241,
+   "source": "https://ar.wikisource.org/wiki/رسالة_الغفران/الجزء_الثاني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "50a27d11cd7a739c0ec62dd92b0674518c4994c1"
+  },
   {
    "file": "أبو القاسم الشابي - إلى البلبل.txt",
    "title": "إلى البلبل",
@@ -161,6 +191,16 @@
    "source": "https://ar.wikisource.org/wiki/عسى_وطن_يدنو_بهم_ولعلما",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "0fcef86b7542328cc7e0343e3a349bb9ddb0501c"
+  },
+  {
+   "file": "أبو شراعة - ديوان أبي شراعة.txt",
+   "title": "ديوان أبي شراعة",
+   "poet": "أبو شراعة",
+   "verses": 80,
+   "chars": 6593,
+   "source": "https://ar.wikisource.org/wiki/ديوان_أبي_شراعة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "8d9a168b6d459933419983f0f7500ef662b4c45e"
   },
   {
    "file": "أبو مسلم البهلاني العماني - أحسن امانتك التي قلدتها.txt",
@@ -3023,6 +3063,16 @@
    "hash": "279636156a5230b5e7a52403104522a2c5129f47"
   },
   {
+   "file": "ابن عاصم الغرناطي - تحفة الحكّام في نكت العقود والأحكام.txt",
+   "title": "تحفة الحكّام في نكت العقود والأحكام",
+   "poet": "ابن عاصم الغرناطي",
+   "verses": 1698,
+   "chars": 118462,
+   "source": "https://ar.wikisource.org/wiki/تحفة_الحكام_في_نكت_العقود_والأحكام",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "23ba0c557d6c51ebac6faf9b931b5d60a71a97ac"
+  },
+  {
    "file": "ابن عبد ربه - سُبحانَ مَن لم تَحوِهِ أَقطارُ.txt",
    "title": "سُبحانَ مَن لم تَحوِهِ أَقطارُ",
    "poet": "ابن عبد ربه",
@@ -4203,6 +4253,46 @@
    "hash": "c6a1902337b84d42e488fb5771eca654b7f1d37c"
   },
   {
+   "file": "الشافعي - قافية الباء.txt",
+   "title": "قافية الباء",
+   "poet": "الشافعي",
+   "verses": 17,
+   "chars": 1034,
+   "source": "https://ar.wikisource.org/wiki/قافية_الباء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "e31f4717c24fae84dabac4327d10de097defa094"
+  },
+  {
+   "file": "الشافعي - قافية التاء.txt",
+   "title": "قافية التاء",
+   "poet": "الشافعي",
+   "verses": 10,
+   "chars": 556,
+   "source": "https://ar.wikisource.org/wiki/قافية_التاء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a12fffcdbda20f1e8f8e2df9776968949bdc5e71"
+  },
+  {
+   "file": "الشافعي - قافية الدال.txt",
+   "title": "قافية الدال",
+   "poet": "الشافعي",
+   "verses": 15,
+   "chars": 946,
+   "source": "https://ar.wikisource.org/wiki/قافية_الدال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "4233ed3781bff6dfe2d3ec010755afa91722e078"
+  },
+  {
+   "file": "الشافعي - قافية الراء.txt",
+   "title": "قافية الراء",
+   "poet": "الشافعي",
+   "verses": 15,
+   "chars": 883,
+   "source": "https://ar.wikisource.org/wiki/قافية_الراء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b959918e553906342b31221130f4775298d2d86e"
+  },
+  {
    "file": "الشريف الرضي - أبُيِّنْتَهَا أمْ نَاكَرَتْكَ شِيَاتُهَا.txt",
    "title": "أبُيِّنْتَهَا أمْ نَاكَرَتْكَ شِيَاتُهَا",
    "poet": "الشريف الرضي",
@@ -5323,6 +5413,26 @@
    "hash": "28f007e331a4c4c892ce13268b77f6c0af0d7a13"
   },
   {
+   "file": "جبران خليل جبران - جمعت إلى البأس لين الطباع.txt",
+   "title": "جمعت إلى البأس لين الطباع",
+   "poet": "جبران خليل جبران",
+   "verses": 29,
+   "chars": 1102,
+   "source": "https://ar.wikisource.org/wiki/بر_وبحر_حائلان",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1b0ee9917969be18364efc5e0a900c15c8db981d"
+  },
+  {
+   "file": "جبران خليل جبران - حي العزيمة والشبابا.txt",
+   "title": "حي العزيمة والشبابا",
+   "poet": "جبران خليل جبران",
+   "verses": 47,
+   "chars": 1876,
+   "source": "https://ar.wikisource.org/wiki/حي_العزيمة_والشبابا",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "1d73c04148155b881390ada4dab1fae843e3b343"
+  },
+  {
    "file": "جبران خليل جبران - ذلك الشعب الذي آتاه نصرا.txt",
    "title": "ذلك الشعب الذي آتاه نصرا",
    "poet": "جبران خليل جبران",
@@ -5401,6 +5511,16 @@
    "source": "https://ar.wikisource.org/wiki/صدقت_في_عتبكم_أو_يصدق_الشمم",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "aa1bbac34bddc1b034420b1b776d3122c2173aea"
+  },
+  {
+   "file": "جبران خليل جبران - ضرب الأرض فانتهب.txt",
+   "title": "ضرب الأرض فانتهب",
+   "poet": "جبران خليل جبران",
+   "verses": 44,
+   "chars": 1537,
+   "source": "https://ar.wikisource.org/wiki/ضرب_الأرض_فانتهب",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "63a049fa21a3026e1df9dc957064a8ac9a07373d"
   },
   {
    "file": "جبران خليل جبران - طغت أمة الجيل الأسود.txt",
@@ -6593,6 +6713,16 @@
    "hash": "deab97161f8685ec146e17fc6b864b4829654aa8"
   },
   {
+   "file": "سليمان الجمزوري - تحفة الأطفال في تجويد القرآن.txt",
+   "title": "تحفة الأطفال في تجويد القرآن",
+   "poet": "سليمان الجمزوري",
+   "verses": 61,
+   "chars": 5399,
+   "source": "https://ar.wikisource.org/wiki/تحفة_الأطفال",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "f6c859c17ef60a5f123b36d043183d486b830555"
+  },
+  {
    "file": "شكيب أرسلان - أَتُرى يَحِلُّ هَواكِ بَينَ الأَضلُعِ.txt",
    "title": "أَتُرى يَحِلُّ هَواكِ بَينَ الأَضلُعِ",
    "poet": "شكيب أرسلان",
@@ -7743,6 +7873,106 @@
    "hash": "17058274daddf700f277051594c195d0ba16a61a"
   },
   {
+   "file": "غير معروف - الجوهرة في التوحيد.txt",
+   "title": "الجوهرة في التوحيد",
+   "poet": "غير معروف",
+   "verses": 144,
+   "chars": 12146,
+   "source": "https://ar.wikisource.org/wiki/الجوهرة_في_التوحيد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "334d92d2bd95c769dbe7cc9c4b47c4e2d9cd069b"
+  },
+  {
+   "file": "غير معروف - حمود المبيريك المرداسي.txt",
+   "title": "حمود المبيريك المرداسي",
+   "poet": "غير معروف",
+   "verses": 82,
+   "chars": 4515,
+   "source": "https://ar.wikisource.org/wiki/حمود_المبيريك_المرداسي",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "69eeb4bfe0f92f9c0acd478c230b3edb795eacea"
+  },
+  {
+   "file": "غير معروف - قصب السكر نظم نخبة الفكر.txt",
+   "title": "قصب السكر نظم نخبة الفكر",
+   "poet": "غير معروف",
+   "verses": 206,
+   "chars": 14829,
+   "source": "https://ar.wikisource.org/wiki/قصب_السكر_نظم_نخبة_الفكر",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "434cca8fb07d9988a74de4e28247bab8bc19bec2"
+  },
+  {
+   "file": "غير معروف - قصيدة محمد المرداسي في مدح الأمير عبد العزيز بن مساعد.txt",
+   "title": "قصيدة محمد المرداسي في مدح الأمير عبد العزيز بن مساعد",
+   "poet": "غير معروف",
+   "verses": 63,
+   "chars": 3450,
+   "source": "https://ar.wikisource.org/wiki/قصيدة_محمد_المرداسي_في_مدح_الأمير_عبد_العزيز_بن_مساعد",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "53fc6eedcbdffcc4a5f59835c96e6341d71f2b1a"
+  },
+  {
+   "file": "غير معروف - لامية البوصيري في الرد على اليهود والنصارى.txt",
+   "title": "لامية البوصيري في الرد على اليهود والنصارى",
+   "poet": "غير معروف",
+   "verses": 292,
+   "chars": 15519,
+   "source": "https://ar.wikisource.org/wiki/لامية_البوصيري_في_الرد_على_اليهود_والنصارى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "7050001b69b73a0833c59b4dc04df1760746ed26"
+  },
+  {
+   "file": "غير معروف - مجلة الرسالة العدد 242 وحي الشاعرية.txt",
+   "title": "مجلة الرسالة/العدد 242/وحي الشاعرية",
+   "poet": "غير معروف",
+   "verses": 57,
+   "chars": 2951,
+   "source": "https://ar.wikisource.org/wiki/مجلة_الرسالة/العدد_242/وحي_الشاعرية",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "799b4a643a21eafd3a3d28d0aff7f28114db7622"
+  },
+  {
+   "file": "غير معروف - مجلة الرسالة العدد 258 صحيفة أدب وأخلاق.txt",
+   "title": "مجلة الرسالة/العدد 258/صحيفة أدب وأخلاق",
+   "poet": "غير معروف",
+   "verses": 26,
+   "chars": 1354,
+   "source": "https://ar.wikisource.org/wiki/مجلة_الرسالة/العدد_258/صحيفة_أدب_وأخلاق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "3ab2bb18341c3d2411887b10cf44c0caa88d434b"
+  },
+  {
+   "file": "غير معروف - مجلة الرسالة العدد 259 صحيفة أدب وأخلاق.txt",
+   "title": "مجلة الرسالة/العدد 259/صحيفة أدب وأخلاق",
+   "poet": "غير معروف",
+   "verses": 17,
+   "chars": 827,
+   "source": "https://ar.wikisource.org/wiki/مجلة_الرسالة/العدد_259/صحيفة_أدب_وأخلاق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d1dae92ccac66468a4f463c0df159e7766e1d4b3"
+  },
+  {
+   "file": "غير معروف - مجلة الرسالة العدد 265 صحيفة وصف وأخلاق.txt",
+   "title": "مجلة الرسالة/العدد 265/صحيفة وصف وأخلاق",
+   "poet": "غير معروف",
+   "verses": 22,
+   "chars": 1211,
+   "source": "https://ar.wikisource.org/wiki/مجلة_الرسالة/العدد_265/صحيفة_وصف_وأخلاق",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "5388d50539ba74ecb58660b56b3e6c5ef7afae54"
+  },
+  {
+   "file": "غير معروف - منظومة الجوهرة في عقيدة السلف الصالح.txt",
+   "title": "منظومة الجوهرة في عقيدة السلف الصالح",
+   "poet": "غير معروف",
+   "verses": 43,
+   "chars": 2094,
+   "source": "https://ar.wikisource.org/wiki/منظومة_الجوهرة_في_عقيدة_السلف_الصالح",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "b5e690bab9946566793cf9f232f3854c46a81e07"
+  },
+  {
    "file": "فهد العسكر - بسمة و دمعة أو صرخة من أعماق السجون.txt",
    "title": "بسمة و دمعة أو صرخة من أعماق السجون",
    "poet": "فهد العسكر",
@@ -8171,6 +8401,16 @@
    "source": "https://ar.wikisource.org/wiki/أي_مضنى_يمدها_باكتئاب",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "ff147b944d5da8d3614cd7810481434a139959d8"
+  },
+  {
+   "file": "معروف الرصافي - الأرملة المرضعة.txt",
+   "title": "الأرملة المرضعة",
+   "poet": "معروف الرصافي",
+   "verses": 15,
+   "chars": 1398,
+   "source": "https://ar.wikisource.org/wiki/الأرملة_المرضعة",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "d6585f4f763d5068f67c4b0f95ab8f4329811de6"
   },
   {
    "file": "معروف الرصافي - الا لفت منا إلى الزمن الخالد.txt",
