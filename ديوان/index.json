@@ -1,6 +1,6 @@
 {
  "folder": "ديوان",
- "count": 954,
+ "count": 957,
  "items": [
   {
    "file": "أبو القاسم الشابي - إلى البلبل.txt",
@@ -3853,6 +3853,16 @@
    "hash": "a5a5c549da2da54c7b86836db357b6643b712b58"
   },
   {
+   "file": "الإمام محمد بن آبَّ القلاوي التواتي الشنقيطي - نظم الآجرومية.txt",
+   "title": "نظم الآجرومية",
+   "poet": "الإمام محمد بن آبَّ القلاوي التواتي الشنقيطي",
+   "verses": 152,
+   "chars": 11796,
+   "source": "https://ar.wikisource.org/wiki/نظم_الآجرومية",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "325070305f548f31d4ce0f0f3098311e1e3898ac"
+  },
+  {
    "file": "البحتري - أأفاق صب من هوى فأفيقا.txt",
    "title": "أأفاق صب من هوى فأفيقا",
    "poet": "البحتري",
@@ -4091,6 +4101,16 @@
    "source": "https://ar.wikisource.org/wiki/قد_خص_بالفضل_قطليجا_وأيدمر",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "a934a8632aa781e094b85ca8c0e0f275bec5c75f"
+  },
+  {
+   "file": "الجيلالي السباعي - كفى حَزَنًا بالهائم الصبِّ أن يرى.txt",
+   "title": "كفى حَزَنًا بالهائم الصبِّ أن يرى",
+   "poet": "الجيلالي السباعي",
+   "verses": 39,
+   "chars": 2470,
+   "source": "https://ar.wikisource.org/wiki/كفى_حزنا_بالهائم_الصب_أن_يرى",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "65131e986a8c1e3abfafdb005c359b36eb10d30d"
   },
   {
    "file": "الحارث بن حلزة - آذَنَتْنَا بِبَينِهَا أَسْماءُ (معلقة).txt",
@@ -5491,6 +5511,16 @@
    "source": "https://ar.wikisource.org/wiki/قل_للذين_طلوه",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "3202b1cbe1553297a4096cac69b9f1c3c8e0832f"
+  },
+  {
+   "file": "جبران خليل جبران - لم تطيقي بعد الأليف البقاء.txt",
+   "title": "لم تطيقي بعد الأليف البقاء",
+   "poet": "جبران خليل جبران",
+   "verses": 24,
+   "chars": 1156,
+   "source": "https://ar.wikisource.org/wiki/لم_تطيقي_بعد_الأليف_البقاء",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "a2b46afc336b213e5114984a1208d2d12cde7f10"
   },
   {
    "file": "جرير - أقَمْنَا وَرَبّتْنَا الدّيَارُ، وَلا أرَى.txt",

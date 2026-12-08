@@ -2,42 +2,42 @@
  "generated": "2026-12-08",
  "source": "ويكي مصدر العربية (ar.wikisource.org)",
  "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
- "total": 21053,
+ "total": 28687,
  "folders": {
   "غزل": {
-   "count": 2858,
+   "count": 3815,
    "index": "غزل/index.json"
   },
   "مدح": {
-   "count": 489,
+   "count": 727,
    "index": "مدح/index.json"
   },
   "رثاء": {
-   "count": 360,
+   "count": 509,
    "index": "رثاء/index.json"
   },
   "حكمة": {
-   "count": 1586,
+   "count": 2144,
    "index": "حكمة/index.json"
   },
   "صوفيات": {
-   "count": 95,
+   "count": 132,
    "index": "صوفيات/index.json"
   },
   "شعر ديني": {
-   "count": 395,
+   "count": 547,
    "index": "شعر ديني/index.json"
   },
   "شعر عام": {
-   "count": 13246,
+   "count": 18043,
    "index": "شعر عام/index.json"
   },
   "ديوان": {
-   "count": 954,
+   "count": 957,
    "index": "ديوان/index.json"
   },
   "ملاحم ومطولات": {
-   "count": 1070,
+   "count": 1813,
    "index": "ملاحم ومطولات/index.json"
   }
  }
