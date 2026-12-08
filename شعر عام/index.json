@@ -1,6 +1,6 @@
 {
  "folder": "شعر عام",
- "count": 22595,
+ "count": 22596,
  "items": [
   {
    "file": "أبزون العماني - أراك على العِلاّت غيرَ موفّقٍ.txt",
@@ -202141,6 +202141,16 @@
    "source": "https://ar.wikisource.org/wiki/ألا_إن_قوما_كنتم_أمس_دونهم",
    "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
    "hash": "8a010ce5682d03293a4b85b295e24b76ebfe2b8c"
+  },
+  {
+   "file": "غير معروف - ألف ليلة وليلة الجزء الثاني.txt",
+   "title": "ألف ليلة وليلة/الجزء الثاني",
+   "poet": "غير معروف",
+   "verses": 14,
+   "chars": 779,
+   "source": "https://ar.wikisource.org/wiki/ألف_ليلة_وليلة/الجزء_الثاني",
+   "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
+   "hash": "9e2cadaa828dd3fda844f774665bde5920c6619f"
   },
   {
    "file": "غير معروف - أماوي هل لي عندكم من معرس.txt",

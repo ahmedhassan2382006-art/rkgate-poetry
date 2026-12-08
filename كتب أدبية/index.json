@@ -1,0 +1,61 @@
+{
+ "folder": "كتب أدبية",
+ "count": 5,
+ "items": [
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى.txt",
+   "title": "056367_الجزء_الاول_الحادى_والعشرون_من_كتاب_الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 15933,
+   "chars": 884121,
+   "source": "https://archive.org/details/AAlexandrina-056367",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "c2a222045d3fa2f0225b8326f4d7b061b13bc57f",
+   "year": "1800"
+  },
+  {
+   "file": "أبو الفرج الأصبهاني، علي بن الحسين - 140594 - كتاب الاغانى.txt",
+   "title": "140594 - كتاب الاغانى",
+   "poet": "\"أبو الفرج الأصبهاني، علي بن الحسين\"",
+   "verses": 17946,
+   "chars": 957178,
+   "source": "https://archive.org/details/AAlexandrina-140594",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "836f9957d2dba29fef4c5297c1b052e03b157762",
+   "year": "1900"
+  },
+  {
+   "file": "ابن غالب، رشيد - 209437 - شرح ديوان ابن الفارض.txt",
+   "title": "209437 - شرح ديوان ابن الفارض",
+   "poet": "\"ابن غالب، رشيد\"",
+   "verses": 13909,
+   "chars": 1015929,
+   "source": "https://archive.org/details/AAlexandrina-209437",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "0c4d532fedc46398d2915e234abbe4b2ef3f0dbd",
+   "year": "1888"
+  },
+  {
+   "file": "المولوي، يوسف بن أحمد - 164350_الجزء_الاول_السادس_من_شرح_المثنوى،_المسمى،_ب_القوى.txt",
+   "title": "164350_الجزء_الاول_السادس_من_شرح_المثنوى،_المسمى،_ب_القوى",
+   "poet": "\"المولوي، يوسف بن أحمد\"",
+   "verses": 18273,
+   "chars": 1151846,
+   "source": "https://archive.org/details/AAlexandrina-164350",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "86973859367c02bdc8caa073dd43c4536e9b30ee",
+   "year": "1223"
+  },
+  {
+   "file": "شاكر، أحمد محمد - 150072 - المفضليات.txt",
+   "title": "150072 - المفضليات",
+   "poet": "\"شاكر، أحمد محمد\"",
+   "verses": 7572,
+   "chars": 376722,
+   "source": "https://archive.org/details/AAlexandrina-150072",
+   "license": "Public domain (نُشر قبل 1930)",
+   "hash": "a804350221c2339ae0f3ec1425ae4833c01f64ff",
+   "year": "1362"
+  }
+ ]
+}
