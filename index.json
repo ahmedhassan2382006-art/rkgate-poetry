@@ -2,7 +2,7 @@
  "generated": "2026-12-08",
  "source": "ويكي مصدر العربية (ar.wikisource.org)",
  "license": "CC BY-SA 4.0 (ويكي مصدر / Wikisource)",
- "total": 35533,
+ "total": 35532,
  "folders": {
   "غزل": {
    "count": 4506,
@@ -29,7 +29,7 @@
    "index": "شعر ديني/index.json"
   },
   "شعر عام": {
-   "count": 22596,
+   "count": 22595,
    "index": "شعر عام/index.json"
   },
   "ديوان": {
